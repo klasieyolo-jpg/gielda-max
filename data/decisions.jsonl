@@ -683,3 +683,14 @@
 {"ts": "2026-11-30T18:23:37Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.32, szczyt 11.35", "portfolio": "D"}
 {"ts": "2026-11-30T18:23:37Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 244.25, szczyt 246.19", "portfolio": "D"}
 {"ts": "2026-11-30T18:23:37Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 418.24, szczyt 420.77", "portfolio": "E"}
+{"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking -, cena 75.17, szczyt 97.29", "portfolio": "C"}
+{"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 417.95, szczyt 420.77", "portfolio": "D"}
+{"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.38, szczyt 11.38", "portfolio": "D"}
+{"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 243.32, szczyt 246.19", "portfolio": "D"}
+{"ts": "2026-11-30T18:38:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Szeroki rynek próbuje dyskontować krótkoterminowe odbicie (QQQ +8.4% w 5d). Posiadane pozycje wykazują silne momentum i pozostają nad SMA20, dlatego utrzymujemy je bez zmian.", "portfolio": "D"}
+{"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymanie silnej pozycji wzrostowej znajdującej się nad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Kontynuacja dynamicznego odbicia krótkoterminowego.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Pozycja zyskuje w ślad za silnym 5-dniowym pędem sektora biotech.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 417.95, szczyt 420.77", "portfolio": "E"}
+{"ts": "2026-11-30T18:38:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod średnimi kroczącymi, ale wybrane akcje technologiczne jak APP radzą sobie bardzo dobrze pomimo presji. | Recenzja: Zatwierdzono propozycję agenta bez zmian, zachowując zyskowną pozycję na APP, która wykazuje siłę pomimo słabości szerszego rynku.", "portfolio": "E"}
+{"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja przynosi zysk, silny trend powyżej SMA20 i brak powodów do zamknięcia.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
