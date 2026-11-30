@@ -740,3 +740,16 @@
 {"ts": "2026-11-30T19:58:16Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.31, szczyt 11.40", "portfolio": "D"}
 {"ts": "2026-11-30T19:58:16Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 245.48, szczyt 246.19", "portfolio": "D"}
 {"ts": "2026-11-30T19:58:16Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 411.38, szczyt 420.77", "portfolio": "E"}
+{"ts": "2026-11-30T20:13:20Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-11-30T20:13:20Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-11-30T20:13:20Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking -, cena 76.01, szczyt 97.29", "portfolio": "C"}
+{"ts": "2026-11-30T20:13:20Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 406.54, szczyt 420.77", "portfolio": "D"}
+{"ts": "2026-11-30T20:13:20Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.33, szczyt 11.40", "portfolio": "D"}
+{"ts": "2026-11-30T20:13:20Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 245.63, szczyt 246.78", "portfolio": "D"}
+{"ts": "2026-11-30T20:13:20Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Szeroki rynek (QQQ) pozostaje w trendzie spadkowym poniżej kluczowych średnich, jednak posiadane pozycje wykazują rzadką siłę relatywną i silne krótkoterminowe momentum wzrostowe.", "portfolio": "D"}
+{"ts": "2026-11-30T20:13:20Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silna relatywna siła względem słabego rynku i pozytywne rekomendacje analityków.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-11-30T20:13:20Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Ekstremalnie silne momentum 5-dniowe (+40%) i utrzymanie ceny powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-11-30T20:13:20Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Dynamiczne odbicie sektora biotechnologicznego mimo ogólnej słabości indeksów.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-11-30T20:13:20Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 406.54, szczyt 420.77", "portfolio": "E"}
+{"ts": "2026-11-30T20:13:20Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek QQQ pozostaje poniżej głównych średnich kroczących, co ogranicza apetyt na ryzyko, jednak wybrane akcje jak APP wykazują dużą odporność  | Recenzja: Zatwierdzono decyzję agenta bez zmian. APP wykazuje odporność na tle spadkowego rynku QQQ, a utrzymanie pozycji z dźwignią 2x jest uzasad", "portfolio": "E"}
+{"ts": "2026-11-30T20:13:20Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymuję pozycję APP ze względu na silną relatywną siłę i obiecujące wieści fundamentalne pomimo słabości szerokiego rynku.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
