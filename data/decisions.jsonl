@@ -694,3 +694,8 @@
 {"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 417.95, szczyt 420.77", "portfolio": "E"}
 {"ts": "2026-11-30T18:38:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod średnimi kroczącymi, ale wybrane akcje technologiczne jak APP radzą sobie bardzo dobrze pomimo presji. | Recenzja: Zatwierdzono propozycję agenta bez zmian, zachowując zyskowną pozycję na APP, która wykazuje siłę pomimo słabości szerszego rynku.", "portfolio": "E"}
 {"ts": "2026-11-30T18:38:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja przynosi zysk, silny trend powyżej SMA20 i brak powodów do zamknięcia.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-11-30T18:54:09Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking -, cena 75.07, szczyt 97.29", "portfolio": "C"}
+{"ts": "2026-11-30T18:54:09Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 418.65, szczyt 420.77", "portfolio": "D"}
+{"ts": "2026-11-30T18:54:09Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.32, szczyt 11.40", "portfolio": "D"}
+{"ts": "2026-11-30T18:54:09Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 242.41, szczyt 246.19", "portfolio": "D"}
+{"ts": "2026-11-30T18:54:09Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 418.65, szczyt 420.77", "portfolio": "E"}
