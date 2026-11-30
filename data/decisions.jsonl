@@ -713,3 +713,10 @@
 {"ts": "2026-11-30T19:09:14Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Szeroki rynek (QQQ) pozostaje poniżej 50d/100d/200d SMA, ale krótkoterminowa fala wzrostowa sprzyja tradingu na najsilniejszych spółkach o wysokim bet | Recenzja: Zablokowałem nowy zakup RIOT, ponieważ posiadany kapitał gotówkowy nie pozwala na bezpieczne otwarcie nowej pozycji przy tak wysokiej zmi", "portfolio": "E"}
 {"ts": "2026-11-30T19:09:14Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymuję zyskowną pozycję na silnej spółce opierającej się słabości szerokiego rynku.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-11-30T19:09:14Z", "action": "HOLD", "ticker": "RIOT", "reason": "AI: Odrzucono nowy zakup RIOT ze względu na ograniczony kapitał gotówkowy i wysokie ryzyko zmienności przy niedźwiedzim trendzie szerokiego rynku.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-11-30T19:25:32Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-11-30T19:25:32Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-11-30T19:25:32Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking -, cena 75.54, szczyt 97.29", "portfolio": "C"}
+{"ts": "2026-11-30T19:25:32Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 418.16, szczyt 420.77", "portfolio": "D"}
+{"ts": "2026-11-30T19:25:32Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.28, szczyt 11.40", "portfolio": "D"}
+{"ts": "2026-11-30T19:25:32Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 243.72, szczyt 246.19", "portfolio": "D"}
+{"ts": "2026-11-30T19:25:32Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 418.16, szczyt 420.77", "portfolio": "E"}
