@@ -584,3 +584,8 @@
 {"ts": "2026-11-30T15:01:10Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.71, szczyt 55.30", "portfolio": "E"}
 {"ts": "2026-11-30T15:01:10Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek QQQ pozostaje poniżej kluczowych średnich kroczących, co faworyzuje ostrożność. Utrzymujemy pozycję krótką SQQQ w obliczu słabości szerszego ryn | Recenzja: Zatwierdzono propozycję agenta bez zmian. Słabości rynku i brak powrotu QQQ ponad średnie uzasadniają dalsze trzymanie krótkiej pozycji z", "portfolio": "E"}
 {"ts": "2026-11-30T15:01:10Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zatwierdzam utrzymanie pozycji SQQQ w obliczu utrzymywania się QQQ poniżej kluczowych średnich kroczących.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-11-30T15:17:22Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking -, cena 76.76, szczyt 97.29", "portfolio": "C"}
+{"ts": "2026-11-30T15:17:22Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 404.02, szczyt 407.64", "portfolio": "D"}
+{"ts": "2026-11-30T15:17:22Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.03, szczyt 11.09", "portfolio": "D"}
+{"ts": "2026-11-30T15:17:22Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 244.00, szczyt 246.19", "portfolio": "D"}
+{"ts": "2026-11-30T15:17:22Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.65, szczyt 55.30", "portfolio": "E"}
