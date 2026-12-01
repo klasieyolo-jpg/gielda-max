@@ -800,3 +800,14 @@
 {"ts": "2026-12-01T15:16:35Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.61, szczyt 11.69", "portfolio": "D"}
 {"ts": "2026-12-01T15:16:35Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 244.53, szczyt 255.00", "portfolio": "D"}
 {"ts": "2026-12-01T15:16:35Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 430.63, szczyt 433.39", "portfolio": "E"}
+{"ts": "2026-12-01T15:31:41Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking -, cena 73.81, szczyt 97.29", "portfolio": "C"}
+{"ts": "2026-12-01T15:31:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 429.21, szczyt 433.70", "portfolio": "D"}
+{"ts": "2026-12-01T15:31:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.68, szczyt 11.75", "portfolio": "D"}
+{"ts": "2026-12-01T15:31:41Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 250.15, szczyt 255.00", "portfolio": "D"}
+{"ts": "2026-12-01T15:31:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek QQQ pozostaje w długoterminowym trendzie spadkowym, ale krótkoterminowo utrzymuje się powyżej SMA20. Portfel składa się z liderów obecnego odbicia, więc kontynuujemy strategię podążania za momentum.", "portfolio": "D"}
+{"ts": "2026-12-01T15:31:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silne momentum wzrostowe (+87% w 20 dni) i pozytywne oceny analityków.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-01T15:31:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Kontynuacja odbicia Tesli powyżej SMA20, utrzymujemy ekspozycję na wzrosty.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-01T15:31:41Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Bardzo silne krótkoterminowe odbicie sektora biotechnologicznego (+26% w 5 dni).", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-01T15:31:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 429.21, szczyt 433.70", "portfolio": "E"}
+{"ts": "2026-12-01T15:31:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod presją poniżej średnich, ale wybrane spółki jak APP utrzymują silny trend wzrostowy. Przy zachowaniu ostrożności kontynuuj | Recenzja: Zatwierdzono decyzję o trzymaniu pozycji APP, korygując jedynie wagę do pełnego zaangażowania zgodnie z agresywnym stylem zaradzania kapi", "portfolio": "E"}
+{"ts": "2026-12-01T15:31:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja zyskuje, silny trend i zachowane momentum.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
