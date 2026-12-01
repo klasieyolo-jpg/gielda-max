@@ -898,3 +898,14 @@
 {"ts": "2026-12-01T18:22:36Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.82, szczyt 11.97", "portfolio": "D"}
 {"ts": "2026-12-01T18:22:36Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 255.40, szczyt 258.39", "portfolio": "D"}
 {"ts": "2026-12-01T18:22:36Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 427.51, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-01T18:37:41Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking -, cena 72.04, szczyt 97.29", "portfolio": "C"}
+{"ts": "2026-12-01T18:37:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 427.95, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-01T18:37:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.82, szczyt 11.97", "portfolio": "D"}
+{"ts": "2026-12-01T18:37:41Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 255.80, szczyt 258.39", "portfolio": "D"}
+{"ts": "2026-12-01T18:37:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite): Rynek pozostaje niepewny poniżej średnich, ale wybrane pozycje wykazują silną relatywną siłę. Utrzymuję agresywne pozycje, dopóki trailing stop nie zostanie aktywowany.", "portfolio": "D"}
+{"ts": "2026-12-01T18:37:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny trend wzrostowy, pozytywne rekomendacje, trzymam.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-01T18:37:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Zyskowna pozycja, trend wzrostowy, trzymam.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-01T18:37:41Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Silne momentum w sektorze biotechnologicznym, trzymam.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-01T18:37:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 427.95, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-01T18:37:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Ogólny rynek szeroki (QQQ) pozostaje pod kluczowymi średnimi kroczącymi, ale wybrane spółki liderujące (np. APP) wykazują dużą siłę względną. Utrzymuj | Recenzja: Zatwierdzono propozycję agenta dotyczącą utrzymania pozycji na APP, dodając pełną wagę, ponieważ spółka wykazuje dużą siłę względną na tl", "portfolio": "E"}
+{"ts": "2026-12-01T18:37:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja na APP wykazuje silną dynamikę wzrostową i jest zyskowna, utrzymujemy ją zgodnie z trendem.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
