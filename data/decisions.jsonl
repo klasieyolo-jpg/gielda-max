@@ -795,3 +795,8 @@
 {"ts": "2026-12-01T15:01:15Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod średnimi, ale wybrane sektory (np. biotechnologia, AppLovin) wykazują silną siłę względną i momentum. | Recenzja: Odrzuciłem nowy zakup LABU z uwagi na słabość szerokiego rynku (QQQ poniżej średnich), pozostawiając jedynie zyskowną pozycję na APP.", "portfolio": "E"}
 {"ts": "2026-12-01T15:01:15Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zyskowna pozycja w silnym trendzie jest utrzymywana.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-01T15:01:15Z", "action": "WAIT", "ticker": "LABU", "reason": "AI: Szeroki rynek poniżej głównych średnich (QQQ poniżej 50d/100d/200d), odrzucam nowe zakupy ze względu na ryzyko spadków.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-01T15:16:35Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking -, cena 75.05, szczyt 97.29", "portfolio": "C"}
+{"ts": "2026-12-01T15:16:35Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 430.63, szczyt 433.39", "portfolio": "D"}
+{"ts": "2026-12-01T15:16:35Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.61, szczyt 11.69", "portfolio": "D"}
+{"ts": "2026-12-01T15:16:35Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 244.53, szczyt 255.00", "portfolio": "D"}
+{"ts": "2026-12-01T15:16:35Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 430.63, szczyt 433.39", "portfolio": "E"}
