@@ -849,3 +849,13 @@
 {"ts": "2026-12-01T16:50:12Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.90, szczyt 11.97", "portfolio": "D"}
 {"ts": "2026-12-01T16:50:12Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 258.01, szczyt 258.21", "portfolio": "D"}
 {"ts": "2026-12-01T16:50:12Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 432.54, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-01T17:05:18Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking -, cena 72.67, szczyt 97.29", "portfolio": "C"}
+{"ts": "2026-12-01T17:05:18Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 430.23, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-01T17:05:18Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.94, szczyt 11.97", "portfolio": "D"}
+{"ts": "2026-12-01T17:05:18Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 258.30, szczyt 258.39", "portfolio": "D"}
+{"ts": "2026-12-01T17:05:18Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek QQQ znajduje się w długoterminowym trendzie spadkowym, ale wykazuje silne odbicie krótkoterminowe powyżej SMA20. Portfel pozostaje w pełni zainwestowany w liderów momentum.", "portfolio": "D"}
+{"ts": "2026-12-01T17:05:18Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Ekstremalnie silne momentum i nowa bycza rekomendacja z ceną docelową 550 USD.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-01T17:05:18Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Kontynuacja odbicia Tesli powyżej SMA20 przy wysokiej zmienności.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-01T17:05:18Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Bardzo silne odbicie sektora biotechnologicznego (+30% w 5 dni), utrzymanie trendu.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-01T17:05:18Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 430.23, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-01T17:05:18Z", "action": "WAIT", "ticker": null, "reason": "agent AI: błąd API Gemini: gemini-3.5-flash: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.1-flash-lite-preview: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "portfolio": "E"}
