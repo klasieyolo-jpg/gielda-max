@@ -989,3 +989,10 @@
 {"ts": "2026-12-01T20:39:45Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 429.01, szczyt 437.97", "portfolio": "E"}
 {"ts": "2026-12-01T20:39:45Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod głównymi średnimi kroczącymi, ale wybrane spółki growth jak APP czy RKLB wykazują silną siłę względną. Zachowujemy ostrożn | Recenzja: Zatwierdzono słuszną decyzję o utrzymaniu pozycji APP, ignorując presję na otwieranie nowych transakcji przy ujemnym trendzie szerszego r", "portfolio": "E"}
 {"ts": "2026-12-01T20:39:45Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzono utrzymanie zyskownej pozycji APP w obliczu silnego momentum i braku nowych sygnałów zakupu.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-01T20:55:19Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-01T20:55:19Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-01T20:55:19Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-01T20:55:19Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 428.30, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-01T20:55:19Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.91, szczyt 11.97", "portfolio": "D"}
+{"ts": "2026-12-01T20:55:19Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 252.10, szczyt 258.39", "portfolio": "D"}
+{"ts": "2026-12-01T20:55:19Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 428.30, szczyt 437.97", "portfolio": "E"}
