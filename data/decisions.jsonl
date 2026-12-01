@@ -969,3 +969,10 @@
 {"ts": "2026-12-01T20:09:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 427.51, szczyt 437.97", "portfolio": "E"}
 {"ts": "2026-12-01T20:09:05Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek wykazuje krótkoterminowe odbicie po południu, ale szerszy trend pozostaje pod kluczowymi średnimi. Trzymam silną pozycję w APP i czekam na rozwó | Recenzja: Zatwierdzam decyzję agenta bez zmian. Utrzymanie zyskownej pozycji w silnym krótkoterminowym trendzie przy braku nowych okazji zakupowych", "portfolio": "E"}
 {"ts": "2026-12-01T20:09:05Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja przynosi zysk +5.1%, a silne momentum oraz pozytywne wiadomości uzasadniają utrzymanie ekspozycji.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-01T20:24:41Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-01T20:24:41Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-01T20:24:41Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-01T20:24:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 427.79, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-01T20:24:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.78, szczyt 11.97", "portfolio": "D"}
+{"ts": "2026-12-01T20:24:41Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 255.07, szczyt 258.39", "portfolio": "D"}
+{"ts": "2026-12-01T20:24:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 427.79, szczyt 437.97", "portfolio": "E"}
