@@ -928,3 +928,10 @@
 {"ts": "2026-12-01T19:07:58Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 428.13, szczyt 437.97", "portfolio": "E"}
 {"ts": "2026-12-01T19:07:58Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod głównymi średnimi kroczącymi, ale wybrane spółki growth, takie jak AppLovin, wykazują silną siłę względną i momentum. | Recenzja: Zatwierdzono propozycję agenta, ale uzupełniono wagę pozycji na 1.0, aby poprawnie odzwierciedlić utrzymanie istniejącego aktywa w portfelu.", "portfolio": "E"}
 {"ts": "2026-12-01T19:07:58Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzam utrzymanie zyskiewej pozycji APP z zachowaniem pełnej wagi, silna siła względna uzasadnia kontynuację trzymania.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-01T19:23:41Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-01T19:23:41Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-01T19:23:41Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-01T19:23:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 426.87, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-01T19:23:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.79, szczyt 11.97", "portfolio": "D"}
+{"ts": "2026-12-01T19:23:41Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 253.79, szczyt 258.39", "portfolio": "D"}
+{"ts": "2026-12-01T19:23:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 426.87, szczyt 437.97", "portfolio": "E"}
