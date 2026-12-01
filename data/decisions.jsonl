@@ -949,3 +949,10 @@
 {"ts": "2026-12-01T19:38:45Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod głównymi średnimi, ale wybrane sektory jak biotech (LABU) i liderzy wzrostów (APP) wykazują silną siłę względną. Wykorzyst | Recenzja: Odrzuciłem nową pozycję BUY ze względu na brak wolnej gotówki (posiadamy tylko 44.55 USD przy małym kapitale) i słaby szerszy rynek poniż", "portfolio": "E"}
 {"ts": "2026-12-01T19:38:45Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymujemy zyskowną pozycję na APP zgodnie z silnym trendem wzrostowym i wiadomościami.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-01T19:38:45Z", "action": "WAIT", "ticker": "LABU", "reason": "AI: Odrzucam zakup LABU przy braku gotówki na nowe pozycje i silnym ryzyku szerokiego rynku poniżej średnich.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-01T19:54:00Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-01T19:54:00Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-01T19:54:00Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-01T19:54:00Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 428.05, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-01T19:54:00Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.81, szczyt 11.97", "portfolio": "D"}
+{"ts": "2026-12-01T19:54:00Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 254.52, szczyt 258.39", "portfolio": "D"}
+{"ts": "2026-12-01T19:54:00Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 428.05, szczyt 437.97", "portfolio": "E"}
