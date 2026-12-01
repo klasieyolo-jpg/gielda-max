@@ -935,3 +935,17 @@
 {"ts": "2026-12-01T19:23:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.79, szczyt 11.97", "portfolio": "D"}
 {"ts": "2026-12-01T19:23:41Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 253.79, szczyt 258.39", "portfolio": "D"}
 {"ts": "2026-12-01T19:23:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 426.87, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-01T19:38:45Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-01T19:38:45Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-01T19:38:45Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-01T19:38:45Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 427.71, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-01T19:38:45Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.77, szczyt 11.97", "portfolio": "D"}
+{"ts": "2026-12-01T19:38:45Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 253.86, szczyt 258.39", "portfolio": "D"}
+{"ts": "2026-12-01T19:38:45Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie silnego odreagowania krótkoterminowego powyżej średniej 20-dniowej, mimo słabości w długim terminie. Portfel składa się z aktualnych liderów wzrostu, co uzasadnia utrzymanie pozycji.", "portfolio": "D"}
+{"ts": "2026-12-01T19:38:45Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silna dynamika wzrostowa i pozytywne rekomendacje analityków (target 550 USD).", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-01T19:38:45Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Tesla utrzymuje impet powyżej SMA20, pozytywne odbicie na lewarowanym instrumencie.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-01T19:38:45Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Sektor biotechnologiczny wykazuje najsilniejsze odbicie krótkoterminowe (+28% w 5 dni).", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-01T19:38:45Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 427.71, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-01T19:38:45Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod głównymi średnimi, ale wybrane sektory jak biotech (LABU) i liderzy wzrostów (APP) wykazują silną siłę względną. Wykorzyst | Recenzja: Odrzuciłem nową pozycję BUY ze względu na brak wolnej gotówki (posiadamy tylko 44.55 USD przy małym kapitale) i słaby szerszy rynek poniż", "portfolio": "E"}
+{"ts": "2026-12-01T19:38:45Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymujemy zyskowną pozycję na APP zgodnie z silnym trendem wzrostowym i wiadomościami.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-01T19:38:45Z", "action": "WAIT", "ticker": "LABU", "reason": "AI: Odrzucam zakup LABU przy braku gotówki na nowe pozycje i silnym ryzyku szerokiego rynku poniżej średnich.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
