@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T19:11:06Z",
           "opened_day": "2026-11-24",
-          "last_price": 76.19000244140625
+          "last_price": 74.4489974975586
         }
       },
       "status": "ACTIVE",
@@ -208,7 +208,7 @@
       "last_interest_date": null
     },
     "D": {
-      "cash_usd": 0.0,
+      "cash_usd": -0.008658367846821424,
       "start_equity_usd": 73.83797243018822,
       "positions": {
         "APP": {
@@ -219,27 +219,27 @@
           "leverage": 1.0,
           "opened": "2026-11-27T16:02:21Z",
           "opened_day": "2026-11-27",
-          "last_price": 408.8800048828125
+          "last_price": 416.18499755859375
         },
         "TSLL": {
           "qty": 4.874001833511007,
           "entry": 11.025012849330903,
-          "peak": 11.420100212097168,
+          "peak": 11.46500015258789,
           "borrowed": 26.867966421060615,
           "leverage": 2.0,
           "opened": "2026-11-30T15:01:10Z",
           "opened_day": "2026-11-30",
-          "last_price": 11.34000015258789
+          "last_price": 11.46500015258789
         },
         "LABU": {
           "qty": 0.07800897591756024,
           "entry": 242.96890322113038,
-          "peak": 253.01370239257812,
+          "peak": 254.00999450683594,
           "borrowed": 12.635836880062126,
           "leverage": 3.0,
           "opened": "2026-11-30T15:01:10Z",
           "opened_day": "2026-11-30",
-          "last_price": 252.5850067138672
+          "last_price": 254.00999450683594
         }
       },
       "status": "ACTIVE",
@@ -247,10 +247,10 @@
         "date": "2026-11-30",
         "n": 4
       },
-      "last_interest_date": "2026-11-30"
+      "last_interest_date": "2026-12-01"
     },
     "E": {
-      "cash_usd": 44.55641784547325,
+      "cash_usd": 44.55224087748798,
       "start_equity_usd": 73.83797243018822,
       "positions": {
         "APP": {
@@ -261,7 +261,7 @@
           "leverage": 2.0,
           "opened": "2026-11-30T15:32:27Z",
           "opened_day": "2026-11-30",
-          "last_price": 408.8800048828125
+          "last_price": 416.18499755859375
         }
       },
       "status": "ACTIVE",
@@ -269,7 +269,7 @@
         "date": "2026-11-30",
         "n": 2
       },
-      "last_interest_date": "2026-11-30"
+      "last_interest_date": "2026-12-01"
     },
     "BENCH": {
       "cash_usd": 0.0,
@@ -283,7 +283,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 658.2899780273438
+          "last_price": 661.219970703125
         }
       },
       "status": "ACTIVE",
@@ -308,25 +308,19 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-11-30T21:00:43Z",
+  "last_tick": "2026-12-01T14:31:00Z",
   "last_ranking": [
     {
       "ticker": "APP",
-      "score": 0.4817,
-      "ret5": 0.174,
-      "ret20": 0.7894
+      "score": 0.4658,
+      "ret5": 0.113,
+      "ret20": 0.8186
     },
     {
       "ticker": "RIOT",
-      "score": 0.3133,
-      "ret5": 0.1587,
-      "ret20": 0.468
-    },
-    {
-      "ticker": "CVNA",
-      "score": 0.0778,
-      "ret5": 0.114,
-      "ret20": 0.0416
+      "score": 0.3927,
+      "ret5": 0.1376,
+      "ret20": 0.6478
     }
   ],
   "last_llm_ts": "2026-11-30T20:44:31Z"
