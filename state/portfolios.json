@@ -208,7 +208,7 @@
           "leverage": 1.0,
           "opened": "2026-11-27T16:02:21Z",
           "opened_day": "2026-11-27",
-          "last_price": 428.04998779296875
+          "last_price": 427.510009765625
         },
         "TSLL": {
           "qty": 4.874001833511007,
@@ -218,7 +218,7 @@
           "leverage": 2.0,
           "opened": "2026-11-30T15:01:10Z",
           "opened_day": "2026-11-30",
-          "last_price": 11.806599617004395
+          "last_price": 11.805000305175781
         },
         "LABU": {
           "qty": 0.07800897591756024,
@@ -228,7 +228,7 @@
           "leverage": 3.0,
           "opened": "2026-11-30T15:01:10Z",
           "opened_day": "2026-11-30",
-          "last_price": 254.5225067138672
+          "last_price": 254.9600067138672
         }
       },
       "status": "ACTIVE",
@@ -250,7 +250,7 @@
           "leverage": 2.0,
           "opened": "2026-11-30T15:32:27Z",
           "opened_day": "2026-11-30",
-          "last_price": 428.04998779296875
+          "last_price": 427.510009765625
         }
       },
       "status": "ACTIVE",
@@ -272,7 +272,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 670.0
+          "last_price": 669.5900268554688
         }
       },
       "status": "ACTIVE",
@@ -297,26 +297,26 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-01T19:54:00Z",
+  "last_tick": "2026-12-01T20:09:05Z",
   "last_ranking": [
     {
       "ticker": "APP",
-      "score": 0.5076,
-      "ret5": 0.1448,
-      "ret20": 0.8704
+      "score": 0.5057,
+      "ret5": 0.1433,
+      "ret20": 0.8681
     },
     {
       "ticker": "RIOT",
-      "score": 0.4352,
-      "ret5": 0.1723,
-      "ret20": 0.6981
+      "score": 0.4273,
+      "ret5": 0.1659,
+      "ret20": 0.6888
     },
     {
       "ticker": "CVNA",
-      "score": 0.0503,
-      "ret5": 0.0818,
-      "ret20": 0.0188
+      "score": 0.0524,
+      "ret5": 0.0839,
+      "ret20": 0.0208
     }
   ],
-  "last_llm_ts": "2026-12-01T19:38:45Z"
+  "last_llm_ts": "2026-12-01T20:09:05Z"
 }
