@@ -208,7 +208,7 @@
           "leverage": 1.0,
           "opened": "2026-11-27T16:02:21Z",
           "opened_day": "2026-11-27",
-          "last_price": 420.70001220703125
+          "last_price": 421.0
         },
         "TSLL": {
           "qty": 4.874001833511007,
@@ -218,7 +218,7 @@
           "leverage": 2.0,
           "opened": "2026-11-30T15:01:10Z",
           "opened_day": "2026-11-30",
-          "last_price": 11.835000038146973
+          "last_price": 11.84000015258789
         },
         "LABU": {
           "qty": 0.07800897591756024,
@@ -228,7 +228,7 @@
           "leverage": 3.0,
           "opened": "2026-11-30T15:01:10Z",
           "opened_day": "2026-11-30",
-          "last_price": 264.42999267578125
+          "last_price": 261.6099853515625
         }
       },
       "status": "ACTIVE",
@@ -250,7 +250,7 @@
           "leverage": 2.0,
           "opened": "2026-11-30T15:32:27Z",
           "opened_day": "2026-11-30",
-          "last_price": 420.70001220703125
+          "last_price": 421.0
         }
       },
       "status": "ACTIVE",
@@ -272,7 +272,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 665.4450073242188
+          "last_price": 663.8300170898438
         }
       },
       "status": "ACTIVE",
@@ -297,38 +297,38 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-02T15:16:35Z",
+  "last_tick": "2026-12-02T15:31:41Z",
   "last_ranking": [
     {
       "ticker": "APP",
-      "score": 0.4087,
-      "ret5": 0.1039,
-      "ret20": 0.7136
+      "score": 0.4097,
+      "ret5": 0.1047,
+      "ret20": 0.7148
     },
     {
       "ticker": "RIOT",
-      "score": 0.3345,
-      "ret5": 0.2326,
-      "ret20": 0.4365
+      "score": 0.3359,
+      "ret5": 0.2338,
+      "ret20": 0.4379
     },
     {
       "ticker": "LABU",
-      "score": 0.1076,
-      "ret5": 0.1188,
-      "ret20": 0.0964
+      "score": 0.0958,
+      "ret5": 0.1069,
+      "ret20": 0.0847
     },
     {
       "ticker": "CVNA",
-      "score": 0.0827,
-      "ret5": 0.1246,
-      "ret20": 0.0407
+      "score": 0.0821,
+      "ret5": 0.124,
+      "ret20": 0.0401
     },
     {
       "ticker": "TSLA",
-      "score": 0.0801,
-      "ret5": 0.0992,
-      "ret20": 0.0611
+      "score": 0.0807,
+      "ret5": 0.0997,
+      "ret20": 0.0616
     }
   ],
-  "last_llm_ts": "2026-12-02T15:01:14Z"
+  "last_llm_ts": "2026-12-02T15:31:41Z"
 }

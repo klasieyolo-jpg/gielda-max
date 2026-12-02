@@ -1015,3 +1015,14 @@
 {"ts": "2026-12-02T15:16:35Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.84, szczyt 11.97", "portfolio": "D"}
 {"ts": "2026-12-02T15:16:35Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 264.43, szczyt 269.49", "portfolio": "D"}
 {"ts": "2026-12-02T15:16:35Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 420.70, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-02T15:31:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 421.00, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-02T15:31:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.84, szczyt 11.97", "portfolio": "D"}
+{"ts": "2026-12-02T15:31:41Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 261.61, szczyt 269.49", "portfolio": "D"}
+{"ts": "2026-12-02T15:31:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w długoterminowym trendzie spadkowym (QQQ poniżej SMA50/200), jednak krótkoterminowe odbicie powyżej SMA20 pozwala na utrzymanie zyskownych pozycji agresywnych.", "portfolio": "D"}
+{"ts": "2026-12-02T15:31:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny trend wzrostowy i pozytywne rekomendacje analityków; cena powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-02T15:31:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Kontynuacja odbicia na Tesli, pozytywny momentum krótkoterminowy.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-02T15:31:41Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Sektor biotechnologiczny wykazuje siłę w krótkim terminie, pozycja jest zyskowna.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-02T15:31:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 421.00, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-02T15:31:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek główny jest pod kluczowymi średnimi, ale wybrane spółki growth (RKLB, APP) wykazują silną siłę względną i momentum. | Recenzja: Zablokowałem nowy zakup RKLB, ponieważ otwieranie pozycji w warunkach szerokiego trendu spadkowego na QQQ jest zbyt ryzykowne. Utrzymano jedynie zysku", "portfolio": "E"}
+{"ts": "2026-12-02T15:31:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzono utrzymanie zyskującej pozycji przy silnym trendzie.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-02T15:31:41Z", "action": "WAIT", "ticker": "RKLB", "reason": "AI: Odrzucono nowy zakup ze względu na silną bessa na szerokim rynku (QQQ poniżej średnich) i ryzyko nagłego cofnięcia.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
