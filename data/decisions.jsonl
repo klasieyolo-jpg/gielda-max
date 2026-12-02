@@ -1109,3 +1109,16 @@
 {"ts": "2026-12-02T18:24:35Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.41, szczyt 20.62", "portfolio": "D"}
 {"ts": "2026-12-02T18:24:35Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 424.27, szczyt 437.97", "portfolio": "E"}
 {"ts": "2026-12-02T18:24:35Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.41, szczyt 20.57", "portfolio": "E"}
+{"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 423.77, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.87, szczyt 11.98", "portfolio": "D"}
+{"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.38, szczyt 20.62", "portfolio": "D"}
+{"ts": "2026-12-02T18:39:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek podjął próbę odbicia krótkoterminowego powyżej SMA20, choć szerszy trend dla indeksu QQQ pozostaje słaby. Posiadane spółki o wysokiej zmienności realizują wysoki impet wzrostowy, dlatego utrzymuję pełne zaangażowanie.", "portfolio": "D"}
+{"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny impet (+11.2% 5d, +72.6% 20d) oraz dodatnia zyskowność pozycji, podtrzymuję pozycję.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Tesla wykazuje solidne odbicie w ujęciu 5-dniowym (+20.3%), pozycja generuje zysk.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "RIOT", "reason": "AI: Świeżo otwarta pozycja na silnej fali wzrostowej sektora wydobycia (+24.7% 5d).", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 423.77, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.38, szczyt 20.57", "portfolio": "E"}
+{"ts": "2026-12-02T18:39:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Mimo że szeroki rynek (QQQ) pozostaje pod głównymi średnimi długoterminowymi, widoczne jest silne krótkoterminowe odbicie na spółkach o wysokim beta.  | Recenzja: Odrzuciłem agresywne wejście w RKLB, ponieważ QQQ znajduje się poniżej średnich 50d, 100d i 200d, co czyni nowe zakupy ryzykownymi w obli", "portfolio": "E"}
+{"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymujemy pozycję zgodnie z silnym momentum.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "RIOT", "reason": "AI: Pozostajemy w pozycji na Riot.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-02T18:39:41Z", "action": "WAIT", "ticker": "RKLB", "reason": "AI: Odrzucam zakup RKLB przy szerszym rynku poniżej głównych średnich i wysokiej zmienności (ATR 8.2%).", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
