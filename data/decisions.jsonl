@@ -1122,3 +1122,8 @@
 {"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymujemy pozycję zgodnie z silnym momentum.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-02T18:39:41Z", "action": "HOLD", "ticker": "RIOT", "reason": "AI: Pozostajemy w pozycji na Riot.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-02T18:39:41Z", "action": "WAIT", "ticker": "RKLB", "reason": "AI: Odrzucam zakup RKLB przy szerszym rynku poniżej głównych średnich i wysokiej zmienności (ATR 8.2%).", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-02T18:56:10Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 424.25, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-02T18:56:10Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.93, szczyt 11.98", "portfolio": "D"}
+{"ts": "2026-12-02T18:56:10Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.43, szczyt 20.62", "portfolio": "D"}
+{"ts": "2026-12-02T18:56:10Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 424.25, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-02T18:56:10Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.43, szczyt 20.57", "portfolio": "E"}
