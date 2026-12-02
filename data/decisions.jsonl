@@ -1151,3 +1151,19 @@
 {"ts": "2026-12-02T19:27:20Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.67, szczyt 20.77", "portfolio": "D"}
 {"ts": "2026-12-02T19:27:20Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 423.73, szczyt 437.97", "portfolio": "E"}
 {"ts": "2026-12-02T19:27:20Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.67, szczyt 20.77", "portfolio": "E"}
+{"ts": "2026-12-02T19:42:25Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-02T19:42:25Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-02T19:42:25Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-02T19:42:25Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 422.93, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-02T19:42:25Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 12.01, szczyt 12.05", "portfolio": "D"}
+{"ts": "2026-12-02T19:42:25Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.63, szczyt 20.77", "portfolio": "D"}
+{"ts": "2026-12-02T19:42:25Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite): Rynek pozostaje w trendzie niepewnym poniżej średnich długoterminowych, ale wybrane aktywa wykazują silny impet wzrostowy. Utrzymuję agresywny portfel, czekając na rozwój sytuacji bez zwiększania zaangażowania przy braku gotówki.", "portfolio": "D"}
+{"ts": "2026-12-02T19:42:25Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja zyskuje, trend wzrostowy jest silny, brak przesłanek do zamykania.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-02T19:42:25Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Utrzymuję ekspozycję na Teslę, która wykazuje relatywną siłę.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-02T19:42:25Z", "action": "HOLD", "ticker": "RIOT", "reason": "AI: Sektor wydobywczy BTC wykazuje dużą zmienność i impet, trzymam mimo ryzyka.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-02T19:42:25Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 422.93, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-02T19:42:25Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.63, szczyt 20.77", "portfolio": "E"}
+{"ts": "2026-12-02T19:42:25Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek wykazuje mieszane nastroje, a QQQ utrzymuje się poniżej głównych średnich kroczących, choć widoczne są silne rajdy na wybranych spółkach growth  | Recenzja: Zatwierdzono propozycję agenta bez zmian. Strategia utrzymania zyskownej pozycji na APP i powstrzymania się od nowych zakupów przy braku ", "portfolio": "E"}
+{"ts": "2026-12-02T19:42:25Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja zyskuje, trend krótkoterminowy silny, utrzymujemy.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-02T19:42:25Z", "action": "HOLD", "ticker": "RIOT", "reason": "AI: Pozycja utrzymana w obliczu silnego ruchu w sektorze górników bitcoin.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-02T19:42:25Z", "action": "WAIT", "ticker": "RKLB", "reason": "AI: Zatwierdzono oczekiwanie na wolny slot dla RKLB przy zachowaniu obecnych pozycji.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
