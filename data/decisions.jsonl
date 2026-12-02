@@ -1092,3 +1092,15 @@
 {"ts": "2026-12-02T17:53:03Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.49, szczyt 20.62", "portfolio": "D"}
 {"ts": "2026-12-02T17:53:03Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 423.57, szczyt 437.97", "portfolio": "E"}
 {"ts": "2026-12-02T17:53:03Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.49, szczyt 20.57", "portfolio": "E"}
+{"ts": "2026-12-02T18:08:09Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 423.73, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-02T18:08:09Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.96, szczyt 11.98", "portfolio": "D"}
+{"ts": "2026-12-02T18:08:09Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.36, szczyt 20.62", "portfolio": "D"}
+{"ts": "2026-12-02T18:08:09Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Sektor spółek wzrostowych i technologicznych wykazuje silne odbicie krótkoterminowe mimo słabości długoterminowych średnich QQQ. Utrzymujemy pełne zaangażowanie w najsilniejszych liderach impulsowych.", "portfolio": "D"}
+{"ts": "2026-12-02T18:08:09Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja zyskowna (+6.5%), kontynuuje trend wzrostowy powyżej 20-dniowej średniej.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-02T18:08:09Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Dobra dynamika (+8.5%), kurs TSLA ubiega się o dalsze wzrosty nad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-02T18:08:09Z", "action": "HOLD", "ticker": "RIOT", "reason": "AI: Świeżo otwarta pozycja na lokalnym momentum sektora wydobywczo-AI, powstrzymujemy się od zmian.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-02T18:08:09Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 423.73, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-02T18:08:09Z", "action": "HOLD", "ticker": "RIOT", "reason": "ranking 2, cena 20.36, szczyt 20.57", "portfolio": "E"}
+{"ts": "2026-12-02T18:08:09Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Mimo krótkoterminowego odbicia QQQ i spółek technologicznych, szeroki rynek pozostaje poniżej średnich 50d, 100d i 200d, dlatego utrzymujemy dotychcza | Recenzja: Zatwierdzono propozycję agenta bez zmian. Brak nowych zakupów w warunkach rynku poniżej długoterminowych średnich jest bezpiecznym i praw", "portfolio": "E"}
+{"ts": "2026-12-02T18:08:09Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymanie zyskującej pozycji zgodnie z silnym momentum i trendem nad SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-02T18:08:09Z", "action": "HOLD", "ticker": "RIOT", "reason": "AI: Utrzymanie pozycji przy silnym zachowaniu sektora i trendzie nad SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
