@@ -1026,3 +1026,7 @@
 {"ts": "2026-12-02T15:31:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek główny jest pod kluczowymi średnimi, ale wybrane spółki growth (RKLB, APP) wykazują silną siłę względną i momentum. | Recenzja: Zablokowałem nowy zakup RKLB, ponieważ otwieranie pozycji w warunkach szerokiego trendu spadkowego na QQQ jest zbyt ryzykowne. Utrzymano jedynie zysku", "portfolio": "E"}
 {"ts": "2026-12-02T15:31:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzono utrzymanie zyskującej pozycji przy silnym trendzie.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-02T15:31:41Z", "action": "WAIT", "ticker": "RKLB", "reason": "AI: Odrzucono nowy zakup ze względu na silną bessa na szerokim rynku (QQQ poniżej średnich) i ryzyko nagłego cofnięcia.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-02T15:49:42Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 420.01, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-02T15:49:42Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking -, cena 11.90, szczyt 11.97", "portfolio": "D"}
+{"ts": "2026-12-02T15:49:42Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 263.00, szczyt 269.49", "portfolio": "D"}
+{"ts": "2026-12-02T15:49:42Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 420.01, szczyt 437.97", "portfolio": "E"}
