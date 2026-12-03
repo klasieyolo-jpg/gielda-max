@@ -208,7 +208,7 @@
           "leverage": 1.0,
           "opened": "2026-11-27T16:02:21Z",
           "opened_day": "2026-11-27",
-          "last_price": 400.8900146484375
+          "last_price": 399.70001220703125
         },
         "TSLL": {
           "qty": 4.874001833511007,
@@ -218,7 +218,7 @@
           "leverage": 2.0,
           "opened": "2026-11-30T15:01:10Z",
           "opened_day": "2026-11-30",
-          "last_price": 11.960000038146973
+          "last_price": 11.904999732971191
         },
         "IONQ": {
           "qty": 0.4673037492305864,
@@ -228,7 +228,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T15:01:10Z",
           "opened_day": "2026-12-03",
-          "last_price": 34.439998626708984
+          "last_price": 34.560001373291016
         }
       },
       "status": "ACTIVE",
@@ -250,7 +250,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T18:07:19Z",
           "opened_day": "2026-12-03",
-          "last_price": 400.8900146484375
+          "last_price": 399.70001220703125
         },
         "IONQ": {
           "qty": 1.202743037979819,
@@ -260,7 +260,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T18:07:19Z",
           "opened_day": "2026-12-03",
-          "last_price": 34.439998626708984
+          "last_price": 34.560001373291016
         }
       },
       "status": "ACTIVE",
@@ -282,7 +282,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 670.9251098632812
+          "last_price": 670.5599975585938
         }
       },
       "status": "ACTIVE",
@@ -307,43 +307,43 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-03T19:39:43Z",
+  "last_tick": "2026-12-03T19:55:18Z",
   "last_ranking": [
     {
       "ticker": "APP",
-      "score": 0.2666,
-      "ret5": 0.0579,
-      "ret20": 0.4752
+      "score": 0.2628,
+      "ret5": 0.0548,
+      "ret20": 0.4708
     },
     {
       "ticker": "RIOT",
-      "score": 0.2522,
-      "ret5": 0.2021,
-      "ret20": 0.3022
+      "score": 0.2528,
+      "ret5": 0.2027,
+      "ret20": 0.3029
     },
     {
       "ticker": "RKLB",
-      "score": 0.2181,
-      "ret5": 0.2837,
-      "ret20": 0.1526
+      "score": 0.2184,
+      "ret5": 0.284,
+      "ret20": 0.1529
     },
     {
       "ticker": "TSLL",
-      "score": 0.1983,
-      "ret5": 0.2432,
-      "ret20": 0.1533
+      "score": 0.1928,
+      "ret5": 0.2375,
+      "ret20": 0.148
     },
     {
       "ticker": "TSLA",
-      "score": 0.1113,
-      "ret5": 0.1186,
-      "ret20": 0.104
+      "score": 0.1084,
+      "ret5": 0.1157,
+      "ret20": 0.1011
     },
     {
       "ticker": "LABU",
-      "score": 0.0961,
-      "ret5": 0.1525,
-      "ret20": 0.0397
+      "score": 0.0994,
+      "ret5": 0.156,
+      "ret20": 0.0429
     }
   ],
   "last_llm_ts": "2026-12-03T19:39:43Z"
