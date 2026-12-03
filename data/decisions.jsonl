@@ -1258,3 +1258,7 @@
 {"ts": "2026-12-03T15:32:57Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 394.40, szczyt 437.97", "portfolio": "E"}
 {"ts": "2026-12-03T15:32:57Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek szerszy pozostaje pod presją średnich kroczących, ale wybrane sektory, takie jak technologie kosmiczne (RKLB) i kwantowe (IONQ), wykazują dużą d | Recenzja: Zatwierdzono propozycję utrzymania pozycji na APP, jako że szerszy rynek znajduje się w trendzie spadkowym (poniżej średnich 50d/100d/200", "portfolio": "E"}
 {"ts": "2026-12-03T15:32:57Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja na APP zostaje utrzymana zgodnie z planem, trend średnioterminowy pozostaje silny.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-03T15:48:34Z", "action": "HOLD", "ticker": "APP", "reason": "ranking -, cena 393.52, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-03T15:48:34Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 3, cena 11.97, szczyt 12.10", "portfolio": "D"}
+{"ts": "2026-12-03T15:48:34Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.05, szczyt 34.22", "portfolio": "D"}
+{"ts": "2026-12-03T15:48:34Z", "action": "HOLD", "ticker": "APP", "reason": "ranking -, cena 393.52, szczyt 437.97", "portfolio": "E"}
