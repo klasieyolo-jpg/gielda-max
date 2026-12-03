@@ -1248,3 +1248,13 @@
 {"ts": "2026-12-03T15:17:53Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 11.94, szczyt 12.10", "portfolio": "D"}
 {"ts": "2026-12-03T15:17:53Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 33.04, szczyt 33.04", "portfolio": "D"}
 {"ts": "2026-12-03T15:17:53Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 399.89, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-03T15:32:57Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 394.40, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-03T15:32:57Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 11.96, szczyt 12.10", "portfolio": "D"}
+{"ts": "2026-12-03T15:32:57Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 33.56, szczyt 33.78", "portfolio": "D"}
+{"ts": "2026-12-03T15:32:57Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek QQQ znajduje się w trendzie spadkowym poniżej kluczowych średnich, jednak obecne pozycje wykazują silną relatywną siłę. IONQ jest obecnie liderem narracyjnym ze względu na 'quantum scare', co uzasadnia agresywne trzymanie pozycji.", "portfolio": "D"}
+{"ts": "2026-12-03T15:32:57Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny trend wzrostowy i wsparcie instytucjonalne (Ray Dalio), cena powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T15:32:57Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Utrzymanie zyskownej pozycji przy silnym krótkoterminowym impecie Tesli.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T15:32:57Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Ekstremalny popyt na spółki kwantowe wywołany obawami o bezpieczeństwo szyfrowania.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T15:32:57Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 394.40, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-03T15:32:57Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek szerszy pozostaje pod presją średnich kroczących, ale wybrane sektory, takie jak technologie kosmiczne (RKLB) i kwantowe (IONQ), wykazują dużą d | Recenzja: Zatwierdzono propozycję utrzymania pozycji na APP, jako że szerszy rynek znajduje się w trendzie spadkowym (poniżej średnich 50d/100d/200", "portfolio": "E"}
+{"ts": "2026-12-03T15:32:57Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja na APP zostaje utrzymana zgodnie z planem, trend średnioterminowy pozostaje silny.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
