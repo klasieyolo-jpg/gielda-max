@@ -1429,3 +1429,11 @@
 {"ts": "2026-12-03T20:41:34Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod kluczowymi średnimi, ale wybrane sektory technologiczne i kosmiczne wykazują dużą siłę względną. Utrzymujemy obecne agresy | Recenzja: Zatwierdzono propozycję agenta bez zmian, dodając wagi do otwartych pozycji, ponieważ wykazują one dużą siłę względną w środowisku spadko", "portfolio": "E"}
 {"ts": "2026-12-03T20:41:34Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silne fundamenty i przepływy pieniężne uzasadniają utrzymanie pozycji mimo słabości szerokiego rynku.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-03T20:41:34Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Silny trend wzrostowy napędzany sektorem technologii kwantowych, pozycja zyskowna, trzymamy.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-03T20:57:10Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-03T20:57:10Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-03T20:57:10Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-03T20:57:10Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 400.23, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-03T20:57:10Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 11.94, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-03T20:57:10Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.80, szczyt 35.00", "portfolio": "D"}
+{"ts": "2026-12-03T20:57:10Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 400.23, szczyt 404.90", "portfolio": "E"}
+{"ts": "2026-12-03T20:57:10Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.80, szczyt 35.00", "portfolio": "E"}
