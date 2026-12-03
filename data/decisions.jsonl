@@ -1287,3 +1287,6 @@
 {"ts": "2026-12-03T16:34:34Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 393.95, szczyt 437.97", "portfolio": "E"}
 {"ts": "2026-12-03T16:34:34Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Ogólny sentyment rynkowy jest mieszany, a główne indeksy pozostają poniżej średnich kroczących przy jednoczesnym silnym wzroście momentum w wybranych  | Recenzja: Odrzuciłem bierność agenta i zamknąłem pozycję APP, ponieważ rynek jest w wyraźnym trendzie spadkowym poniżej kluczowych średnich, a utrz", "portfolio": "E"}
 {"ts": "2026-12-03T16:34:34Z", "action": "CLOSE", "ticker": "APP", "reason": "AI: Zamykam słabnącą pozycję w obliczu ujemnego trendu szerszego rynku (QQQ poniżej średnich 50d/100d/200d) i narastającej straty.", "pnl_usd": -1.3, "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-03T16:52:29Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 395.10, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-03T16:52:29Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 12.16, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-03T16:52:29Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.22, szczyt 34.30", "portfolio": "D"}
