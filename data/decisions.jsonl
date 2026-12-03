@@ -1345,3 +1345,18 @@
 {"ts": "2026-12-03T18:53:28Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.98, szczyt 34.99", "portfolio": "D"}
 {"ts": "2026-12-03T18:53:28Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 399.11, szczyt 404.90", "portfolio": "E"}
 {"ts": "2026-12-03T18:53:28Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.98, szczyt 34.99", "portfolio": "E"}
+{"ts": "2026-12-03T19:08:34Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-03T19:08:34Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-03T19:08:34Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 399.25, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 12.07, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.88, szczyt 35.00", "portfolio": "D"}
+{"ts": "2026-12-03T19:08:34Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Szeroki rynek (QQQ) pozostaje w trendzie spadkowym długoterminowo, jednak krótkoterminowe odbicie nad SMA20 i specyficzne katalizatory sektorowe (kwantowe, ad-tech) uzasadniają utrzymanie agresywnych pozycji.", "portfolio": "D"}
+{"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Bardzo silne wyniki finansowe i przepływy pieniężne (1.4 mld USD) wspierają dalsze wzrosty mimo słabości szerokiego rynku.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Tesla utrzymuje się powyżej SMA20, a wysoka zmienność TSLL pozwala na agresywną akumulację zysku w krótkim terminie.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Potężne momentum (+48% w 5 dni) napędzane strachem o szyfrowanie kwantowe; pozycja wykazuje silną przewagę rynkową.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 399.25, szczyt 404.90", "portfolio": "E"}
+{"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.88, szczyt 35.00", "portfolio": "E"}
+{"ts": "2026-12-03T19:08:34Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod średnimi, ale wybrane sektory technologiczne i kwantowe wykazują silną siłę relatywną. Zarządzamy ryzykiem na otwartych po | Recenzja: Zatwierdzono propozycję agenta bez zmian. Pozycje są prawidłowo zarządzane przy zachowaniu obecnego ryzyka.", "portfolio": "E"}
+{"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silne przepływy pieniężne i momentum, trzymamy pozycję.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Zyskowna pozycja wspierana przez silny popyt na sektory kwantowe.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
