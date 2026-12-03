@@ -1277,3 +1277,13 @@
 {"ts": "2026-12-03T16:19:28Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 12.01, szczyt 12.10", "portfolio": "D"}
 {"ts": "2026-12-03T16:19:28Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 33.11, szczyt 34.22", "portfolio": "D"}
 {"ts": "2026-12-03T16:19:28Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 394.21, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-03T16:34:34Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 393.95, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-03T16:34:34Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 11.93, szczyt 12.10", "portfolio": "D"}
+{"ts": "2026-12-03T16:34:34Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 33.28, szczyt 34.22", "portfolio": "D"}
+{"ts": "2026-12-03T16:34:34Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek QQQ wykazuje krótkoterminową siłę mimo negatywnych trendów długookresowych; rotacja kapitału z krypto do technologii kwantowych sprzyja obecnym pozycjom.", "portfolio": "D"}
+{"ts": "2026-12-03T16:34:34Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymanie silnego trendu wzrostowego w sektorze AI i wsparcie instytucjonalne.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T16:34:34Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Silne odbicie Tesli w krótkim terminie, pozytywny momentum powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T16:34:34Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Gwałtowny wzrost zainteresowania sektorem kwantowym jako alternatywą dla kryptowalut.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T16:34:34Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 393.95, szczyt 437.97", "portfolio": "E"}
+{"ts": "2026-12-03T16:34:34Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Ogólny sentyment rynkowy jest mieszany, a główne indeksy pozostają poniżej średnich kroczących przy jednoczesnym silnym wzroście momentum w wybranych  | Recenzja: Odrzuciłem bierność agenta i zamknąłem pozycję APP, ponieważ rynek jest w wyraźnym trendzie spadkowym poniżej kluczowych średnich, a utrz", "portfolio": "E"}
+{"ts": "2026-12-03T16:34:34Z", "action": "CLOSE", "ticker": "APP", "reason": "AI: Zamykam słabnącą pozycję w obliczu ujemnego trendu szerszego rynku (QQQ poniżej średnich 50d/100d/200d) i narastającej straty.", "pnl_usd": -1.3, "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
