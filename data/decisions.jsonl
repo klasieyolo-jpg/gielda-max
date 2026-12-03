@@ -1328,3 +1328,15 @@
 {"ts": "2026-12-03T18:22:41Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 33.74, szczyt 34.33", "portfolio": "D"}
 {"ts": "2026-12-03T18:22:41Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 404.18, szczyt 404.56", "portfolio": "E"}
 {"ts": "2026-12-03T18:22:41Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 33.74, szczyt 33.92", "portfolio": "E"}
+{"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 399.92, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 12.09, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 33.99, szczyt 34.33", "portfolio": "D"}
+{"ts": "2026-12-03T18:37:48Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek wykazuje silne krótkoterminowe odbicie (QQQ powyżej SMA20), mimo słabości w długim terminie. Utrzymujemy zyskowne pozycje o najwyższej sile relatywnej.", "portfolio": "D"}
+{"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silne fundamenty (przepływy pieniężne) i stabilny trend wzrostowy powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Pozycja zyskowna, Tesla utrzymuje silny impet krótkoterminowy.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Główny beneficjent obecnego trendu na komputery kwantowe, ekstremalnie silny impet 5-dniowy.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 399.92, szczyt 404.90", "portfolio": "E"}
+{"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 33.99, szczyt 34.17", "portfolio": "E"}
+{"ts": "2026-12-03T18:37:48Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod średnimi, ale wybrane akcje technologiczne i kwantowe silnie rosną. Utrzymujemy obecne pozycje przy wysokiej zmienności. | Recenzja: Zatwierdzono propozycję agenta, dodając odpowiednie wagi do otwartych pozycji, aby odzwierciedlić zaangażowanie kapitału przy zachowaniu os", "portfolio": "E"}
+{"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymanie pozycji przy silnych fundamentach i wsparciu średniej kroczącej.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymanie pozycji wspieranej silnym sentymentem wokół technologii kwantowych.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
