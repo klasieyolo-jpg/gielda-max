@@ -1340,3 +1340,8 @@
 {"ts": "2026-12-03T18:37:48Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod średnimi, ale wybrane akcje technologiczne i kwantowe silnie rosną. Utrzymujemy obecne pozycje przy wysokiej zmienności. | Recenzja: Zatwierdzono propozycję agenta, dodając odpowiednie wagi do otwartych pozycji, aby odzwierciedlić zaangażowanie kapitału przy zachowaniu os", "portfolio": "E"}
 {"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymanie pozycji przy silnych fundamentach i wsparciu średniej kroczącej.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-03T18:37:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymanie pozycji wspieranej silnym sentymentem wokół technologii kwantowych.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-03T18:53:28Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 399.11, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-03T18:53:28Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 12.10, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-03T18:53:28Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.98, szczyt 34.99", "portfolio": "D"}
+{"ts": "2026-12-03T18:53:28Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 399.11, szczyt 404.90", "portfolio": "E"}
+{"ts": "2026-12-03T18:53:28Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.98, szczyt 34.99", "portfolio": "E"}
