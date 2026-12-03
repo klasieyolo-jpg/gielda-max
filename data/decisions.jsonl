@@ -1273,3 +1273,7 @@
 {"ts": "2026-12-03T16:03:38Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod presją poniżej średnich, ale wybrane spółki technologiczne i kwantowe wykazują ogromną siłę względną. Agresywnie wykorzyst | Recenzja: Odrzuciłem agresywny zakup IONQ, ponieważ przy braku kapitału i bessie na szerokim rynku pogoń za ruchem kwantowym to zbyt duże ryzyko.", "portfolio": "E"}
 {"ts": "2026-12-03T16:03:38Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Trzymamy obecną pozycję APP zgodnie z planem.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-03T16:03:38Z", "action": "WAIT", "ticker": "IONQ", "reason": "AI: Odrzucam zakup IONQ przy obecnej gotówce i ekstremalnej zmienności szerokiego rynku poniżej średnich.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-03T16:19:28Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 394.21, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-03T16:19:28Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 12.01, szczyt 12.10", "portfolio": "D"}
+{"ts": "2026-12-03T16:19:28Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 33.11, szczyt 34.22", "portfolio": "D"}
+{"ts": "2026-12-03T16:19:28Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 394.21, szczyt 437.97", "portfolio": "E"}
