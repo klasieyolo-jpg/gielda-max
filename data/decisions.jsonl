@@ -1360,3 +1360,11 @@
 {"ts": "2026-12-03T19:08:34Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod średnimi, ale wybrane sektory technologiczne i kwantowe wykazują silną siłę relatywną. Zarządzamy ryzykiem na otwartych po | Recenzja: Zatwierdzono propozycję agenta bez zmian. Pozycje są prawidłowo zarządzane przy zachowaniu obecnego ryzyka.", "portfolio": "E"}
 {"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silne przepływy pieniężne i momentum, trzymamy pozycję.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-03T19:08:34Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Zyskowna pozycja wspierana przez silny popyt na sektory kwantowe.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-03T19:24:37Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-03T19:24:37Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-03T19:24:37Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-03T19:24:37Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 398.73, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-03T19:24:37Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 4, cena 12.04, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-03T19:24:37Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.50, szczyt 35.00", "portfolio": "D"}
+{"ts": "2026-12-03T19:24:37Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 398.73, szczyt 404.90", "portfolio": "E"}
+{"ts": "2026-12-03T19:24:37Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 34.50, szczyt 35.00", "portfolio": "E"}
