@@ -1611,3 +1611,9 @@
 {"ts": "2026-12-04T20:43:21Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Mimo spadku, cena pozostaje powyżej SMA20, a sektor kwantowy przyciąga uwagę inwestorów.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
 {"ts": "2026-12-04T20:43:21Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite): Szeroki rynek pozostaje pod presją poniżej średnich, ale wybrane sektory jak biotechnologia (LABU) pokazują relatywną siłę i wysokie krótkoterminowe m | Recenzja: Odrzucono propozycję zakupu LABU z dźwignią 3x, ponieważ handel wbrew spadkowemu trendowi głównego indeksu (QQQ poniżej SMA 50/100/200) p", "portfolio": "E"}
 {"ts": "2026-12-04T20:43:21Z", "action": "WAIT", "ticker": "LABU", "reason": "AI: Szeroki rynek QQQ jest poniżej wszystkich ważnych średnich kroczących (50d, 100d, 200d), co czyni zakupy wysokiego ryzyka spekulacją przeciw trendowi. Czekamy na lepsze warunki makro.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-04T20:58:42Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-04T20:58:42Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-04T20:58:42Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 38.79, szczyt 39.29", "portfolio": "C"}
+{"ts": "2026-12-04T20:58:42Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 1, cena 11.18, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-04T20:58:42Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 3, cena 30.76, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-04T20:58:42Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 272.70, szczyt 275.89", "portfolio": "D"}
