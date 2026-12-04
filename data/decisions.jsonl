@@ -1494,3 +1494,12 @@
 {"ts": "2026-12-04T16:18:05Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 3, cena 11.23, szczyt 12.21", "portfolio": "D"}
 {"ts": "2026-12-04T16:18:05Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 35.16, szczyt 35.36", "portfolio": "D"}
 {"ts": "2026-12-04T16:18:05Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 35.16, szczyt 35.36", "portfolio": "E"}
+{"ts": "2026-12-04T16:33:11Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 3, cena 11.28, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-04T16:33:11Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 35.15, szczyt 35.36", "portfolio": "D"}
+{"ts": "2026-12-04T16:33:11Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Indeks QQQ pozostaje pod kluczowymi średnimi długoterminowymi (50d, 100d, 200d), co wskazuje na ryzyko rynkowe. Utrzymujemy zyskowne pozycje relatywnej siły i pozostawiamy bufor gotówkowy.", "portfolio": "D"}
+{"ts": "2026-12-04T16:33:11Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Pozycja przynosi zysk, kurs znajduje się nad SMA20 mimo osłabienia indeksów.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-04T16:33:11Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Silne momentum 5-dniowe i szybki zysk od wejścia; kontynuujemy trend.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-04T16:33:11Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 35.15, szczyt 35.36", "portfolio": "E"}
+{"ts": "2026-12-04T16:33:11Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Mimo że główny indeks QQQ znajduje się poniżej kluczowych długoterminowych średnich, wybrane spółki wzrostowe i tematyczne wykazują bardzo silny impet | Recenzja: Zablokowałem próbę dokupienia TSLL, ponieważ ogólny trend rynkowy (QQQ pod wszystkimi głównymi średnimi) uniemożliwia bezpieczne otwieran", "portfolio": "E"}
+{"ts": "2026-12-04T16:33:11Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymanie zyskownej pozycji z silnym impetem powyżej SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-04T16:33:11Z", "action": "WAIT", "ticker": "TSLL", "reason": "AI: Odrzucam zakup TSLL przy szerokim rynku poniżej średnich 50d/100d/200d, aby nie ryzykować kapitału wbrew trendowi.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
