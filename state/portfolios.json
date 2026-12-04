@@ -197,7 +197,7 @@
       "last_interest_date": null
     },
     "D": {
-      "cash_usd": 0.0,
+      "cash_usd": -0.007558043299141536,
       "start_equity_usd": 73.83797243018822,
       "positions": {
         "APP": {
@@ -208,7 +208,7 @@
           "leverage": 1.0,
           "opened": "2026-11-27T16:02:21Z",
           "opened_day": "2026-11-27",
-          "last_price": 400.8299865722656
+          "last_price": 398.0899963378906
         },
         "TSLL": {
           "qty": 4.874001833511007,
@@ -218,7 +218,7 @@
           "leverage": 2.0,
           "opened": "2026-11-30T15:01:10Z",
           "opened_day": "2026-11-30",
-          "last_price": 11.930000305175781
+          "last_price": 11.880000114440918
         },
         "IONQ": {
           "qty": 0.4673037492305864,
@@ -228,7 +228,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T15:01:10Z",
           "opened_day": "2026-12-03",
-          "last_price": 34.63999938964844
+          "last_price": 34.05500030517578
         }
       },
       "status": "ACTIVE",
@@ -236,10 +236,10 @@
         "date": "2026-12-03",
         "n": 2
       },
-      "last_interest_date": "2026-12-03"
+      "last_interest_date": "2026-12-04"
     },
     "E": {
-      "cash_usd": 21.127844461146704,
+      "cash_usd": 21.118895004120564,
       "start_equity_usd": 73.83797243018822,
       "positions": {
         "APP": {
@@ -250,7 +250,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T18:07:19Z",
           "opened_day": "2026-12-03",
-          "last_price": 400.8299865722656
+          "last_price": 398.0899963378906
         },
         "IONQ": {
           "qty": 1.202743037979819,
@@ -260,7 +260,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T18:07:19Z",
           "opened_day": "2026-12-03",
-          "last_price": 34.63999938964844
+          "last_price": 34.05500030517578
         }
       },
       "status": "ACTIVE",
@@ -268,7 +268,7 @@
         "date": "2026-12-03",
         "n": 4
       },
-      "last_interest_date": "2026-12-03"
+      "last_interest_date": "2026-12-04"
     },
     "BENCH": {
       "cash_usd": 0.0,
@@ -282,7 +282,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 672.1599731445312
+          "last_price": 661.469970703125
         }
       },
       "status": "ACTIVE",
@@ -307,43 +307,55 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-03T21:00:15Z",
+  "last_tick": "2026-12-04T14:31:00Z",
   "last_ranking": [
     {
-      "ticker": "RIOT",
-      "score": 0.2769,
-      "ret5": 0.2258,
-      "ret20": 0.3279
-    },
-    {
-      "ticker": "APP",
-      "score": 0.2664,
-      "ret5": 0.0577,
-      "ret20": 0.475
-    },
-    {
-      "ticker": "RKLB",
-      "score": 0.2135,
-      "ret5": 0.2788,
-      "ret20": 0.1482
+      "ticker": "IONQ",
+      "score": 0.3262,
+      "ret5": 0.3638,
+      "ret20": 0.2885
     },
     {
       "ticker": "TSLL",
-      "score": 0.1953,
-      "ret5": 0.2401,
-      "ret20": 0.1504
-    },
-    {
-      "ticker": "TSLA",
-      "score": 0.1101,
-      "ret5": 0.1174,
-      "ret20": 0.1027
+      "score": 0.2916,
+      "ret5": 0.1165,
+      "ret20": 0.4667
     },
     {
       "ticker": "LABU",
-      "score": 0.1025,
-      "ret5": 0.1592,
-      "ret20": 0.0458
+      "score": 0.2353,
+      "ret5": 0.1414,
+      "ret20": 0.3292
+    },
+    {
+      "ticker": "RIOT",
+      "score": 0.2292,
+      "ret5": 0.1195,
+      "ret20": 0.3388
+    },
+    {
+      "ticker": "RKLB",
+      "score": 0.229,
+      "ret5": 0.167,
+      "ret20": 0.291
+    },
+    {
+      "ticker": "TSLA",
+      "score": 0.1468,
+      "ret5": 0.0599,
+      "ret20": 0.2336
+    },
+    {
+      "ticker": "PLTR",
+      "score": 0.1079,
+      "ret5": 0.0497,
+      "ret20": 0.1661
+    },
+    {
+      "ticker": "APP",
+      "score": 0.0576,
+      "ret5": -0.0028,
+      "ret20": 0.1179
     }
   ],
   "last_llm_ts": "2026-12-03T20:41:34Z"
