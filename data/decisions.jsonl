@@ -1478,3 +1478,7 @@
 {"ts": "2026-12-04T15:31:46Z", "action": "CLOSE", "ticker": "APP", "reason": "AI: Zatwierdzone zamknięcie pozycji na APP ze względu na słabość i przebicie średniej SMA20.", "pnl_usd": -2.12, "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-04T15:31:46Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymujemy istniejącą pozycję na IONQ, która wykazuje zysk i silny trend.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-04T15:31:46Z", "action": "WAIT", "ticker": "LABU", "reason": "AI: Odrzucam nowy zakup LABU ze względu na zasadę zakazu dodawania nowych pozycji w trybie agresywnego zarządzania ryzykiem przy słabym szerokim rynku (QQQ poniżej średnich).", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-04T15:47:13Z", "action": "HOLD", "ticker": "APP", "reason": "ranking -, cena 379.47, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-04T15:47:13Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 3, cena 11.14, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-04T15:47:13Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 34.96, szczyt 35.22", "portfolio": "D"}
+{"ts": "2026-12-04T15:47:13Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 34.96, szczyt 35.22", "portfolio": "E"}
