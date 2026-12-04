@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-04T19:09:12Z",
           "opened_day": "2026-12-04",
-          "last_price": 38.789878845214844
+          "last_price": 38.66999816894531
         }
       },
       "status": "ACTIVE",
@@ -219,7 +219,7 @@
           "leverage": 2.0,
           "opened": "2026-11-30T15:01:10Z",
           "opened_day": "2026-11-30",
-          "last_price": 11.225000381469727
+          "last_price": 11.240799903869629
         },
         "IONQ": {
           "qty": 0.4673037492305864,
@@ -229,7 +229,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T15:01:10Z",
           "opened_day": "2026-12-03",
-          "last_price": 34.810001373291016
+          "last_price": 34.20500183105469
         }
       },
       "status": "ACTIVE",
@@ -262,7 +262,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 656.9199829101562
+          "last_price": 657.8099975585938
         }
       },
       "status": "ACTIVE",
@@ -287,50 +287,50 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-04T19:25:37Z",
+  "last_tick": "2026-12-04T19:40:41Z",
   "last_ranking": [
     {
       "ticker": "IONQ",
-      "score": 0.3556,
-      "ret5": 0.3941,
-      "ret20": 0.3171
+      "score": 0.332,
+      "ret5": 0.3698,
+      "ret20": 0.2942
     },
     {
       "ticker": "TSLL",
-      "score": 0.2204,
-      "ret5": 0.055,
-      "ret20": 0.3858
+      "score": 0.2221,
+      "ret5": 0.0565,
+      "ret20": 0.3878
     },
     {
       "ticker": "LABU",
-      "score": 0.2181,
-      "ret5": 0.1256,
-      "ret20": 0.3107
+      "score": 0.2189,
+      "ret5": 0.1263,
+      "ret20": 0.3115
     },
     {
       "ticker": "RKLB",
-      "score": 0.1887,
-      "ret5": 0.1287,
-      "ret20": 0.2487
+      "score": 0.19,
+      "ret5": 0.1299,
+      "ret20": 0.2501
     },
     {
       "ticker": "RIOT",
-      "score": 0.1813,
-      "ret5": 0.0759,
-      "ret20": 0.2866
+      "score": 0.1887,
+      "ret5": 0.0827,
+      "ret20": 0.2947
     },
     {
       "ticker": "TSLA",
-      "score": 0.1147,
-      "ret5": 0.0303,
-      "ret20": 0.1991
+      "score": 0.1157,
+      "ret5": 0.0312,
+      "ret20": 0.2002
     },
     {
       "ticker": "PLTR",
-      "score": 0.1005,
-      "ret5": 0.0427,
-      "ret20": 0.1583
+      "score": 0.1001,
+      "ret5": 0.0423,
+      "ret20": 0.1579
     }
   ],
-  "last_llm_ts": "2026-12-04T19:09:12Z"
+  "last_llm_ts": "2026-12-04T19:40:41Z"
 }
