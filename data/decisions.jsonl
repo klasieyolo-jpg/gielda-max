@@ -1530,3 +1530,5 @@
 {"ts": "2026-12-04T17:34:19Z", "action": "WAIT", "ticker": "TSLL", "reason": "AI: Odrzucam zakup TSLL przy spadkowym trendzie szerokiego rynku QQQ, pogoń za ruchem na wysoce zmiennym lewarowanym ETF jest zbyt ryzykowna.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
 {"ts": "2026-12-04T17:36:40Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 3, cena 11.18, szczyt 12.21", "portfolio": "D"}
 {"ts": "2026-12-04T17:36:40Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 35.63, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-04T17:51:50Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 3, cena 11.16, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-04T17:51:50Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 35.21, szczyt 36.18", "portfolio": "D"}
