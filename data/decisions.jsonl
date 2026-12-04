@@ -1447,3 +1447,16 @@
 {"ts": "2026-12-04T14:46:07Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 34.56, szczyt 35.00", "portfolio": "D"}
 {"ts": "2026-12-04T14:46:07Z", "action": "HOLD", "ticker": "APP", "reason": "ranking -, cena 393.73, szczyt 406.57", "portfolio": "E"}
 {"ts": "2026-12-04T14:46:07Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 34.56, szczyt 35.00", "portfolio": "E"}
+{"ts": "2026-12-04T15:01:13Z", "action": "HOLD", "ticker": "APP", "reason": "ranking -, cena 391.39, szczyt 437.97", "portfolio": "D"}
+{"ts": "2026-12-04T15:01:13Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 3, cena 11.23, szczyt 12.21", "portfolio": "D"}
+{"ts": "2026-12-04T15:01:13Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 34.23, szczyt 35.00", "portfolio": "D"}
+{"ts": "2026-12-04T15:01:13Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): QQQ pozostaje słaby i znajduje się pod kluczowymi średnimi kroczącymi, jednak wybrane spółki technologiczne wykazują relatywną siłę. Utrzymujemy komplet trzech pozycji bez wprowadzania zmian.", "portfolio": "D"}
+{"ts": "2026-12-04T15:01:13Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja blisko progu wejścia, brak przesłanek do gwałtownej sprzedaży.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-04T15:01:13Z", "action": "HOLD", "ticker": "TSLL", "reason": "AI: Pozycja na plusie, utrzymuje trend powyżej średniej 20d.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-04T15:01:13Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Silny wzrostowy impet (+5% zysku), kontynuacja ruchu.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-04T15:01:13Z", "action": "HOLD", "ticker": "APP", "reason": "ranking -, cena 391.39, szczyt 406.57", "portfolio": "E"}
+{"ts": "2026-12-04T15:01:13Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 34.23, szczyt 35.00", "portfolio": "E"}
+{"ts": "2026-12-04T15:01:13Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologiczny (QQQ) pozostaje słaby poniżej kluczowych średnich, ale wybrane sektory jak biotech (LABU) pokazują silną siłę względną. Wykorzyst | Recenzja: Odrzuciłem nową pozycję na LABU, ponieważ QQQ notowany jest poniżej wszystkich ważnych średnich kroczących (50d, 100d, 200d), co czyni za", "portfolio": "E"}
+{"ts": "2026-12-04T15:01:13Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymanie pozycji mimo lekkiego spadku pod SMA20, brak przekroczenia SL.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-04T15:01:13Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Pozycja na plusie, wysoki pęd 5d i kurs utrzymuje się nad SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-04T15:01:13Z", "action": "WAIT", "ticker": "LABU", "reason": "AI: Odrzucam zakup LABU przy szerszym trendzie spadkowym QQQ poniżej wszystkich średnich – wchodzenie w longi na rynku niedźwiedzia to pogoń za złudną siłą.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
