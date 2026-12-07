@@ -1640,3 +1640,17 @@
 {"ts": "2026-12-07T15:16:41Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.46, szczyt 46.54", "portfolio": "D"}
 {"ts": "2026-12-07T15:16:41Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 32.22, szczyt 32.92", "portfolio": "E"}
 {"ts": "2026-12-07T15:16:41Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 179.10, szczyt 180.93", "portfolio": "E"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.66, szczyt 39.86", "portfolio": "C"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 3, cena 30.46, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 256.67, szczyt 275.89", "portfolio": "D"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.40, szczyt 46.54", "portfolio": "D"}
+{"ts": "2026-12-07T15:31:48Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek technologiczny (QQQ) pozostaje w słabości poniżej średnich 50, 100 i 200-sesyjnych, co sprzyja pozycji zniżkowej SQQQ. IONQ oraz LABU utrzymują pozytywny układ techniczny powyżej SMA20, co uzasadnia pozostanie w pozycjach.", "portfolio": "D"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Cena powyżej SMA20, pozytywne wiadomości rynkowe o nowych kontraktach quantum.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Utrzymuje się powyżej SMA20, sektory medyczne/biotech wykazują względną siłę.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zabezpieczenie przed spadkami QQQ, które znajduje się pod kluczowymi średnimi kroczącymi.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 3, cena 30.46, szczyt 32.92", "portfolio": "E"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 178.71, szczyt 180.93", "portfolio": "E"}
+{"ts": "2026-12-07T15:31:48Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek QQQ znajduje się w trendzie spadkowym poniżej kluczowych średnich kroczących. Utrzymujemy dotychczasowe pozycje w IONQ i PLTR, obserwując reakcj | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ rozsądnie utrzymuje obecne pozycje i zachowuje gotówkę w warunkach spadkowego trendu r", "portfolio": "E"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymujemy pozycję zgodnie z planem, mimo bieżącej zmienności.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymujemy stabilną pozycję w obliczu silnego trendu rynkowego.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-07T15:31:48Z", "action": "WAIT", "ticker": "SQQQ", "reason": "AI: Oczekujemy na rozwój sytuacji rynkowej bez angażowania nowej gotówki.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
