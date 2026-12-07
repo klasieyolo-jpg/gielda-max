@@ -1654,3 +1654,9 @@
 {"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymujemy pozycję zgodnie z planem, mimo bieżącej zmienności.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-07T15:31:48Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymujemy stabilną pozycję w obliczu silnego trendu rynkowego.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-07T15:31:48Z", "action": "WAIT", "ticker": "SQQQ", "reason": "AI: Oczekujemy na rozwój sytuacji rynkowej bez angażowania nowej gotówki.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-07T15:47:16Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.92, szczyt 39.92", "portfolio": "C"}
+{"ts": "2026-12-07T15:47:16Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 4, cena 30.12, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-07T15:47:16Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 1, cena 255.63, szczyt 275.89", "portfolio": "D"}
+{"ts": "2026-12-07T15:47:16Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.80, szczyt 46.80", "portfolio": "D"}
+{"ts": "2026-12-07T15:47:16Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 4, cena 30.12, szczyt 32.92", "portfolio": "E"}
+{"ts": "2026-12-07T15:47:16Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 177.01, szczyt 180.93", "portfolio": "E"}
