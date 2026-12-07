@@ -1634,3 +1634,9 @@
 {"ts": "2026-12-07T15:01:14Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Szeroki rynek (QQQ) pozostaje w silnym trendzie spadkowym poniżejkluczowych średnich, co nakazuje ostrożność. Wybieram spółki wykazujące silne indywid | Recenzja: Odrzuciłem zbyt agresywną dźwignię i skorygowałem wagi pozycji, ponieważ QQQ jest głęboko poniżej wszystkich średnich kroczących, co czyn", "portfolio": "E"}
 {"ts": "2026-12-07T15:01:14Z", "action": "BUY", "ticker": "IONQ", "reason": "AI: Zmniejszam wagę i dźwignię dla IONQ z uwagi na ogólny silny trend spadkowy szerokiego rynku (QQQ poniżej średnich). (waga 30%, dźwignia 1x)", "margin_usd": 18.53, "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
 {"ts": "2026-12-07T15:01:14Z", "action": "BUY", "ticker": "PLTR", "reason": "AI: Ograniczam ekspozycję i redukuję dźwignię na PLTR ze względu na ryzyko makro i szeroką wyprzedaż na giełdzie. (waga 30%, dźwignia 1x)", "margin_usd": 18.52, "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-07T15:16:41Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.73, szczyt 39.86", "portfolio": "C"}
+{"ts": "2026-12-07T15:16:41Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 32.22, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-07T15:16:41Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 256.10, szczyt 275.89", "portfolio": "D"}
+{"ts": "2026-12-07T15:16:41Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.46, szczyt 46.54", "portfolio": "D"}
+{"ts": "2026-12-07T15:16:41Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 32.22, szczyt 32.92", "portfolio": "E"}
+{"ts": "2026-12-07T15:16:41Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 179.10, szczyt 180.93", "portfolio": "E"}
