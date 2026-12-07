@@ -192,12 +192,12 @@
         "SPXU": {
           "qty": 1.5878882334843116,
           "entry": 38.83316402816773,
-          "peak": 39.29499816894531,
+          "peak": 39.599998474121094,
           "borrowed": 0.0,
           "leverage": 1.0,
           "opened": "2026-12-04T19:09:12Z",
           "opened_day": "2026-12-04",
-          "last_price": 38.915000915527344
+          "last_price": 39.599998474121094
         }
       },
       "status": "ACTIVE",
@@ -208,19 +208,9 @@
       "last_interest_date": null
     },
     "D": {
-      "cash_usd": 0.1672282613971774,
+      "cash_usd": 15.098529465016991,
       "start_equity_usd": 73.83797243018822,
       "positions": {
-        "TSLL": {
-          "qty": 4.874001833511007,
-          "entry": 11.025012849330903,
-          "peak": 12.213000297546387,
-          "borrowed": 26.867966421060615,
-          "leverage": 2.0,
-          "opened": "2026-11-30T15:01:10Z",
-          "opened_day": "2026-11-30",
-          "last_price": 11.125
-        },
         "IONQ": {
           "qty": 0.4673037492305864,
           "entry": 32.59381566619873,
@@ -229,7 +219,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T15:01:10Z",
           "opened_day": "2026-12-03",
-          "last_price": 30.954999923706055
+          "last_price": 31.59000015258789
         },
         "LABU": {
           "qty": 0.0898583087665337,
@@ -239,15 +229,15 @@
           "leverage": 1.0,
           "opened": "2026-12-04T20:43:21Z",
           "opened_day": "2026-12-04",
-          "last_price": 271.7149963378906
+          "last_price": 262.9700927734375
         }
       },
       "status": "ACTIVE",
       "trades_day": {
-        "date": "2026-12-04",
-        "n": 2
+        "date": "2026-12-07",
+        "n": 1
       },
-      "last_interest_date": "2026-12-04"
+      "last_interest_date": "2026-12-07"
     },
     "E": {
       "cash_usd": 61.7828180063666,
@@ -272,7 +262,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 654.6300048828125
+          "last_price": 645.3800048828125
         }
       },
       "status": "ACTIVE",
@@ -297,55 +287,31 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-04T21:00:16Z",
+  "last_tick": "2026-12-07T14:31:00Z",
   "last_ranking": [
     {
       "ticker": "LABU",
-      "score": 0.2105,
-      "ret5": 0.1185,
-      "ret20": 0.3024
-    },
-    {
-      "ticker": "TSLL",
-      "score": 0.2095,
-      "ret5": 0.0456,
-      "ret20": 0.3735
+      "score": 0.109,
+      "ret5": 0.0427,
+      "ret20": 0.1753
     },
     {
       "ticker": "IONQ",
-      "score": 0.2054,
-      "ret5": 0.2397,
-      "ret20": 0.1712
-    },
-    {
-      "ticker": "RIOT",
-      "score": 0.1582,
-      "ret5": 0.055,
-      "ret20": 0.2615
-    },
-    {
-      "ticker": "RKLB",
-      "score": 0.1575,
-      "ret5": 0.0991,
-      "ret20": 0.2159
-    },
-    {
-      "ticker": "TSLA",
-      "score": 0.1105,
-      "ret5": 0.0264,
-      "ret20": 0.1946
+      "score": 0.0857,
+      "ret5": 0.203,
+      "ret20": -0.0316
     },
     {
       "ticker": "PLTR",
-      "score": 0.0907,
-      "ret5": 0.0334,
-      "ret20": 0.1479
+      "score": 0.0718,
+      "ret5": 0.0457,
+      "ret20": 0.0979
     },
     {
       "ticker": "SPXU",
-      "score": 0.0007,
-      "ret5": 0.0037,
-      "ret20": -0.0024
+      "score": 0.0283,
+      "ret5": 0.0339,
+      "ret20": 0.0227
     }
   ],
   "last_llm_ts": "2026-12-04T20:43:21Z"

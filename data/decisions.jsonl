@@ -1617,3 +1617,7 @@
 {"ts": "2026-12-04T20:58:42Z", "action": "HOLD", "ticker": "TSLL", "reason": "ranking 1, cena 11.18, szczyt 12.21", "portfolio": "D"}
 {"ts": "2026-12-04T20:58:42Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 3, cena 30.76, szczyt 36.18", "portfolio": "D"}
 {"ts": "2026-12-04T20:58:42Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 272.70, szczyt 275.89", "portfolio": "D"}
+{"ts": "2026-12-07T14:31:00Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.60, szczyt 39.60", "portfolio": "C"}
+{"ts": "2026-12-07T14:31:00Z", "action": "CLOSE", "ticker": "TSLL", "reason": "STOP-LOSS: cena 8.60, wejście 11.03", "pnl_usd": -11.93, "portfolio": "D"}
+{"ts": "2026-12-07T14:31:00Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 2, cena 31.59, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-07T14:31:00Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 1, cena 262.97, szczyt 275.89", "portfolio": "D"}
