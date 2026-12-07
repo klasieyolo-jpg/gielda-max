@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-04T19:09:12Z",
           "opened_day": "2026-12-04",
-          "last_price": 39.810001373291016
+          "last_price": 39.630001068115234
         }
       },
       "status": "ACTIVE",
@@ -208,7 +208,7 @@
       "last_interest_date": null
     },
     "D": {
-      "cash_usd": 15.098529465016991,
+      "cash_usd": 1.3264278797954905,
       "start_equity_usd": 73.83797243018822,
       "positions": {
         "IONQ": {
@@ -219,7 +219,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T15:01:10Z",
           "opened_day": "2026-12-03",
-          "last_price": 32.650001525878906
+          "last_price": 32.040000915527344
         },
         "LABU": {
           "qty": 0.0898583087665337,
@@ -229,23 +229,54 @@
           "leverage": 1.0,
           "opened": "2026-12-04T20:43:21Z",
           "opened_day": "2026-12-04",
-          "last_price": 261.92999267578125
+          "last_price": 260.9849853515625
+        },
+        "SQQQ": {
+          "qty": 0.2955938321748841,
+          "entry": 46.54471097183228,
+          "peak": 46.54471097183228,
+          "borrowed": 0.0,
+          "leverage": 1.0,
+          "opened": "2026-12-07T15:01:14Z",
+          "opened_day": "2026-12-07",
+          "last_price": 46.474998474121094
         }
       },
       "status": "ACTIVE",
       "trades_day": {
         "date": "2026-12-07",
-        "n": 1
+        "n": 2
       },
       "last_interest_date": "2026-12-07"
     },
     "E": {
-      "cash_usd": 61.7828180063666,
+      "cash_usd": 24.727007516127703,
       "start_equity_usd": 73.83797243018822,
-      "positions": {},
+      "positions": {
+        "IONQ": {
+          "qty": 0.5770467278923549,
+          "entry": 32.08806091690064,
+          "peak": 32.08806091690064,
+          "borrowed": 0.0,
+          "leverage": 1.0,
+          "opened": "2026-12-07T15:01:14Z",
+          "opened_day": "2026-12-07",
+          "last_price": 32.040000915527344
+        },
+        "PLTR": {
+          "qty": 0.10326559990642757,
+          "entry": 179.17335627746584,
+          "peak": 179.17335627746584,
+          "borrowed": 0.0,
+          "leverage": 1.0,
+          "opened": "2026-12-07T15:01:14Z",
+          "opened_day": "2026-12-07",
+          "last_price": 178.90499877929688
+        }
+      },
       "status": "ACTIVE",
       "trades_day": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "n": 2
       },
       "last_interest_date": "2026-12-04"
@@ -262,7 +293,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 647.1099853515625
+          "last_price": 646.260009765625
         }
       },
       "status": "ACTIVE",
@@ -287,38 +318,38 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-07T14:46:08Z",
+  "last_tick": "2026-12-07T15:01:14Z",
   "last_ranking": [
     {
       "ticker": "IONQ",
-      "score": 0.1221,
-      "ret5": 0.2433,
-      "ret20": 0.0009
+      "score": 0.1012,
+      "ret5": 0.2201,
+      "ret20": -0.0178
     },
     {
       "ticker": "LABU",
-      "score": 0.1046,
-      "ret5": 0.0386,
-      "ret20": 0.1706
+      "score": 0.1006,
+      "ret5": 0.0348,
+      "ret20": 0.1664
     },
     {
       "ticker": "PLTR",
-      "score": 0.0856,
-      "ret5": 0.0591,
-      "ret20": 0.112
+      "score": 0.089,
+      "ret5": 0.0624,
+      "ret20": 0.1155
     },
     {
       "ticker": "SPXU",
-      "score": 0.0338,
-      "ret5": 0.0394,
-      "ret20": 0.0282
+      "score": 0.0291,
+      "ret5": 0.0347,
+      "ret20": 0.0235
     },
     {
-      "ticker": "RIOT",
-      "score": 0.0214,
-      "ret5": -0.0396,
-      "ret20": 0.0823
+      "ticker": "APP",
+      "score": 0.0149,
+      "ret5": -0.0075,
+      "ret20": 0.0373
     }
   ],
-  "last_llm_ts": "2026-12-04T20:43:21Z"
+  "last_llm_ts": "2026-12-07T15:01:14Z"
 }
