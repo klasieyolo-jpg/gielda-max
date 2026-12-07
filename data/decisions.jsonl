@@ -1686,3 +1686,7 @@
 {"ts": "2026-12-07T16:33:09Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Biotech trzyma się nad SMA20, pozycja mieści się w granicach ryzyka.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
 {"ts": "2026-12-07T16:33:09Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zgodność z trendem spadkowym na QQQ (poniżej 50d/100d/200d SMA).", "model": "models/gemini-3.6-flash", "portfolio": "D"}
 {"ts": "2026-12-07T16:33:09Z", "action": "WAIT", "ticker": null, "reason": "agent AI: błąd API Gemini: gemini-flash-lite-latest: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.1-flash-lite-preview: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "portfolio": "E"}
+{"ts": "2026-12-07T16:48:44Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 40.14, szczyt 40.28", "portfolio": "C"}
+{"ts": "2026-12-07T16:48:44Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 31.58, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-07T16:48:44Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 253.98, szczyt 275.89", "portfolio": "D"}
+{"ts": "2026-12-07T16:48:44Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 47.01, szczyt 47.25", "portfolio": "D"}
