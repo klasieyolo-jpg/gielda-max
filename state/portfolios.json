@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-04T19:09:12Z",
           "opened_day": "2026-12-04",
-          "last_price": 40.059898376464844
+          "last_price": 40.04999923706055
         }
       },
       "status": "ACTIVE",
@@ -219,7 +219,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T15:01:10Z",
           "opened_day": "2026-12-03",
-          "last_price": 31.235000610351562
+          "last_price": 31.200000762939453
         },
         "LABU": {
           "qty": 0.0898583087665337,
@@ -229,7 +229,7 @@
           "leverage": 1.0,
           "opened": "2026-12-04T20:43:21Z",
           "opened_day": "2026-12-04",
-          "last_price": 254.80999755859375
+          "last_price": 254.25
         },
         "SQQQ": {
           "qty": 0.2955938321748841,
@@ -239,7 +239,7 @@
           "leverage": 1.0,
           "opened": "2026-12-07T15:01:14Z",
           "opened_day": "2026-12-07",
-          "last_price": 46.994998931884766
+          "last_price": 46.9099006652832
         }
       },
       "status": "ACTIVE",
@@ -272,7 +272,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 643.6300048828125
+          "last_price": 644.0800170898438
         }
       },
       "status": "ACTIVE",
@@ -297,37 +297,37 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-07T17:03:51Z",
+  "last_tick": "2026-12-07T17:19:54Z",
   "last_ranking": [
     {
       "ticker": "PLTR",
-      "score": 0.0772,
-      "ret5": 0.0509,
-      "ret20": 0.1034
-    },
-    {
-      "ticker": "LABU",
-      "score": 0.0746,
-      "ret5": 0.0103,
-      "ret20": 0.1388
+      "score": 0.0795,
+      "ret5": 0.0532,
+      "ret20": 0.1058
     },
     {
       "ticker": "IONQ",
-      "score": 0.0735,
-      "ret5": 0.1895,
-      "ret20": -0.0425
+      "score": 0.0723,
+      "ret5": 0.1881,
+      "ret20": -0.0435
+    },
+    {
+      "ticker": "LABU",
+      "score": 0.0722,
+      "ret5": 0.0081,
+      "ret20": 0.1363
     },
     {
       "ticker": "SPXU",
-      "score": 0.0403,
-      "ret5": 0.046,
-      "ret20": 0.0346
+      "score": 0.04,
+      "ret5": 0.0457,
+      "ret20": 0.0343
     },
     {
       "ticker": "APP",
-      "score": 0.0254,
-      "ret5": 0.0028,
-      "ret20": 0.0481
+      "score": 0.0224,
+      "ret5": -0.0002,
+      "ret20": 0.045
     }
   ],
   "last_llm_ts": "2026-12-07T17:03:51Z"
