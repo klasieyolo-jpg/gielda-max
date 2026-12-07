@@ -1690,3 +1690,12 @@
 {"ts": "2026-12-07T16:48:44Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 31.58, szczyt 36.18", "portfolio": "D"}
 {"ts": "2026-12-07T16:48:44Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 253.98, szczyt 275.89", "portfolio": "D"}
 {"ts": "2026-12-07T16:48:44Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 47.01, szczyt 47.25", "portfolio": "D"}
+{"ts": "2026-12-07T17:03:51Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 40.06, szczyt 40.28", "portfolio": "C"}
+{"ts": "2026-12-07T17:03:51Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 3, cena 31.24, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-07T17:03:51Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 254.81, szczyt 275.89", "portfolio": "D"}
+{"ts": "2026-12-07T17:03:51Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.99, szczyt 47.25", "portfolio": "D"}
+{"ts": "2026-12-07T17:03:51Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Sektor technologiczny pozostaje pod silną presją podaży poniżej kluczowych średnich kroczących. Portfel pozostaje w pełni zaangażowany w zbalansowaną strukturę pozycji z uwzględnieniem hedgingu na indeksie QQQ.", "portfolio": "D"}
+{"ts": "2026-12-07T17:03:51Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Cena utrzymuje się powyżej średniej 20d po niedawnym silnym wzroście, trzymamy pozycję.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-07T17:03:51Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Sektor biotechnologiczny wykazuje względną siłę i pozostaje nad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-07T17:03:51Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ znajduje się poniżej średnich 50d, 100d i 200d, co uzasadnia utrzymanie pozycji odwrotnej.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-07T17:03:51Z", "action": "WAIT", "ticker": null, "reason": "agent AI: błąd API Gemini: gemini-flash-lite-latest: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.1-flash-lite-preview: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "portfolio": "E"}
