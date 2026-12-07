@@ -1660,3 +1660,16 @@
 {"ts": "2026-12-07T15:47:16Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.80, szczyt 46.80", "portfolio": "D"}
 {"ts": "2026-12-07T15:47:16Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 4, cena 30.12, szczyt 32.92", "portfolio": "E"}
 {"ts": "2026-12-07T15:47:16Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 177.01, szczyt 180.93", "portfolio": "E"}
+{"ts": "2026-12-07T16:02:23Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 40.08, szczyt 40.08", "portfolio": "C"}
+{"ts": "2026-12-07T16:02:23Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 3, cena 30.71, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-07T16:02:23Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 253.18, szczyt 275.89", "portfolio": "D"}
+{"ts": "2026-12-07T16:02:23Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 47.02, szczyt 47.02", "portfolio": "D"}
+{"ts": "2026-12-07T16:02:23Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek szeroki QQQ pozostaje w spadkowym układzie poniżej kluczowych średnich, co uzasadnia utrzymywanie krótkiej pozycji SQQQ przy jednoczesnym trzymaniu selektywnych spółek o silniejszej dynamice.", "portfolio": "D"}
+{"ts": "2026-12-07T16:02:23Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Cena powyżej SMA20, utrzymuje się silny impet 5-dniowy.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-07T16:02:23Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Sektor biotech pozostaje nad SMA20, wykazując względną siłę.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-07T16:02:23Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zgodność ze słabością QQQ, który znajduje się pod głównymi średnimi.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-07T16:02:23Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 3, cena 30.71, szczyt 32.92", "portfolio": "E"}
+{"ts": "2026-12-07T16:02:23Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 176.00, szczyt 180.93", "portfolio": "E"}
+{"ts": "2026-12-07T16:02:23Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologiczny (QQQ) znajduje się w trendzie spadkowym poniżej średnich 50, 100 i 200-sesyjnych. Zachowujemy ostrożność, trzymając dotychczasowe | Recenzja: Odrzuciłem HOLD dla obu pozycji i nakazałem ich zamknięcie (CLOSE), ponieważ rynek jest w wyraźnym trendzie spadkowym poniżej wszystkich ", "portfolio": "E"}
+{"ts": "2026-12-07T16:02:23Z", "action": "CLOSE", "ticker": "IONQ", "reason": "AI: Zamykam słabnącą pozycję w obliczu silnego trendu spadkowego całego rynku (QQQ poniżej średnich).", "pnl_usd": -0.84, "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-07T16:02:23Z", "action": "CLOSE", "ticker": "PLTR", "reason": "AI: Tnę stratę na PLTR, ponieważ ogólne warunki rynkowe sprzyjają redukcji ryzyka i zamykaniu słabych pozycji.", "pnl_usd": -0.37, "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
