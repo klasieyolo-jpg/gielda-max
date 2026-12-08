@@ -1718,3 +1718,8 @@
 {"ts": "2026-12-08T14:31:00Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 249.07, szczyt 275.89", "portfolio": "D"}
 {"ts": "2026-12-08T14:31:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.59, szczyt 47.38", "portfolio": "D"}
 {"ts": "2026-12-08T14:31:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.59, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-08T14:46:06Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 39.51, szczyt 40.31", "portfolio": "C"}
+{"ts": "2026-12-08T14:46:06Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 30.03, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-08T14:46:06Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 248.08, szczyt 275.89", "portfolio": "D"}
+{"ts": "2026-12-08T14:46:06Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.62, szczyt 47.38", "portfolio": "D"}
+{"ts": "2026-12-08T14:46:06Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.62, szczyt 47.45", "portfolio": "E"}
