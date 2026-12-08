@@ -1772,3 +1772,13 @@
 {"ts": "2026-12-08T16:18:30Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.74, szczyt 47.38", "portfolio": "D"}
 {"ts": "2026-12-08T16:18:30Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 54.77, szczyt 54.80", "portfolio": "D"}
 {"ts": "2026-12-08T16:18:30Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.74, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-08T16:33:35Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 40.31, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-08T16:33:35Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 30.78, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-08T16:33:35Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.81, szczyt 47.38", "portfolio": "D"}
+{"ts": "2026-12-08T16:33:35Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 54.56, szczyt 54.87", "portfolio": "D"}
+{"ts": "2026-12-08T16:33:35Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek technologiczny (QQQ) znajduje się w głębokiej korekcie pod kluczowymi średnimi kroczącymi. Utrzymujemy defensywne pozycje niedźwiedzie (SQQQ, SOXS) oraz IONQ na bazie relatywnej siły i newsów.", "portfolio": "D"}
+{"ts": "2026-12-08T16:33:35Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Dzisiejsze pozytywne informacje oraz utrzymanie ceny nad SMA20 sprzyjają potencjalnemu odbiciu.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-08T16:33:35Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ poniżej średnich 50, 100 i 200d potwierdza trend spadkowy i zasadność krótkiej pozycji.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-08T16:33:35Z", "action": "HOLD", "ticker": "SOXS", "reason": "AI: Sektor półprzewodników wykazuje słabość, co sprzyja dalszym wzrostom ETF-u odwrotnego.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-08T16:33:35Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.81, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-08T16:33:35Z", "action": "WAIT", "ticker": null, "reason": "agent AI: błąd API Gemini: gemini-flash-lite-latest: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.1-flash-lite-preview: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "portfolio": "E"}
