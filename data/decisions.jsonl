@@ -1803,3 +1803,14 @@
 {"ts": "2026-12-08T17:20:24Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.37, szczyt 47.38", "portfolio": "D"}
 {"ts": "2026-12-08T17:20:24Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 54.22, szczyt 54.87", "portfolio": "D"}
 {"ts": "2026-12-08T17:20:24Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.37, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-08T17:35:29Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 39.92, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-08T17:35:29Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 5, cena 31.50, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-08T17:35:29Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.17, szczyt 47.38", "portfolio": "D"}
+{"ts": "2026-12-08T17:35:29Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 53.68, szczyt 54.87", "portfolio": "D"}
+{"ts": "2026-12-08T17:35:29Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Szeroki rynek (QQQ) pozostaje w wyraźnej korekcie poniżej średnich 50d, 100d i 200d, co uzasadnia utrzymywanie krótkich pozycji hedgingowych (SQQQ, SOXS) obok silnego selektywnie IONQ.", "portfolio": "D"}
+{"ts": "2026-12-08T17:35:29Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymanie pozycji ze względu na siłę względną (nad SMA20) oraz pozytywne wiadomości fundamentalne.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-08T17:35:29Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zabezpieczenie na spadek rynku QQQ, który znajduje się poniżej kluczowych średnich kroczących.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-08T17:35:29Z", "action": "HOLD", "ticker": "SOXS", "reason": "AI: Pozycja odwrotna na półprzewodniki radzi sobie dobrze w obliczu wyprzedaży sektorowej.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-08T17:35:29Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.17, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-08T17:35:29Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Rynek znajduje się w silnym trendzie spadkowym z QQQ poniżej kluczowych średnich kroczących. Pozycja pro-niedźwiedzia w SQQQ pozostaje uzasadniona. | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ utrzymanie SQQQ jest w pełni spójne z silnym trendem spadkowym szerokiego rynku.", "portfolio": "E"}
+{"ts": "2026-12-08T17:35:29Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Słabość QQQ poniżej kluczowych średnich kroczących w pełni uzasadnia utrzymanie pozycji krótkiej.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
