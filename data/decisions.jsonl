@@ -1713,3 +1713,8 @@
 {"ts": "2026-12-07T17:35:01Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Pozycja na plusie, rynek QQQ pozostaje słaby pod kluczowymi średnimi.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
 {"ts": "2026-12-07T17:35:01Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Szeroki rynek technologiczny znajduje się w wyraźnym trendzie spadkowym z QQQ poniżej kluczowych średnich kroczących. Rozsądnym agresywnym krokiem jes | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ gra z trendem spadkowym na QQQ i wybór SQQQ są w pełni uzasadnione danymi rynkowymi.", "portfolio": "E"}
 {"ts": "2026-12-07T17:35:01Z", "action": "BUY", "ticker": "SQQQ", "reason": "AI: Zatwierdzono zakup SQQQ w zgodzie z silnym trendem spadkowym szerokiego rynku (QQQ poniżej średnich) i dodatnim momentum instrumentu nad SMA20. (waga 100%, dźwignia 1x)", "margin_usd": 60.53, "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-08T14:31:00Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 39.85, szczyt 40.31", "portfolio": "C"}
+{"ts": "2026-12-08T14:31:00Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 29.48, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-08T14:31:00Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 249.07, szczyt 275.89", "portfolio": "D"}
+{"ts": "2026-12-08T14:31:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.59, szczyt 47.38", "portfolio": "D"}
+{"ts": "2026-12-08T14:31:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.59, szczyt 47.45", "portfolio": "E"}
