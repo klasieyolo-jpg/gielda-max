@@ -1734,3 +1734,8 @@
 {"ts": "2026-12-08T15:01:11Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.06, szczyt 47.45", "portfolio": "E"}
 {"ts": "2026-12-08T15:01:11Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Szeroki rynek i sektor technologiczny pozostają pod presją sprzedających, znajdując się poniżej kluczowych średnich kroczących. Utrzymywanie pozycji n | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ poprawnie zidentyfikował słabość szerokiego rynku i zasadność utrzymania pozycji zabez", "portfolio": "E"}
 {"ts": "2026-12-08T15:01:11Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Rynek jest w silnym trendzie spadkowym (QQQ poniżej wszystkich ważnych średnich), a utrzymanie pozycji w SQQQ jest w pełni uzasadnione.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-08T15:16:39Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 39.84, szczyt 40.31", "portfolio": "C"}
+{"ts": "2026-12-08T15:16:39Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 30.92, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-08T15:16:39Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking -, cena 245.02, szczyt 275.89", "portfolio": "D"}
+{"ts": "2026-12-08T15:16:39Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.23, szczyt 47.38", "portfolio": "D"}
+{"ts": "2026-12-08T15:16:39Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.23, szczyt 47.45", "portfolio": "E"}
