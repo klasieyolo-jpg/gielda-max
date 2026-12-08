@@ -1787,3 +1787,14 @@
 {"ts": "2026-12-08T16:48:58Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.66, szczyt 47.38", "portfolio": "D"}
 {"ts": "2026-12-08T16:48:58Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 54.32, szczyt 54.87", "portfolio": "D"}
 {"ts": "2026-12-08T16:48:58Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.66, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 39.91, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 5, cena 31.50, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.30, szczyt 47.38", "portfolio": "D"}
+{"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 53.90, szczyt 54.87", "portfolio": "D"}
+{"ts": "2026-12-08T17:04:03Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek technologiczny (QQQ) wyraźnie znajduje się pod wpływem podaży i poniżej kluczowych średnich kroczących. Utrzymujemy defensywne pozycje niedźwiedzie (SQQQ, SOXS) oraz obiecujący spekulacyjny walor IONQ.", "portfolio": "D"}
+{"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Pozytywne wiadomości fundamentalne i cena utrzymuje się powyżej SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ pozostaje w silnym trendzie spadkowym, pozycja zgodna z rynkiem.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "SOXS", "reason": "AI: Sektor półprzewodników nadal wykazuje słabość, utrzymujemy hedging.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.30, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-08T17:04:03Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Sektor technologiczny pozostaje słaby z QQQ poniżej średnich 50, 100 i 200-sesyjnych, co sprzyja dalszym spadkom i pozycji SQQQ. | Recenzja: Zatwierdzono propozycję agenta bez zmian. Utrzymanie pozycji SQQQ jest całkowicie spójne z panującym silnym trendem spadkowym na szerokim rynku.", "portfolio": "E"}
+{"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ pozostaje w silnym trendzie spadkowym poniżej średnich 50d, 100d i 200d, co w pełni uzasadnia utrzymanie pozycji krótkiej.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
