@@ -1798,3 +1798,8 @@
 {"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.30, szczyt 47.45", "portfolio": "E"}
 {"ts": "2026-12-08T17:04:03Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Sektor technologiczny pozostaje słaby z QQQ poniżej średnich 50, 100 i 200-sesyjnych, co sprzyja dalszym spadkom i pozycji SQQQ. | Recenzja: Zatwierdzono propozycję agenta bez zmian. Utrzymanie pozycji SQQQ jest całkowicie spójne z panującym silnym trendem spadkowym na szerokim rynku.", "portfolio": "E"}
 {"ts": "2026-12-08T17:04:03Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ pozostaje w silnym trendzie spadkowym poniżej średnich 50d, 100d i 200d, co w pełni uzasadnia utrzymanie pozycji krótkiej.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-08T17:20:24Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 39.92, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-08T17:20:24Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 5, cena 31.43, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-08T17:20:24Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.37, szczyt 47.38", "portfolio": "D"}
+{"ts": "2026-12-08T17:20:24Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 54.22, szczyt 54.87", "portfolio": "D"}
+{"ts": "2026-12-08T17:20:24Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.37, szczyt 47.45", "portfolio": "E"}
