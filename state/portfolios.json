@@ -192,12 +192,12 @@
         "SPXU": {
           "qty": 1.5878882334843116,
           "entry": 38.83316402816773,
-          "peak": 40.310001373291016,
+          "peak": 40.380001068115234,
           "borrowed": 0.0,
           "leverage": 1.0,
           "opened": "2026-12-04T19:09:12Z",
           "opened_day": "2026-12-04",
-          "last_price": 40.290000915527344
+          "last_price": 40.20000076293945
         }
       },
       "status": "ACTIVE",
@@ -219,7 +219,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T15:01:10Z",
           "opened_day": "2026-12-03",
-          "last_price": 30.809499740600586
+          "last_price": 30.81999969482422
         },
         "SQQQ": {
           "qty": 0.2955938321748841,
@@ -229,17 +229,17 @@
           "leverage": 1.0,
           "opened": "2026-12-07T15:01:14Z",
           "opened_day": "2026-12-07",
-          "last_price": 46.779998779296875
+          "last_price": 46.739898681640625
         },
         "SOXS": {
           "qty": 0.25710071252181427,
           "entry": 54.30133122253418,
-          "peak": 54.30133122253418,
+          "peak": 54.79999923706055,
           "borrowed": 0.0,
           "leverage": 1.0,
           "opened": "2026-12-08T16:02:12Z",
           "opened_day": "2026-12-08",
-          "last_price": 54.220001220703125
+          "last_price": 54.77000045776367
         }
       },
       "status": "ACTIVE",
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-07T17:35:01Z",
           "opened_day": "2026-12-07",
-          "last_price": 46.779998779296875
+          "last_price": 46.739898681640625
         }
       },
       "status": "ACTIVE",
@@ -283,7 +283,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 644.8099975585938
+          "last_price": 644.9600219726562
         }
       },
       "status": "ACTIVE",
@@ -308,31 +308,31 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-08T16:02:12Z",
+  "last_tick": "2026-12-08T16:18:30Z",
   "last_ranking": [
     {
       "ticker": "TECS",
-      "score": 0.1261,
-      "ret5": 0.1329,
-      "ret20": 0.1193
+      "score": 0.1268,
+      "ret5": 0.1336,
+      "ret20": 0.12
     },
     {
       "ticker": "TZA",
-      "score": 0.1047,
-      "ret5": 0.0711,
-      "ret20": 0.1384
+      "score": 0.1033,
+      "ret5": 0.0697,
+      "ret20": 0.137
     },
     {
       "ticker": "SPXU",
-      "score": 0.1016,
-      "ret5": 0.0839,
-      "ret20": 0.1192
+      "score": 0.0991,
+      "ret5": 0.0815,
+      "ret20": 0.1167
     },
     {
       "ticker": "PLTR",
-      "score": 0.0489,
-      "ret5": 0.0149,
-      "ret20": 0.083
+      "score": 0.052,
+      "ret5": 0.0179,
+      "ret20": 0.0862
     }
   ],
   "last_llm_ts": "2026-12-08T16:02:12Z"
