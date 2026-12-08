@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-04T19:09:12Z",
           "opened_day": "2026-12-04",
-          "last_price": 40.209999084472656
+          "last_price": 40.290000915527344
         }
       },
       "status": "ACTIVE",
@@ -208,7 +208,7 @@
       "last_interest_date": null
     },
     "D": {
-      "cash_usd": 1.32475870584891,
+      "cash_usd": 9.086964679577491,
       "start_equity_usd": 73.83797243018822,
       "positions": {
         "IONQ": {
@@ -219,17 +219,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T15:01:10Z",
           "opened_day": "2026-12-03",
-          "last_price": 30.974199295043945
-        },
-        "LABU": {
-          "qty": 0.0898583087665337,
-          "entry": 274.411,
-          "peak": 275.8949890136719,
-          "borrowed": 0.0,
-          "leverage": 1.0,
-          "opened": "2026-12-04T20:43:21Z",
-          "opened_day": "2026-12-04",
-          "last_price": 239.625
+          "last_price": 30.809499740600586
         },
         "SQQQ": {
           "qty": 0.2955938321748841,
@@ -239,12 +229,22 @@
           "leverage": 1.0,
           "opened": "2026-12-07T15:01:14Z",
           "opened_day": "2026-12-07",
-          "last_price": 46.63999938964844
+          "last_price": 46.779998779296875
+        },
+        "SOXS": {
+          "qty": 0.25710071252181427,
+          "entry": 54.30133122253418,
+          "peak": 54.30133122253418,
+          "borrowed": 0.0,
+          "leverage": 1.0,
+          "opened": "2026-12-08T16:02:12Z",
+          "opened_day": "2026-12-08",
+          "last_price": 54.220001220703125
         }
       },
       "status": "ACTIVE",
       "trades_day": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "n": 2
       },
       "last_interest_date": "2026-12-08"
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-07T17:35:01Z",
           "opened_day": "2026-12-07",
-          "last_price": 46.63999938964844
+          "last_price": 46.779998779296875
         }
       },
       "status": "ACTIVE",
@@ -283,7 +283,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 645.4400024414062
+          "last_price": 644.8099975585938
         }
       },
       "status": "ACTIVE",
@@ -308,32 +308,32 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-08T15:47:07Z",
+  "last_tick": "2026-12-08T16:02:12Z",
   "last_ranking": [
     {
       "ticker": "TECS",
-      "score": 0.1198,
-      "ret5": 0.1266,
-      "ret20": 0.113
+      "score": 0.1261,
+      "ret5": 0.1329,
+      "ret20": 0.1193
     },
     {
       "ticker": "TZA",
-      "score": 0.1058,
-      "ret5": 0.0721,
-      "ret20": 0.1395
+      "score": 0.1047,
+      "ret5": 0.0711,
+      "ret20": 0.1384
     },
     {
       "ticker": "SPXU",
-      "score": 0.0994,
-      "ret5": 0.0818,
-      "ret20": 0.1169
+      "score": 0.1016,
+      "ret5": 0.0839,
+      "ret20": 0.1192
     },
     {
       "ticker": "PLTR",
-      "score": 0.0508,
-      "ret5": 0.0167,
-      "ret20": 0.0849
+      "score": 0.0489,
+      "ret5": 0.0149,
+      "ret20": 0.083
     }
   ],
-  "last_llm_ts": "2026-12-08T15:31:45Z"
+  "last_llm_ts": "2026-12-08T16:02:12Z"
 }
