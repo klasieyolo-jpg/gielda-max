@@ -1906,3 +1906,14 @@
 {"ts": "2026-12-09T17:22:09Z", "action": "HOLD", "ticker": "MSTR", "reason": "ranking -, cena 70.08, szczyt 70.56", "portfolio": "D"}
 {"ts": "2026-12-09T17:22:09Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.69, szczyt 39.85", "portfolio": "D"}
 {"ts": "2026-12-09T17:22:09Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.38, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 39.84, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 30.76, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "MSTR", "reason": "ranking -, cena 69.36, szczyt 70.56", "portfolio": "D"}
+{"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.84, szczyt 39.85", "portfolio": "D"}
+{"ts": "2026-12-09T17:37:39Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek technologiczny pozostaje w średnioterminowym trendzie spadkowym (QQQ pod SMA50/100/200), jednak lokalne odreagowanie na kryptowalutach i akcjach kwantowych uzasadnia utrzymanie obecnych 3 pozycji.", "portfolio": "D"}
+{"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymanie pozycji powyżej SMA20 w oczekiwaniu na dalsze odreagowanie sektora.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "MSTR", "reason": "AI: Powrót Bitcoina powyżej 50k USD stwarza silny impuls do wzrostu kursu MSTR.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: QQQ znajduje się poniżej kluczowych średnich, pozycja pro-spadkowa przynosi zysk.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.58, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-09T17:37:39Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w wyraźnym trendzie spadkowym poniżej średnich 50d, 100d i 200d. Brak gotówki ogranicza możliwość otwierania nowych pozycji, więc p | Recenzja: Zatwierdzam decyzję o utrzymaniu pozycji SQQQ, gdyż panujący trend spadkowy na szerokim rynku w pełni wspiera kontynuację tego zakłady. P", "portfolio": "E"}
+{"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Utrzymuję pozycję krótką, ponieważ QQQ nadal znajduje się poniżej wszystkich istotnych średnich kroczących (50d, 100d, 200d), co potwierdza trend spadkowy.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
