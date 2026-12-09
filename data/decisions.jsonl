@@ -1840,3 +1840,14 @@
 {"ts": "2026-12-09T15:17:07Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.72, szczyt 47.38", "portfolio": "D"}
 {"ts": "2026-12-09T15:17:07Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 49.58, szczyt 54.87", "portfolio": "D"}
 {"ts": "2026-12-09T15:17:07Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.72, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.61, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 5, cena 32.05, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.36, szczyt 47.38", "portfolio": "D"}
+{"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 49.76, szczyt 54.87", "portfolio": "D"}
+{"ts": "2026-12-09T15:32:13Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w silnym trendzie spadkowym, a QQQ straciło wszystkie kluczowe wsparcia średnioterminowe. Dzisiejsza decyzja Fed o stopach prawdopodobnie utrzyma presję na aktywa ryzykowne.", "portfolio": "D"}
+{"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Wykazuje relatywną siłę (+11% w 5 dni) i utrzymuje się powyżej SMA20 mimo bessy na szerokim rynku.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ poniżej średnich 50, 100 i 200d; oczekiwana podwyżka stóp Fed powinna pogłębić spadki Nasdaq.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "SOXS", "reason": "AI: Sektor półprzewodników jest w fazie silnej wyprzedaży (NVDA, AMD); pozycja short ma największy potencjał.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.36, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-09T15:32:13Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek pozostaje w strukturalnym trendzie spadkowym z QQQ poniżej kluczowych średnich kroczących. Trzymamy pozycję w SQQQ, stawiając na dalsze osłabien | Recenzja: Zatwierdzono propozycję utrzymania pozycji SQQQ bez zmian, uwzględniając słabość rynkową i QQQ poniżej kluczowych średnich.", "portfolio": "E"}
+{"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zatwierdzam utrzymanie pozycji SQQQ w warunkach trwającego trendu spadkowego szerokiego rynku.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
