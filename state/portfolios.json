@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-04T19:09:12Z",
           "opened_day": "2026-12-04",
-          "last_price": 39.689998626708984
+          "last_price": 39.810001373291016
         }
       },
       "status": "ACTIVE",
@@ -219,7 +219,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T15:01:10Z",
           "opened_day": "2026-12-03",
-          "last_price": 31.270000457763672
+          "last_price": 31.145000457763672
         },
         "MSTR": {
           "qty": 0.479968933683553,
@@ -229,17 +229,17 @@
           "leverage": 2.0,
           "opened": "2026-12-09T16:04:17Z",
           "opened_day": "2026-12-09",
-          "last_price": 70.21499633789062
+          "last_price": 70.13999938964844
         },
         "SPXU": {
           "qty": 1.2809403680462672,
           "entry": 39.464106277465824,
-          "peak": 39.689998626708984,
+          "peak": 39.84000015258789,
           "borrowed": 33.70077787978272,
           "leverage": 3.0,
           "opened": "2026-12-09T16:04:17Z",
           "opened_day": "2026-12-09",
-          "last_price": 39.689998626708984
+          "last_price": 39.810001373291016
         }
       },
       "status": "ACTIVE",
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-07T17:35:01Z",
           "opened_day": "2026-12-07",
-          "last_price": 45.349998474121094
+          "last_price": 45.459999084472656
         }
       },
       "status": "ACTIVE",
@@ -283,7 +283,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 651.4299926757812
+          "last_price": 650.97998046875
         }
       },
       "status": "ACTIVE",
@@ -308,32 +308,32 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-09T16:50:53Z",
+  "last_tick": "2026-12-09T17:06:00Z",
   "last_ranking": [
     {
       "ticker": "SPXU",
-      "score": 0.0781,
-      "ret5": 0.0661,
-      "ret20": 0.0901
-    },
-    {
-      "ticker": "PLTR",
-      "score": 0.0658,
-      "ret5": 0.0205,
-      "ret20": 0.1112
+      "score": 0.0813,
+      "ret5": 0.0693,
+      "ret20": 0.0934
     },
     {
       "ticker": "APP",
-      "score": 0.0623,
-      "ret5": 0.0274,
-      "ret20": 0.0972
+      "score": 0.0661,
+      "ret5": 0.0311,
+      "ret20": 0.1011
+    },
+    {
+      "ticker": "PLTR",
+      "score": 0.0609,
+      "ret5": 0.0157,
+      "ret20": 0.1061
     },
     {
       "ticker": "CVNA",
-      "score": 0.056,
-      "ret5": 0.0587,
-      "ret20": 0.0533
+      "score": 0.0528,
+      "ret5": 0.0555,
+      "ret20": 0.0501
     }
   ],
-  "last_llm_ts": "2026-12-09T16:35:20Z"
+  "last_llm_ts": "2026-12-09T17:06:00Z"
 }
