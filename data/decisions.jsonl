@@ -1901,3 +1901,8 @@
 {"ts": "2026-12-09T17:06:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.46, szczyt 47.45", "portfolio": "E"}
 {"ts": "2026-12-09T17:06:00Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.1-flash-lite-preview): Szeroki rynek technologiczny pozostaje w czytelnym trendzie spadkowym poniżej długoterminowych średnich kroczących. Utrzymujemy pozycję w SQQQ oczekuj | Recenzja: Poprawiono wagę pozycji z 0.0 na 1.0, ponieważ trzymanie gotówki przy otwartej pozycji w trendzie spadkowym jest nieefektywne. Utrzymanie", "portfolio": "E"}
 {"ts": "2026-12-09T17:06:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Utrzymanie pozycji jest uzasadnione trendem spadkowym QQQ poniżej kluczowych średnich, jednak waga musi wynosić 1.0, aby w pełni wykorzystać kapitał w zgodzie z agresywną strategią.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.1-flash-lite-preview", "portfolio": "E"}
+{"ts": "2026-12-09T17:22:09Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 39.69, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-09T17:22:09Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 30.96, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-09T17:22:09Z", "action": "HOLD", "ticker": "MSTR", "reason": "ranking -, cena 70.08, szczyt 70.56", "portfolio": "D"}
+{"ts": "2026-12-09T17:22:09Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.69, szczyt 39.85", "portfolio": "D"}
+{"ts": "2026-12-09T17:22:09Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.38, szczyt 47.45", "portfolio": "E"}
