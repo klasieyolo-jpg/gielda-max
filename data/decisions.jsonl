@@ -1967,3 +1967,10 @@
 {"ts": "2026-12-09T19:11:26Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.19, szczyt 47.45", "portfolio": "E"}
 {"ts": "2026-12-09T19:11:26Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologiczny kontynuuje przecenę i znajduje się poniżejkluczowych średnich kroczących. Z braku wolnej gotówki i korzystnych układów niedźwiedz | Recenzja: Zatwierdzono utrzymanie pozycji SQQQ z uwagi na silny trend spadkowy szerokiego rynku. Poprawiono wagę portfela na 1.0, aby odzwierciedli", "portfolio": "E"}
 {"ts": "2026-12-09T19:11:26Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ jest poniżej kluczowych średnich, a trend spadkowy sprzyja utrzymaniu pozycji na SQQQ.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-09T19:27:16Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-09T19:27:16Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-09T19:27:16Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 40.61, szczyt 40.72", "portfolio": "C"}
+{"ts": "2026-12-09T19:27:16Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 31.09, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-09T19:27:16Z", "action": "HOLD", "ticker": "MSTR", "reason": "ranking -, cena 68.39, szczyt 70.79", "portfolio": "D"}
+{"ts": "2026-12-09T19:27:16Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 40.61, szczyt 40.72", "portfolio": "D"}
+{"ts": "2026-12-09T19:27:16Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.34, szczyt 47.45", "portfolio": "E"}
