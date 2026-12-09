@@ -1835,3 +1835,8 @@
 {"ts": "2026-12-09T15:01:14Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.91, szczyt 47.45", "portfolio": "E"}
 {"ts": "2026-12-09T15:01:14Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Główne indeksy technologiczne pozostają pod presją sprzedających poniżej kluczowych średnich kroczących. Trzymamy pozycję SQQQ w oczekiwaniu na dalsze | Recenzja: Zatwierdzono decyzję agenta bez zmian, ponieważ utrzymanie pozycji inverse ETF przy silnym trendzie spadkowym szerokiego rynku jest w peł", "portfolio": "E"}
 {"ts": "2026-12-09T15:01:14Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ jest poniżej wszystkich głównych średnich (50d, 100d, 200d), co w pełni uzasadnia utrzymanie pozycji krótkiej na SQQQ.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-09T15:17:07Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.17, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-09T15:17:07Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 5, cena 32.85, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-09T15:17:07Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.72, szczyt 47.38", "portfolio": "D"}
+{"ts": "2026-12-09T15:17:07Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 49.58, szczyt 54.87", "portfolio": "D"}
+{"ts": "2026-12-09T15:17:07Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.72, szczyt 47.45", "portfolio": "E"}
