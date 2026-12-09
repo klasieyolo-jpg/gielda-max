@@ -1938,3 +1938,14 @@
 {"ts": "2026-12-09T18:25:35Z", "action": "HOLD", "ticker": "MSTR", "reason": "ranking -, cena 69.92, szczyt 70.56", "portfolio": "D"}
 {"ts": "2026-12-09T18:25:35Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.88, szczyt 39.88", "portfolio": "D"}
 {"ts": "2026-12-09T18:25:35Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.53, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-09T18:40:43Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 39.72, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-09T18:40:43Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 31.28, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-09T18:40:43Z", "action": "HOLD", "ticker": "MSTR", "reason": "ranking -, cena 70.19, szczyt 70.56", "portfolio": "D"}
+{"ts": "2026-12-09T18:40:43Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.72, szczyt 39.88", "portfolio": "D"}
+{"ts": "2026-12-09T18:40:43Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek pozostaje w słabej kondycji z QQQ poniżej średnich 50, 100 i 200-sesyjnych. Portfel jest w pełni zaangażowany w maksymalnym limicie 3 pozycji.", "portfolio": "D"}
+{"ts": "2026-12-09T18:40:43Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Trzymamy pozycję nad SMA20 pomimo lekkiej korekty.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-09T18:40:43Z", "action": "HOLD", "ticker": "MSTR", "reason": "AI: Pozycja niedawno otwarta, pozytywny sentyment wokół odbicia Bitcoina.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-09T18:40:43Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Zabezpieczenie kapitału w warunkach osłabienia szerokiego rynku (QQQ poniżej średnich).", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-09T18:40:43Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.33, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-09T18:40:43Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologiczny pozostaje pod silną presją podaży i znajduje się poniżej kluczowych średnich kroczących. Utrzymujemy pozycję odwrotną SQQQ, liczą | Recenzja: Zatwierdzono pozycję SQQQ bez zmian, ponieważ rynek konsekwentnie utrzymuje się poniżej średnich kroczących.", "portfolio": "E"}
+{"ts": "2026-12-09T18:40:43Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zatwierdzam utrzymanie pozycji SQQQ w warunkach silnego trendu spadkowego szerokiego rynku i QQQ.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
