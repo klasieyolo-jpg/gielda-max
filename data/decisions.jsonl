@@ -1851,3 +1851,8 @@
 {"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.36, szczyt 47.45", "portfolio": "E"}
 {"ts": "2026-12-09T15:32:13Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek pozostaje w strukturalnym trendzie spadkowym z QQQ poniżej kluczowych średnich kroczących. Trzymamy pozycję w SQQQ, stawiając na dalsze osłabien | Recenzja: Zatwierdzono propozycję utrzymania pozycji SQQQ bez zmian, uwzględniając słabość rynkową i QQQ poniżej kluczowych średnich.", "portfolio": "E"}
 {"ts": "2026-12-09T15:32:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zatwierdzam utrzymanie pozycji SQQQ w warunkach trwającego trendu spadkowego szerokiego rynku.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-09T15:49:11Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.32, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-09T15:49:11Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 5, cena 32.31, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-09T15:49:11Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.74, szczyt 47.38", "portfolio": "D"}
+{"ts": "2026-12-09T15:49:11Z", "action": "HOLD", "ticker": "SOXS", "reason": "ranking -, cena 48.94, szczyt 54.87", "portfolio": "D"}
+{"ts": "2026-12-09T15:49:11Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.74, szczyt 47.45", "portfolio": "E"}
