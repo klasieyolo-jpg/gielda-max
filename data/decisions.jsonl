@@ -1917,3 +1917,8 @@
 {"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.58, szczyt 47.45", "portfolio": "E"}
 {"ts": "2026-12-09T17:37:39Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w wyraźnym trendzie spadkowym poniżej średnich 50d, 100d i 200d. Brak gotówki ogranicza możliwość otwierania nowych pozycji, więc p | Recenzja: Zatwierdzam decyzję o utrzymaniu pozycji SQQQ, gdyż panujący trend spadkowy na szerokim rynku w pełni wspiera kontynuację tego zakłady. P", "portfolio": "E"}
 {"ts": "2026-12-09T17:37:39Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Utrzymuję pozycję krótką, ponieważ QQQ nadal znajduje się poniżej wszystkich istotnych średnich kroczących (50d, 100d, 200d), co potwierdza trend spadkowy.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-09T17:54:42Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 39.83, szczyt 40.38", "portfolio": "C"}
+{"ts": "2026-12-09T17:54:42Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 30.86, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-09T17:54:42Z", "action": "HOLD", "ticker": "MSTR", "reason": "ranking -, cena 69.16, szczyt 70.56", "portfolio": "D"}
+{"ts": "2026-12-09T17:54:42Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 39.83, szczyt 39.85", "portfolio": "D"}
+{"ts": "2026-12-09T17:54:42Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.54, szczyt 47.45", "portfolio": "E"}
