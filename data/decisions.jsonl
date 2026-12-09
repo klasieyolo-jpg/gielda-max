@@ -1974,3 +1974,16 @@
 {"ts": "2026-12-09T19:27:16Z", "action": "HOLD", "ticker": "MSTR", "reason": "ranking -, cena 68.39, szczyt 70.79", "portfolio": "D"}
 {"ts": "2026-12-09T19:27:16Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 40.61, szczyt 40.72", "portfolio": "D"}
 {"ts": "2026-12-09T19:27:16Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.34, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-09T19:42:20Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-09T19:42:20Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-09T19:42:20Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 40.31, szczyt 40.77", "portfolio": "C"}
+{"ts": "2026-12-09T19:42:20Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 31.58, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-09T19:42:20Z", "action": "HOLD", "ticker": "MSTR", "reason": "ranking -, cena 68.79, szczyt 70.79", "portfolio": "D"}
+{"ts": "2026-12-09T19:42:20Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 40.31, szczyt 40.77", "portfolio": "D"}
+{"ts": "2026-12-09T19:42:20Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek zachowuje strukturę niedźwiedzią (QQQ poniżej kluczowych średnich kroczących), co wspiera defensywne pozycje typu SPXU przy jednoczesnym monitorowaniu selektywnych spółek takich jak MSTR i IONQ.", "portfolio": "D"}
+{"ts": "2026-12-09T19:42:20Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Trzymamy pozycję, cena pozostaje powyżej SMA20 w sprzyjającym otoczeniu dla sektora kwantowego.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-09T19:42:20Z", "action": "HOLD", "ticker": "MSTR", "reason": "AI: Świeża pozycja, odbicie Bitcoina daje szanse na kontynuację wzrostów MSTR.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-09T19:42:20Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Zyskowny hedge odwrotny wpisujący się w ogólną słabość rynku (QQQ poniżej 50/100/200d SMA).", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-09T19:42:20Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.94, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-09T19:42:20Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologiczny pozostaje pod silną presją podaży (QQQ poniżej 50d, 100d i 200d SMA), co uzasadnia dalsze trzymanie pozycji w odwrotnym funduszu  | Recenzja: Zatwierdzam decyzję agenta, uzupełniając wagę pozycji do 1.0, ponieważ gra zgodnie z panującym trendem spadkowym szerokiego rynku.", "portfolio": "E"}
+{"ts": "2026-12-09T19:42:20Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ jest w silnym trendzie spadkowym poniżej wszystkich głównych średnich, a SQQQ poprawnie utrzymuje pozycję zabezpieczającą.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
