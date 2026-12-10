@@ -2247,3 +2247,10 @@
 {"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 48.57, szczyt 48.98", "portfolio": "E"}
 {"ts": "2026-12-10T20:41:36Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek akcji technologicznych kontynuuje spadki poniżej głównych średnich kroczących. Pozycja pod odwrócony indeks QQQ przynosi zysk i wpisuje się w do | Recenzja: Zatwierdzono propozycję agenta bez zmian, korygując jedynie wagę pozycji na 1.0, aby odzwierciedlić pełne zaangażowanie kapitału w jedyną", "portfolio": "E"}
 {"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Rynek jest w wyraźnym trendzie spadkowym (QQQ poniżej wszystkich średnich), co w pełni uzasadnia dalsze trzymanie zyskownej pozycji na SQQQ.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-10T20:57:13Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-10T20:57:13Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-10T20:57:13Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 42.89, szczyt 42.89", "portfolio": "C"}
+{"ts": "2026-12-10T20:57:13Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 42.89, szczyt 42.89", "portfolio": "D"}
+{"ts": "2026-12-10T20:57:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 49.13, szczyt 49.13", "portfolio": "D"}
+{"ts": "2026-12-10T20:57:13Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking 1, cena 85.98, szczyt 85.98", "portfolio": "D"}
+{"ts": "2026-12-10T20:57:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 49.13, szczyt 49.13", "portfolio": "E"}
