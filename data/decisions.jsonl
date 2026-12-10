@@ -2045,3 +2045,14 @@
 {"ts": "2026-12-10T14:46:08Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 40.23, szczyt 41.05", "portfolio": "D"}
 {"ts": "2026-12-10T14:46:08Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.35, szczyt 46.41", "portfolio": "D"}
 {"ts": "2026-12-10T14:46:08Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.35, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-10T15:01:14Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 40.02, szczyt 41.05", "portfolio": "C"}
+{"ts": "2026-12-10T15:01:14Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 32.33, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-10T15:01:14Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 40.02, szczyt 41.05", "portfolio": "D"}
+{"ts": "2026-12-10T15:01:14Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.69, szczyt 46.41", "portfolio": "D"}
+{"ts": "2026-12-10T15:01:14Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek pozostaje pod presją spadkową (QQQ poniżej kluczowych średnich), wspieraną przez zmartwienia inflacyjne. Utrzymujemy obecny portfel nastawiony pro-spadkowo z pojedynczym akcentem technologicznym.", "portfolio": "D"}
+{"ts": "2026-12-10T15:01:14Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Pozycja jest stabilna blisko ceny wejścia i pozostaje nad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-10T15:01:14Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Zyskowna pozycja inverse na S&P500 zgodna z niedźwiedzim trendem rynkowym.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-10T15:01:14Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Kontynuujemy pozycję krótką na technologiach w obliczu słabości wskaźników QQQ.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-10T15:01:14Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 44.69, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-10T15:01:14Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Sektor technologiczny znajduje się pod silną presją podażową ze względu na dane inflacyjne i stopy procentowe, co sprzyja dalszym spadkom QQQ. | Recenzja: Zatwierdzono propozycję agenta, korekta dotyczyła jedynie przypisania wagi pozycji 1.0, ponieważ kapitał jest w pełni zaangażowany.", "portfolio": "E"}
+{"ts": "2026-12-10T15:01:14Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Utrzymujemy pozycję na SQQQ w obliczu silnego trendu spadkowego szerokiego rynku i braku gotówki na nowe transakcje.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
