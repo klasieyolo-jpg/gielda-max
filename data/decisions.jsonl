@@ -2088,3 +2088,7 @@
 {"ts": "2026-12-10T16:02:31Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 47.58, szczyt 47.58", "portfolio": "E"}
 {"ts": "2026-12-10T16:02:31Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Szeroki rynek technologiczny znajduje się w głębokim spadku poniżej kluczowych średnich kroczących, a podwyżka stóp przez Fed nasila presję podażową. | Recenzja: Zatwierdzono propozycję agenta bez zmian, korygując jedynie wagi do pełnego zaangażowania portfela zgodnie z bieżącym kierunkiem trendu.", "portfolio": "E"}
 {"ts": "2026-12-10T16:02:31Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zatwierdzam utrzymanie pozycji w SQQQ zgodnie z silnym trendem spadkowym szerokiego rynku.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-10T16:18:13Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 4, cena 41.53, szczyt 41.74", "portfolio": "C"}
+{"ts": "2026-12-10T16:18:13Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 41.53, szczyt 41.74", "portfolio": "D"}
+{"ts": "2026-12-10T16:18:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 3, cena 47.17, szczyt 47.58", "portfolio": "D"}
+{"ts": "2026-12-10T16:18:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 3, cena 47.17, szczyt 47.58", "portfolio": "E"}
