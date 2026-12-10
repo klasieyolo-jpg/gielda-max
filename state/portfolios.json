@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-04T19:09:12Z",
           "opened_day": "2026-12-04",
-          "last_price": 40.32500076293945
+          "last_price": 40.22999954223633
         }
       },
       "status": "ACTIVE",
@@ -219,7 +219,7 @@
           "leverage": 2.0,
           "opened": "2026-12-03T15:01:10Z",
           "opened_day": "2026-12-03",
-          "last_price": 31.989900588989258
+          "last_price": 32.04999923706055
         },
         "SPXU": {
           "qty": 1.2809403680462672,
@@ -229,7 +229,7 @@
           "leverage": 3.0,
           "opened": "2026-12-09T16:04:17Z",
           "opened_day": "2026-12-09",
-          "last_price": 40.32500076293945
+          "last_price": 40.22999954223633
         },
         "SQQQ": {
           "qty": 0.8969967447710403,
@@ -239,7 +239,7 @@
           "leverage": 3.0,
           "opened": "2026-12-09T20:43:09Z",
           "opened_day": "2026-12-09",
-          "last_price": 45.649898529052734
+          "last_price": 44.345001220703125
         }
       },
       "status": "ACTIVE",
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-07T17:35:01Z",
           "opened_day": "2026-12-07",
-          "last_price": 45.649898529052734
+          "last_price": 44.345001220703125
         }
       },
       "status": "ACTIVE",
@@ -283,7 +283,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 649.989990234375
+          "last_price": 656.3599853515625
         }
       },
       "status": "ACTIVE",
@@ -308,37 +308,37 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-10T14:31:00Z",
+  "last_tick": "2026-12-10T14:46:08Z",
   "last_ranking": [
     {
       "ticker": "SPXU",
-      "score": 0.1179,
-      "ret5": 0.0834,
-      "ret20": 0.1525
-    },
-    {
-      "ticker": "TZA",
-      "score": 0.1068,
-      "ret5": 0.0761,
-      "ret20": 0.1374
+      "score": 0.1153,
+      "ret5": 0.0809,
+      "ret20": 0.1498
     },
     {
       "ticker": "APP",
-      "score": 0.0808,
-      "ret5": 0.0861,
-      "ret20": 0.0755
+      "score": 0.1082,
+      "ret5": 0.1136,
+      "ret20": 0.1028
+    },
+    {
+      "ticker": "TZA",
+      "score": 0.1059,
+      "ret5": 0.0753,
+      "ret20": 0.1365
     },
     {
       "ticker": "PLTR",
-      "score": 0.0643,
-      "ret5": 0.0361,
-      "ret20": 0.0924
+      "score": 0.0804,
+      "ret5": 0.0518,
+      "ret20": 0.1089
     },
     {
       "ticker": "CVNA",
-      "score": 0.0402,
-      "ret5": 0.0605,
-      "ret20": 0.0199
+      "score": 0.062,
+      "ret5": 0.0828,
+      "ret20": 0.0413
     }
   ],
   "last_llm_ts": "2026-12-09T20:43:09Z"
