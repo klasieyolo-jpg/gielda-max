@@ -2061,3 +2061,14 @@
 {"ts": "2026-12-10T15:16:35Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 40.81, szczyt 41.05", "portfolio": "D"}
 {"ts": "2026-12-10T15:16:35Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 46.09, szczyt 46.41", "portfolio": "D"}
 {"ts": "2026-12-10T15:16:35Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 46.09, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-10T15:31:42Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 4, cena 41.44, szczyt 41.44", "portfolio": "C"}
+{"ts": "2026-12-10T15:31:42Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking -, cena 30.85, szczyt 36.18", "portfolio": "D"}
+{"ts": "2026-12-10T15:31:42Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 41.44, szczyt 41.44", "portfolio": "D"}
+{"ts": "2026-12-10T15:31:42Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 47.13, szczyt 47.13", "portfolio": "D"}
+{"ts": "2026-12-10T15:31:42Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek pogłębia spadki po podwyżce stóp proc. przez Fed i słabych danych inflacyjnych, co sprzyja posiadanym pozycjom krótkim (SPXU, SQQQ). Utrzymujemy obecną alokację.", "portfolio": "D"}
+{"ts": "2026-12-10T15:31:42Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Zyskująca pozycja odwrotna zgodna ze spadkowym trendem rynku po podwyżce stóp.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-10T15:31:42Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zyskuje na osłabieniu sektora technologicznego i spadkach QQQ.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-10T15:31:42Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymuje się nad SMA20 mimo ogólnej wyprzedaży; pozycja pod obserwacją.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-10T15:31:42Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 47.13, szczyt 47.45", "portfolio": "E"}
+{"ts": "2026-12-10T15:31:42Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Sektor technologiczny pozostaje w wyraźnym trendzie spadkowym poniżej swoich kluczowych średnich kroczących po podwyżce stóp przez Fed. Utrzymujemy po | Recenzja: Zatwierdzono propozycję agenta bez zmian, korygując jedynie wagę pozycji na w pełni zaangażowaną z racji braku gotówki i braku alternatyw", "portfolio": "E"}
+{"ts": "2026-12-10T15:31:42Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Utrzymanie pozycji SQQQ jest w pełni uzasadnione silnym trendem spadkowym szerokiego rynku (QQQ poniżej średnich) oraz negatywnymi danymi makro.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
