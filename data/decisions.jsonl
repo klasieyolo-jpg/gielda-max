@@ -2234,3 +2234,16 @@
 {"ts": "2026-12-10T20:26:31Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 48.90, szczyt 48.98", "portfolio": "D"}
 {"ts": "2026-12-10T20:26:31Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking 1, cena 85.03, szczyt 85.17", "portfolio": "D"}
 {"ts": "2026-12-10T20:26:31Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 48.90, szczyt 48.98", "portfolio": "E"}
+{"ts": "2026-12-10T20:41:36Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-10T20:41:36Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 42.57, szczyt 42.87", "portfolio": "C"}
+{"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 42.57, szczyt 42.87", "portfolio": "D"}
+{"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 48.57, szczyt 48.98", "portfolio": "D"}
+{"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking 1, cena 84.44, szczyt 85.17", "portfolio": "D"}
+{"ts": "2026-12-10T20:41:36Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie silnej bessy, a QQQ przełamało kluczowe średnie długoterminowe. Utrzymuję maksymalną ekspozycję na spadki, wykorzystując momentum na instrumentach typu inverse.", "portfolio": "D"}
+{"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: S&P 500 w trendzie spadkowym, pozycja generuje zysk i jest powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Silna wyprzedaż technologii i QQQ poniżej wszystkich kluczowych średnich wspierają shorty.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "TECS", "reason": "AI: Sektor technologiczny wykazuje największą słabość, momentum dla pozycji inverse jest silne.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 48.57, szczyt 48.98", "portfolio": "E"}
+{"ts": "2026-12-10T20:41:36Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek akcji technologicznych kontynuuje spadki poniżej głównych średnich kroczących. Pozycja pod odwrócony indeks QQQ przynosi zysk i wpisuje się w do | Recenzja: Zatwierdzono propozycję agenta bez zmian, korygując jedynie wagę pozycji na 1.0, aby odzwierciedlić pełne zaangażowanie kapitału w jedyną", "portfolio": "E"}
+{"ts": "2026-12-10T20:41:36Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Rynek jest w wyraźnym trendzie spadkowym (QQQ poniżej wszystkich średnich), co w pełni uzasadnia dalsze trzymanie zyskownej pozycji na SQQQ.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
