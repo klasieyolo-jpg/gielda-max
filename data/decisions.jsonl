@@ -2092,3 +2092,12 @@
 {"ts": "2026-12-10T16:18:13Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 41.53, szczyt 41.74", "portfolio": "D"}
 {"ts": "2026-12-10T16:18:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 3, cena 47.17, szczyt 47.58", "portfolio": "D"}
 {"ts": "2026-12-10T16:18:13Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 3, cena 47.17, szczyt 47.58", "portfolio": "E"}
+{"ts": "2026-12-10T16:33:19Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 4, cena 41.72, szczyt 41.74", "portfolio": "C"}
+{"ts": "2026-12-10T16:33:19Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 41.72, szczyt 41.74", "portfolio": "D"}
+{"ts": "2026-12-10T16:33:19Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 47.41, szczyt 47.58", "portfolio": "D"}
+{"ts": "2026-12-10T16:33:19Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek w fazie paniki po podwyżce stóp Fed i danych o inflacji; QQQ i SPY w silnym trendzie spadkowym. Maksymalizuję ekspozycję na spadki sektora technologicznego.", "portfolio": "D"}
+{"ts": "2026-12-10T16:33:19Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Silny trend spadkowy na S&P 500 po decyzji Fed; pozycja zyskowna.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-10T16:33:19Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Nasdaq pod silną presją podaży, technologia przewodzi spadkom.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-10T16:33:19Z", "action": "BUY", "ticker": "TECS", "reason": "AI: Najsilniejszy impet wzrostowy wśród ETF-ów odwrotnych, QQQ poniżej wszystkich średnich. (waga 22%, dźwignia 3x)", "margin_usd": 9.83, "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-10T16:33:19Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 2, cena 47.41, szczyt 47.58", "portfolio": "E"}
+{"ts": "2026-12-10T16:33:19Z", "action": "WAIT", "ticker": null, "reason": "agent AI: błąd API Gemini: gemini-3.5-flash: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y | gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.1-flash-lite-preview: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "portfolio": "E"}
