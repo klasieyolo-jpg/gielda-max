@@ -2259,3 +2259,8 @@
 {"ts": "2026-12-11T14:31:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 48.84, szczyt 49.25", "portfolio": "D"}
 {"ts": "2026-12-11T14:31:00Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking 1, cena 86.20, szczyt 86.28", "portfolio": "D"}
 {"ts": "2026-12-11T14:31:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 48.84, szczyt 49.25", "portfolio": "E"}
+{"ts": "2026-12-11T14:46:06Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 43.24, szczyt 43.24", "portfolio": "C"}
+{"ts": "2026-12-11T14:46:06Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 43.24, szczyt 43.24", "portfolio": "D"}
+{"ts": "2026-12-11T14:46:06Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.33, szczyt 49.39", "portfolio": "D"}
+{"ts": "2026-12-11T14:46:06Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking 1, cena 86.82, szczyt 87.20", "portfolio": "D"}
+{"ts": "2026-12-11T14:46:06Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.33, szczyt 49.39", "portfolio": "E"}
