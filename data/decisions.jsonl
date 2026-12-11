@@ -2344,3 +2344,14 @@
 {"ts": "2026-12-11T17:20:18Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.04, szczyt 49.39", "portfolio": "D"}
 {"ts": "2026-12-11T17:20:18Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking 2, cena 82.44, szczyt 87.22", "portfolio": "D"}
 {"ts": "2026-12-11T17:20:18Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.04, szczyt 49.39", "portfolio": "E"}
+{"ts": "2026-12-11T17:35:23Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 42.06, szczyt 43.31", "portfolio": "C"}
+{"ts": "2026-12-11T17:35:23Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 42.06, szczyt 43.31", "portfolio": "D"}
+{"ts": "2026-12-11T17:35:23Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 46.97, szczyt 49.39", "portfolio": "D"}
+{"ts": "2026-12-11T17:35:23Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking 2, cena 82.26, szczyt 87.22", "portfolio": "D"}
+{"ts": "2026-12-11T17:35:23Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek kapituluje, a QQQ przełamało wszystkie kluczowe średnie kroczące (50, 100, 200d), co potwierdza silną bessę. Pozostajemy agresywnie nastawieni na spadki, utrzymując pełną ekspozycję w lewarowanych ETF-ach odwróconych.", "portfolio": "D"}
+{"ts": "2026-12-11T17:35:23Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Trend spadkowy S&P 500 się utrzymuje, pozycja zyskowna.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-11T17:35:23Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Nasdaq 100 pod presją, techniczne sygnały sprzedaży.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-11T17:35:23Z", "action": "HOLD", "ticker": "TECS", "reason": "AI: Sektor technologiczny najsłabszy, wysoka zmienność sprzyja shortom.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-11T17:35:23Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 46.97, szczyt 49.39", "portfolio": "E"}
+{"ts": "2026-12-11T17:35:23Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Główne indeksy technologiczne znajdują się pod silną presją podaży, a QQQ spadł poniżej kluczowych średnich kroczących. Kontynuujemy utrzymywanie krót | Recenzja: Zatwierdzono propozycję agenta, ale poprawiono wagę pozycji na 1.0, aby odzwierciedlić faktyczne zaangażowanie kapitału w otwartą pozycję", "portfolio": "E"}
+{"ts": "2026-12-11T17:35:23Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Rynek technologiczny kontynuuje spadki, utrzymujemy pozycję zgodnie z trendem.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
