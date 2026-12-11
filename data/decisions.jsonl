@@ -2307,3 +2307,8 @@
 {"ts": "2026-12-11T16:02:59Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.51, szczyt 49.39", "portfolio": "E"}
 {"ts": "2026-12-11T16:02:59Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Szeroki rynek technologiczny (QQQ) pozostaje pod silną presją podażową poniżej kluczowych średnich kroczących. Utrzymywanie pozycji w odwrotnym fundus | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ utrzymanie pozycji na spadki (SQQQ) jest w pełni uzasadnione panującą bessa na rynkach", "portfolio": "E"}
 {"ts": "2026-12-11T16:02:59Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zatwierdzam utrzymanie pozycji SQQQ w warunkach silnego trendu spadkowego na QQQ poniżej średnich kroczących.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-11T16:18:14Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 42.10, szczyt 43.31", "portfolio": "C"}
+{"ts": "2026-12-11T16:18:14Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 42.10, szczyt 43.31", "portfolio": "D"}
+{"ts": "2026-12-11T16:18:14Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.23, szczyt 49.39", "portfolio": "D"}
+{"ts": "2026-12-11T16:18:14Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking 2, cena 83.11, szczyt 87.22", "portfolio": "D"}
+{"ts": "2026-12-11T16:18:14Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.23, szczyt 49.39", "portfolio": "E"}
