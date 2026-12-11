@@ -2291,3 +2291,8 @@
 {"ts": "2026-12-11T15:31:43Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.83, szczyt 49.39", "portfolio": "E"}
 {"ts": "2026-12-11T15:31:43Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologiczny pozostaje w silnym trendzie spadkowym (QQQ poniżej średnich 50, 100 i 200-dniowych), co sprzyja utrzymaniu pozycji niedźwiedzich. | Recenzja: Zatwierdzono propozycję agenta bez zmian. Brak wolnej gotówki oraz wyraźna słabość technologiczna (QQQ poniżej średnich) w pełni uzasadni", "portfolio": "E"}
 {"ts": "2026-12-11T15:31:43Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Rynek jest w silnym trendzie spadkowym (QQQ poniżej średnich), a pozycja na SQQQ jest zyskowna i w pełni zgodna z warunkami.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-11T15:47:55Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 42.40, szczyt 43.31", "portfolio": "C"}
+{"ts": "2026-12-11T15:47:55Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 42.40, szczyt 43.31", "portfolio": "D"}
+{"ts": "2026-12-11T15:47:55Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.85, szczyt 49.39", "portfolio": "D"}
+{"ts": "2026-12-11T15:47:55Z", "action": "HOLD", "ticker": "TECS", "reason": "ranking 1, cena 84.42, szczyt 87.22", "portfolio": "D"}
+{"ts": "2026-12-11T15:47:55Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.85, szczyt 49.39", "portfolio": "E"}
