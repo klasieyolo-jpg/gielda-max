@@ -2398,3 +2398,14 @@
 {"ts": "2026-12-14T15:49:33Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.15, szczyt 49.39", "portfolio": "D"}
 {"ts": "2026-12-14T15:49:33Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 53.24, szczyt 53.37", "portfolio": "D"}
 {"ts": "2026-12-14T15:49:33Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.15, szczyt 49.39", "portfolio": "E"}
+{"ts": "2026-12-14T16:04:37Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 42.22, szczyt 43.31", "portfolio": "C"}
+{"ts": "2026-12-14T16:04:37Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 42.22, szczyt 43.31", "portfolio": "D"}
+{"ts": "2026-12-14T16:04:37Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.33, szczyt 49.39", "portfolio": "D"}
+{"ts": "2026-12-14T16:04:37Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 53.53, szczyt 53.62", "portfolio": "D"}
+{"ts": "2026-12-14T16:04:37Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite): Rynek znajduje się w wyraźnym trendzie spadkowym (QQQ poniżej wszystkich kluczowych średnich), co uzasadnia utrzymanie agresywnej strategii niedźwiedziej. Brak gotówki uniemożliwia nowe ruchy, więc pozostaję w obecnych pozycjach 3x short.", "portfolio": "D"}
+{"ts": "2026-12-14T16:04:37Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Pozycja zyskowna, trend spadkowy rynku utrzymuje się (QQQ poniżej średnich).", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-14T16:04:37Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Utrzymuję ekspozycję na spadki technologiczne, mimo braku zmienności w ostatnich dniach.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-14T16:04:37Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Świeża pozycja, rynek pozostaje w trendzie spadkowym, brak sygnałów do wyjścia.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-14T16:04:37Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.33, szczyt 49.39", "portfolio": "E"}
+{"ts": "2026-12-14T16:04:37Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek szeroki (QQQ) utrzymuje się poniżej średnich kroczących, a sektory technologiczne wykazują słabość. Warunki sprzyjają utrzymaniu pozycji zabezpi | Recenzja: Zatwierdzono propozycję agenta bez zmian. Utrzymanie pozycji short na SQQQ jest w pełni uzasadnione panującym trendem spadkowym na QQQ.", "portfolio": "E"}
+{"ts": "2026-12-14T16:04:37Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ pozostaje poniżej średnich kroczących, trend spadkowy sprzyja utrzymaniu pozycji short.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
