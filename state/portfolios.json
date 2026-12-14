@@ -192,12 +192,12 @@
         "SPXU": {
           "qty": 1.5878882334843116,
           "entry": 38.83316402816773,
-          "peak": 43.72999954223633,
+          "peak": 44.029998779296875,
           "borrowed": 0.0,
           "leverage": 1.0,
           "opened": "2026-12-04T19:09:12Z",
           "opened_day": "2026-12-04",
-          "last_price": 43.61000061035156
+          "last_price": 44.20000076293945
         }
       },
       "status": "ACTIVE",
@@ -214,12 +214,12 @@
         "SPXU": {
           "qty": 1.2809403680462672,
           "entry": 39.464106277465824,
-          "peak": 43.72999954223633,
+          "peak": 44.029998779296875,
           "borrowed": 33.70077787978272,
           "leverage": 3.0,
           "opened": "2026-12-09T16:04:17Z",
           "opened_day": "2026-12-09",
-          "last_price": 43.61000061035156
+          "last_price": 44.20000076293945
         },
         "SQQQ": {
           "qty": 0.8969967447710403,
@@ -229,17 +229,17 @@
           "leverage": 3.0,
           "opened": "2026-12-09T20:43:09Z",
           "opened_day": "2026-12-09",
-          "last_price": 48.494998931884766
+          "last_price": 49.380001068115234
         },
         "TZA": {
           "qty": 0.509481856562566,
           "entry": 53.37494066619873,
-          "peak": 55.17129898071289,
+          "peak": 55.369998931884766,
           "borrowed": 18.129042576354486,
           "leverage": 3.0,
           "opened": "2026-12-14T15:31:45Z",
           "opened_day": "2026-12-14",
-          "last_price": 54.915000915527344
+          "last_price": 55.59000015258789
         }
       },
       "status": "ACTIVE",
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-07T17:35:01Z",
           "opened_day": "2026-12-07",
-          "last_price": 48.494998931884766
+          "last_price": 49.380001068115234
         }
       },
       "status": "ACTIVE",
@@ -283,7 +283,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 635.8468017578125
+          "last_price": 631.7999877929688
         }
       },
       "status": "ACTIVE",
@@ -295,7 +295,7 @@
     }
   },
   "processed_commands": [],
-  "last_report_day": "2026-12-11",
+  "last_report_day": "2026-12-14",
   "errors": [
     "2026-11-27T18:26:17Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T18:41:22Z Za mało świeżych cen (0/32) — brak nowych wejść",
@@ -308,49 +308,49 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-14T20:48:08Z",
+  "last_tick": "2026-12-14T21:01:13Z",
   "last_ranking": [
     {
       "ticker": "SPXU",
-      "score": 0.1534,
-      "ret5": 0.0883,
-      "ret20": 0.2185
+      "score": 0.169,
+      "ret5": 0.1031,
+      "ret20": 0.235
     },
     {
       "ticker": "TZA",
-      "score": 0.1393,
-      "ret5": 0.1085,
-      "ret20": 0.1701
+      "score": 0.1533,
+      "ret5": 0.1221,
+      "ret20": 0.1845
     },
     {
       "ticker": "TECS",
-      "score": 0.1168,
-      "ret5": 0.0467,
-      "ret20": 0.1868
-    },
-    {
-      "ticker": "APP",
-      "score": 0.0907,
-      "ret5": 0.1181,
-      "ret20": 0.0633
+      "score": 0.1399,
+      "ret5": 0.0684,
+      "ret20": 0.2114
     },
     {
       "ticker": "SQQQ",
-      "score": 0.0879,
-      "ret5": 0.0336,
-      "ret20": 0.1421
+      "score": 0.1077,
+      "ret5": 0.0524,
+      "ret20": 0.163
+    },
+    {
+      "ticker": "APP",
+      "score": 0.083,
+      "ret5": 0.1102,
+      "ret20": 0.0558
     },
     {
       "ticker": "CVNA",
-      "score": 0.0755,
-      "ret5": 0.06,
-      "ret20": 0.0909
+      "score": 0.0654,
+      "ret5": 0.0501,
+      "ret20": 0.0807
     },
     {
       "ticker": "PLTR",
-      "score": 0.0294,
-      "ret5": 0.0008,
-      "ret20": 0.0579
+      "score": 0.0188,
+      "ret5": -0.0094,
+      "ret20": 0.047
     }
   ],
   "last_llm_ts": "2026-12-14T20:48:08Z"
