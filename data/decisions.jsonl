@@ -2430,3 +2430,14 @@
 {"ts": "2026-12-14T16:53:18Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.76, szczyt 49.39", "portfolio": "D"}
 {"ts": "2026-12-14T16:53:18Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 54.49, szczyt 54.49", "portfolio": "D"}
 {"ts": "2026-12-14T16:53:18Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.76, szczyt 49.39", "portfolio": "E"}
+{"ts": "2026-12-14T17:08:23Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 43.03, szczyt 43.31", "portfolio": "C"}
+{"ts": "2026-12-14T17:08:23Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 43.03, szczyt 43.31", "portfolio": "D"}
+{"ts": "2026-12-14T17:08:23Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.62, szczyt 49.39", "portfolio": "D"}
+{"ts": "2026-12-14T17:08:23Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 54.48, szczyt 54.58", "portfolio": "D"}
+{"ts": "2026-12-14T17:08:23Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite): Rynek znajduje się w wyraźnym trendzie spadkowym poniżej kluczowych średnich, co uzasadnia utrzymanie pełnej ekspozycji na instrumenty typu inverse.", "portfolio": "D"}
+{"ts": "2026-12-14T17:08:23Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Trend spadkowy na szerokim rynku utrzymuje się, pozycja generuje zysk.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-14T17:08:23Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Technologiczne indeksy pozostają pod presją, utrzymuję ekspozycję na spadki.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-14T17:08:23Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Małe spółki wykazują słabość, pozycja jest świeża i zgodna z trendem.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-14T17:08:23Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 5, cena 47.62, szczyt 49.39", "portfolio": "E"}
+{"ts": "2026-12-14T17:08:23Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w trendzie spadkowym (QQQ poniżej średnich 50d, 100d i 200d), co sprzyja pozycjom odwrotnym (short/inverse). | Recenzja: Zatwierdzono decyzję agenta bez zmian. Utrzymanie pozycji zabezpieczającej w trendzie spadkowym jest w pełni uzasadnione.", "portfolio": "E"}
+{"ts": "2026-12-14T17:08:23Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zatwierdzam utrzymanie pozycji short na SQQQ zgodnie z silnym trendem spadkowym szerokiego rynku.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
