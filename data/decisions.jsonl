@@ -2393,3 +2393,8 @@
 {"ts": "2026-12-14T15:31:45Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 45.87, szczyt 49.39", "portfolio": "E"}
 {"ts": "2026-12-14T15:31:45Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek pozostaje w trendzie spadkowym (poniżej SMA 50/100/200), co sprzyja dalszemu trzymaniu ekspozycji na spadki. Brak gotówki ogranicza możliwość ot | Recenzja: Zatwierdzono propozycję agenta bez zmian, korygując jedynie wagę pozycji na 1.0, aby odzwierciedlić faktyczne zaangażowanie kapitału w ot", "portfolio": "E"}
 {"ts": "2026-12-14T15:31:45Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Rynek poniżej głównych średnich kroczących, co uzasadnia dalsze utrzymanie pozycji zgodnie z trendem spadkowym.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-14T15:49:33Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 42.10, szczyt 43.31", "portfolio": "C"}
+{"ts": "2026-12-14T15:49:33Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 42.10, szczyt 43.31", "portfolio": "D"}
+{"ts": "2026-12-14T15:49:33Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.15, szczyt 49.39", "portfolio": "D"}
+{"ts": "2026-12-14T15:49:33Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 53.24, szczyt 53.37", "portfolio": "D"}
+{"ts": "2026-12-14T15:49:33Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 46.15, szczyt 49.39", "portfolio": "E"}
