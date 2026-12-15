@@ -2759,3 +2759,10 @@
 {"ts": "2026-12-15T20:14:11Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.33, szczyt 49.87", "portfolio": "E"}
 {"ts": "2026-12-15T20:14:11Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w silnej wyprzedaży, co potwierdza formacja Death Cross na QQQ. Utrzymujemy pozycję w odwrotnym ETF (SQQQ), wykorzystując dalszą sł | Recenzja: Zatwierdzono propozycję agenta bez zmian, uzupełniając jedynie wagę pozycji na 1.0, ponieważ rynek konsekwentnie pogłębia spadki.", "portfolio": "E"}
 {"ts": "2026-12-15T20:14:11Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Pozycja w pełni wspiera silny trend spadkowy szerokiego rynku (QQQ poniżej wszystkich średnich).", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-15T20:29:58Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-15T20:29:58Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-15T20:29:58Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 45.19, szczyt 45.37", "portfolio": "C"}
+{"ts": "2026-12-15T20:29:58Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 45.19, szczyt 45.37", "portfolio": "D"}
+{"ts": "2026-12-15T20:29:58Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.65, szczyt 49.87", "portfolio": "D"}
+{"ts": "2026-12-15T20:29:58Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 57.10, szczyt 57.10", "portfolio": "D"}
+{"ts": "2026-12-15T20:29:58Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.65, szczyt 49.87", "portfolio": "E"}
