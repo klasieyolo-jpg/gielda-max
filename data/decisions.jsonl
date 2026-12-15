@@ -2637,3 +2637,8 @@
 {"ts": "2026-12-15T16:36:56Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 48.93, szczyt 49.56", "portfolio": "E"}
 {"ts": "2026-12-15T16:36:56Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologiczny wykazuje silną słabość technologiczną i brak oznak odreagowania. Utrzymanie pro-spadkowej pozycji SQQQ pozostaje najlepszą strate | Recenzja: Zatwierdzono propozycję agenta, korygując jedynie wagę pozycji na 1.0, aby odzwierciedlić pełne zaangażowanie kapitału zgodnie z trendem.", "portfolio": "E"}
 {"ts": "2026-12-15T16:36:56Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Rynek jest w silnym trendzie spadkowym (QQQ poniżej wszystkich średnich), utrzymanie zyskownej pozycji SQQQ jest w pełni uzasadnione.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-15T16:53:32Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 44.64, szczyt 44.89", "portfolio": "C"}
+{"ts": "2026-12-15T16:53:32Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 44.64, szczyt 44.89", "portfolio": "D"}
+{"ts": "2026-12-15T16:53:32Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 48.76, szczyt 49.56", "portfolio": "D"}
+{"ts": "2026-12-15T16:53:32Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.04, szczyt 56.35", "portfolio": "D"}
+{"ts": "2026-12-15T16:53:32Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 48.76, szczyt 49.56", "portfolio": "E"}
