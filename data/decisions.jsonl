@@ -2706,3 +2706,16 @@
 {"ts": "2026-12-15T18:56:04Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.87, szczyt 49.87", "portfolio": "D"}
 {"ts": "2026-12-15T18:56:04Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.60, szczyt 56.60", "portfolio": "D"}
 {"ts": "2026-12-15T18:56:04Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.87, szczyt 49.87", "portfolio": "E"}
+{"ts": "2026-12-15T19:11:10Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-15T19:11:10Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-15T19:11:10Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 45.11, szczyt 45.37", "portfolio": "C"}
+{"ts": "2026-12-15T19:11:10Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 45.11, szczyt 45.37", "portfolio": "D"}
+{"ts": "2026-12-15T19:11:10Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.51, szczyt 49.87", "portfolio": "D"}
+{"ts": "2026-12-15T19:11:10Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.42, szczyt 56.60", "portfolio": "D"}
+{"ts": "2026-12-15T19:11:10Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Szeroki rynek pozostaje w silnym trendzie spadkowym (QQQ poniżej średnich 50, 100 i 200d). Utrzymujemy kompletny zestaw pozycji niedźwiedzich, aby wykorzystać trwającą przecenę.", "portfolio": "D"}
+{"ts": "2026-12-15T19:11:10Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Kontynuacja trendu spadkowego na S&P 500, pozycja przynosi zysk.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-15T19:11:10Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Sektor tech kontynuuje wyprzedaż, brak przesłanek do zamknięcia.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-15T19:11:10Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Małe spółki pod silną presją, pozycja rozwija się pomyślnie.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-15T19:11:10Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.51, szczyt 49.87", "portfolio": "E"}
+{"ts": "2026-12-15T19:11:10Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Sektor technologiczny i szeroki rynek (QQQ) pozostają w wyraźnym trendzie spadkowym poniżej średnich 50, 100 i 200-dniowych. Pozycja odwrotna SQQQ ide | Recenzja: Zatwierdzono propozycję agenta bez zmian. Utrzymanie pozycji zabezpieczającej SQQQ jest w pełni uzasadnione panującą baksą na rynku techn", "portfolio": "E"}
+{"ts": "2026-12-15T19:11:10Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ jest głęboko w trendzie spadkowym poniżej wszystkich średnich, a pozycja SQQQ generuje zysk i chroni kapitał.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
