@@ -2821,3 +2821,14 @@
 {"ts": "2026-12-16T15:49:57Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.24, szczyt 50.56", "portfolio": "D"}
 {"ts": "2026-12-16T15:49:57Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 58.10, szczyt 58.34", "portfolio": "D"}
 {"ts": "2026-12-16T15:49:57Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.24, szczyt 50.56", "portfolio": "E"}
+{"ts": "2026-12-16T16:05:02Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 45.85, szczyt 45.92", "portfolio": "C"}
+{"ts": "2026-12-16T16:05:02Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 45.85, szczyt 45.92", "portfolio": "D"}
+{"ts": "2026-12-16T16:05:02Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.98, szczyt 50.56", "portfolio": "D"}
+{"ts": "2026-12-16T16:05:02Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 58.26, szczyt 58.34", "portfolio": "D"}
+{"ts": "2026-12-16T16:05:02Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie silnej bessy, a indeksy są znacznie poniżej kluczowych średnich (50/100/200d). Utrzymujemy pełną ekspozycję na spadki (inverse ETFs), aby wykorzystać trwający krach i panikę w sektorach tech i crypto.", "portfolio": "D"}
+{"ts": "2026-12-16T16:05:02Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Silny trend spadkowy na S&P 500, pozycja zyskowna, brak sygnałów odwrotu.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-16T16:05:02Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Nasdaq 100 w głębokiej przecenie, pozycja zabezpiecza kapitał i generuje zysk.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-16T16:05:02Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Małe spółki tracą najmocniej w obliczu ryzyka kredytowego, trend wzrostowy na TZA utrzymany.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-16T16:05:02Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.98, szczyt 50.56", "portfolio": "E"}
+{"ts": "2026-12-16T16:05:02Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w głębokiej bessie, a główne indeksy i technologia handlowane są poniżej kluczowych średnich kroczących. Utrzymujemy pozycję odwrot | Recenzja: Zatwierdziłem decyzję o wtrzymaniu pozycji krótkiej SQQQ, koregujc wagę do pełnego zaangażowania kapitału w warunkach trwającej bessy.", "portfolio": "E"}
+{"ts": "2026-12-16T16:05:02Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Zatwierdzam utrzymanie zyskownej pozycji SQQQ zgodnie z silnym trendem spadkowym na QQQ.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
