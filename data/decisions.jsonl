@@ -2779,3 +2779,8 @@
 {"ts": "2026-12-15T20:45:03Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.47, szczyt 49.87", "portfolio": "E"}
 {"ts": "2026-12-15T20:45:03Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w wyraźnym trendzie spadkowym z potwierdzonym sygnałem 'Death Cross' na Nasdaq, co uzasadnia utrzymanie ekspozycji na spadki. | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ pozycja na SQQQ idealnie wpisuje się w panujący trend spadkowy i brak kapitału.", "portfolio": "E"}
 {"ts": "2026-12-15T20:45:03Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Utrzymuję pozycję short na Nasdaq w obliczu silnego trendu spadkowego i braku wolnej gotówki na inne ruchy.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-16T14:31:00Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 45.44, szczyt 45.83", "portfolio": "C"}
+{"ts": "2026-12-16T14:31:00Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 45.44, szczyt 45.83", "portfolio": "D"}
+{"ts": "2026-12-16T14:31:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 6, cena 48.78, szczyt 50.56", "portfolio": "D"}
+{"ts": "2026-12-16T14:31:00Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 57.34, szczyt 57.77", "portfolio": "D"}
+{"ts": "2026-12-16T14:31:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 6, cena 48.78, szczyt 50.56", "portfolio": "E"}
