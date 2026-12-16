@@ -2853,3 +2853,14 @@
 {"ts": "2026-12-16T16:52:36Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.18, szczyt 50.56", "portfolio": "D"}
 {"ts": "2026-12-16T16:52:36Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 57.35, szczyt 58.39", "portfolio": "D"}
 {"ts": "2026-12-16T16:52:36Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 49.18, szczyt 50.56", "portfolio": "E"}
+{"ts": "2026-12-16T17:07:40Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 3, cena 45.03, szczyt 46.01", "portfolio": "C"}
+{"ts": "2026-12-16T17:07:40Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 45.03, szczyt 46.01", "portfolio": "D"}
+{"ts": "2026-12-16T17:07:40Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 48.93, szczyt 50.56", "portfolio": "D"}
+{"ts": "2026-12-16T17:07:40Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 57.07, szczyt 58.39", "portfolio": "D"}
+{"ts": "2026-12-16T17:07:40Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek pozostaje w głębokim trendzie spadkowym z QQQ poniżej średnich 50, 100 i 200-dniowych. Utrzymujemy komplet trzech odwrotnych pozycji z dźwignią, które efektywnie wykorzystują przecenę indeksów.", "portfolio": "D"}
+{"ts": "2026-12-16T17:07:40Z", "action": "HOLD", "ticker": "SPXU", "reason": "AI: Kontynuacja trendu spadkowego na S&P 500, pozycja mocno zyskowna.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-16T17:07:40Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ poniżej kluczowych średnich, podtrzymanie zyskownego krótkiego hedge'a na spółki technologiczne.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-16T17:07:40Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Słabość sektora małych spółek kontynuowana, pozycja generuje zysk.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-16T17:07:40Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 4, cena 48.93, szczyt 50.56", "portfolio": "E"}
+{"ts": "2026-12-16T17:07:40Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.1-flash-lite-preview): Rynek pozostaje pod presją podażową (QQQ pod wszystkimi kluczowymi średnimi). Zgodnie z trendem spadkowym utrzymujemy pozycję odwrotną SQQQ. | Recenzja: Utrzymano pozycję zgodnie z trendem spadkowym rynku. Brak nowych transakcji jest uzasadniony brakiem gotówki i wysoką zmiennością (ATR) na instrume", "portfolio": "E"}
+{"ts": "2026-12-16T17:07:40Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: Rynek QQQ znajduje się w wyraźnym trendzie spadkowym poniżej wszystkich kluczowych średnich, co uzasadnia utrzymanie pozycji zabezpieczającej.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.1-flash-lite-preview", "portfolio": "E"}
