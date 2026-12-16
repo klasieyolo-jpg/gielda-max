@@ -2930,3 +2930,10 @@
 {"ts": "2026-12-16T19:11:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 9, cena 47.29, szczyt 50.56", "portfolio": "E"}
 {"ts": "2026-12-16T19:11:00Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Indeks QQQ znajduje się w silnym trendzie spadkowym poniżej średnich 50d, 100d i 200d. Utrzymanie pozycji w SQQQ odpowiada bieżącemu układowi technicz | Recenzja: Zatwierdzono decyzję o utrzymaniu pozycji SQQQ, dodając pełną wagę, ponieważ rynek nadal znajduje się poniżejk luczowych średnich.", "portfolio": "E"}
 {"ts": "2026-12-16T19:11:00Z", "action": "HOLD", "ticker": "SQQQ", "reason": "AI: QQQ pozostaje w silnym trendzie spadkowym poniżej średnich 50d, 100d i 200d, co uzasadnia dalsze trzymanie pozycji zabezpieczającej.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-16T19:26:50Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-16T19:26:50Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-16T19:26:50Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 2, cena 44.15, szczyt 46.01", "portfolio": "C"}
+{"ts": "2026-12-16T19:26:50Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 44.15, szczyt 46.01", "portfolio": "D"}
+{"ts": "2026-12-16T19:26:50Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 9, cena 47.50, szczyt 50.56", "portfolio": "D"}
+{"ts": "2026-12-16T19:26:50Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.32, szczyt 58.39", "portfolio": "D"}
+{"ts": "2026-12-16T19:26:50Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking 9, cena 47.50, szczyt 50.56", "portfolio": "E"}
