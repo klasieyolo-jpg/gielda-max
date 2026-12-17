@@ -3092,3 +3092,15 @@
 {"ts": "2026-12-17T17:37:28Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.11, szczyt 93.32", "portfolio": "D"}
 {"ts": "2026-12-17T17:37:28Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 1, cena 254.35, szczyt 255.22", "portfolio": "D"}
 {"ts": "2026-12-17T17:37:28Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.72, szczyt 43.72", "portfolio": "E"}
+{"ts": "2026-12-17T17:52:33Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking -, cena 40.50, szczyt 46.01", "portfolio": "C"}
+{"ts": "2026-12-17T17:52:33Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.86, szczyt 43.95", "portfolio": "D"}
+{"ts": "2026-12-17T17:52:33Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.29, szczyt 93.39", "portfolio": "D"}
+{"ts": "2026-12-17T17:52:33Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 254.43, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T17:52:33Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie gwałtownego odbicia prowadzonego przez sektory technologiczny i chipy. Mimo słabości długoterminowej, krótkoterminowy trend wzrostowy (nad SMA20) uzasadnia utrzymanie agresywnych pozycji long.", "portfolio": "D"}
+{"ts": "2026-12-17T17:52:33Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Ekstremalnie silny impuls wzrostowy w sektorze półprzewodników (+43% w 5 dni), cena powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T17:52:33Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Sektor technologiczny odzyskuje siłę, QQQ powyżej SMA20, pozytywne newsy dotyczące AI i dużych spółek tech.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T17:52:33Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Biotechnologia wykazuje silną dynamikę wzrostową i utrzymuje się powyżej średniej 20-dniowej.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T17:52:33Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.86, szczyt 43.95", "portfolio": "E"}
+{"ts": "2026-12-17T17:52:33Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek odnotowuje dynamiczne krótkoterminowe odbicie napędzane technologią, mimo że QQQ pozostaje w szerszym trendzie spadkowym pod długoterminowymi śr | Recenzja: Wstrzymałem nowy zakup LABU, ponieważ otwieranie pozycji przy braku wsparcia długoterminowych średnich rynku (QQQ poniżej 50d, 100d, 200d", "portfolio": "E"}
+{"ts": "2026-12-17T17:52:33Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Utrzymuję pozycję zgodnie z propozycją.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-17T17:52:33Z", "action": "WAIT", "ticker": "LABU", "reason": "AI: Odrzucam nowy zakup przy silnym trendzie spadkowym szerokiego rynku (QQQ poniżej wszystkich głównych średnich).", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
