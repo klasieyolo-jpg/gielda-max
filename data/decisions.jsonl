@@ -3121,3 +3121,8 @@
 {"ts": "2026-12-17T18:24:47Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek QQQ znajduje się w krótkoterminowym odreagowaniu nad średnią 20-dniową, mimo szerszego trendu spadkowego. Wykorzystujemy gotówkę na spółki i ETF | Recenzja: Zablokowano agresywny zakup IONQ przy szerokim trendzie spadkowym indeksu QQQ, aby chronić szczupły kapitał przed wysoką zmiennością (ATR", "portfolio": "E"}
 {"ts": "2026-12-17T18:24:47Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Pozycja przynosi zysk, sektor półprzewodników wykazuje silne krótkoterminowe odbicie nad SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-17T18:24:47Z", "action": "WAIT", "ticker": "IONQ", "reason": "AI: Odrzucono zakup IONQ ze względu na bardzo wysoką zmienność (ATR 9.0%) oraz niedźwiedzi szerszy trend rynkowy (QQQ poniżej średnich 50d/100d/200d).", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-17T18:41:16Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking -, cena 40.43, szczyt 46.01", "portfolio": "C"}
+{"ts": "2026-12-17T18:41:16Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.23, szczyt 44.49", "portfolio": "D"}
+{"ts": "2026-12-17T18:41:16Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.86, szczyt 94.27", "portfolio": "D"}
+{"ts": "2026-12-17T18:41:16Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 253.50, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T18:41:16Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.23, szczyt 44.49", "portfolio": "E"}
