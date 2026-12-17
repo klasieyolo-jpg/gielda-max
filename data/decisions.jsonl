@@ -3145,3 +3145,17 @@
 {"ts": "2026-12-17T19:12:35Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.70, szczyt 94.27", "portfolio": "D"}
 {"ts": "2026-12-17T19:12:35Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 251.74, szczyt 255.22", "portfolio": "D"}
 {"ts": "2026-12-17T19:12:35Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.99, szczyt 44.49", "portfolio": "E"}
+{"ts": "2026-12-17T19:27:39Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-17T19:27:39Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-17T19:27:39Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 52.74, szczyt 52.78", "portfolio": "C"}
+{"ts": "2026-12-17T19:27:39Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.86, szczyt 44.49", "portfolio": "D"}
+{"ts": "2026-12-17T19:27:39Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.50, szczyt 94.27", "portfolio": "D"}
+{"ts": "2026-12-17T19:27:39Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 249.40, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T19:27:39Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek wykazuje silne krótkoterminowe odreagowanie (QQQ powyżej SMA20), co przy wysokiej zmienności faworyzuje utrzymanie agresywnych pozycji lewarowanych. Brak wolnej gotówki i limit 3 pozycji uniemożliwiają nowe zakupy bez zamykania obecnych zyskownych trendów.", "portfolio": "D"}
+{"ts": "2026-12-17T19:27:39Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Bardzo silny impet wzrostowy w sektorze półprzewodników (+43% w 5 dni), pozycja zyskowna.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T19:27:39Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Technologia kontynuuje odbicie powyżej SMA20, wysoka zmienność sprzyja strategii agresywnej.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T19:27:39Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Sektor biotechnologiczny utrzymuje trend wzrostowy w terminie 20-dniowym, czekamy na wybicie.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T19:27:39Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.86, szczyt 44.49", "portfolio": "E"}
+{"ts": "2026-12-17T19:27:39Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek wykazuje oznaki krótkoterminowego odbicia, mimo że długoterminowe średnie pozostają pod presją. Skupiam się na sektorach o największej relatywne | Recenzja: Zablokowałem zakup LABU ze względu na brak wolnej gotówki (posiadamy tylko 27.73 USD) oraz niesprzyjający kontekst makro (QQQ poniżej wsz", "portfolio": "E"}
+{"ts": "2026-12-17T19:27:39Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Utrzymuję zyskowną pozycję zgodnie z planem.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-17T19:27:39Z", "action": "WAIT", "ticker": "LABU", "reason": "AI: Odrzucono zakup przy braku wolnej gotówki na nowe pozycje i silnym ryzyku szerokiego rynku poniżej średnich.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
