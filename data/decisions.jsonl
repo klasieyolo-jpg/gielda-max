@@ -3199,3 +3199,10 @@
 {"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.74, szczyt 44.76", "portfolio": "E"}
 {"ts": "2026-12-17T20:29:58Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w trendzie spadkowym w ujęciu średnioterminowym, mimo krótkoterminowego odbicia. Utrzymujemy zyskowną pozycję w SOXL i czekamy na l | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ utrzymanie pozycji w trendzie spadkowym przy braku nowych sygnałów kupna jest racjonal", "portfolio": "E"}
 {"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Zatwierdzam utrzymanie zyskownej pozycji SOXL przy zachowaniu ostrożności w trendzie spadkowym.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-17T20:45:33Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-17T20:45:33Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-17T20:45:33Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 52.66, szczyt 52.83", "portfolio": "C"}
+{"ts": "2026-12-17T20:45:33Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.36, szczyt 44.76", "portfolio": "D"}
+{"ts": "2026-12-17T20:45:33Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.00, szczyt 94.86", "portfolio": "D"}
+{"ts": "2026-12-17T20:45:33Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 251.35, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T20:45:33Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.36, szczyt 44.76", "portfolio": "E"}
