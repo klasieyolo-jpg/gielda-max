@@ -3109,3 +3109,15 @@
 {"ts": "2026-12-17T18:09:43Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.67, szczyt 93.86", "portfolio": "D"}
 {"ts": "2026-12-17T18:09:43Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 253.65, szczyt 255.22", "portfolio": "D"}
 {"ts": "2026-12-17T18:09:43Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.09, szczyt 44.16", "portfolio": "E"}
+{"ts": "2026-12-17T18:24:47Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking -, cena 40.33, szczyt 46.01", "portfolio": "C"}
+{"ts": "2026-12-17T18:24:47Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.31, szczyt 44.31", "portfolio": "D"}
+{"ts": "2026-12-17T18:24:47Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.08, szczyt 94.08", "portfolio": "D"}
+{"ts": "2026-12-17T18:24:47Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 253.98, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T18:24:47Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite): Rynek wykazuje oznaki krótkoterminowego odbicia, mimo że główne średnie pozostają pod presją. Utrzymuję pełne zaangażowanie w agresywne instrumenty 3x, licząc na kontynuację momentum.", "portfolio": "D"}
+{"ts": "2026-12-17T18:24:47Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Pozycja wykazuje dodatnią dynamikę, trzymam zgodnie ze strategią agresywną.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-17T18:24:47Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Utrzymuję pozycję, trend wzrostowy w sektorze technologicznym jest wciąż widoczny.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-17T18:24:47Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Biotech wykazuje relatywną siłę, brak sygnałów do wyjścia.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-17T18:24:47Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.31, szczyt 44.31", "portfolio": "E"}
+{"ts": "2026-12-17T18:24:47Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek QQQ znajduje się w krótkoterminowym odreagowaniu nad średnią 20-dniową, mimo szerszego trendu spadkowego. Wykorzystujemy gotówkę na spółki i ETF | Recenzja: Zablokowano agresywny zakup IONQ przy szerokim trendzie spadkowym indeksu QQQ, aby chronić szczupły kapitał przed wysoką zmiennością (ATR", "portfolio": "E"}
+{"ts": "2026-12-17T18:24:47Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Pozycja przynosi zysk, sektor półprzewodników wykazuje silne krótkoterminowe odbicie nad SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-17T18:24:47Z", "action": "WAIT", "ticker": "IONQ", "reason": "AI: Odrzucono zakup IONQ ze względu na bardzo wysoką zmienność (ATR 9.0%) oraz niedźwiedzi szerszy trend rynkowy (QQQ poniżej średnich 50d/100d/200d).", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
