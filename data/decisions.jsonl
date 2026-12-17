@@ -3159,3 +3159,10 @@
 {"ts": "2026-12-17T19:27:39Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek wykazuje oznaki krótkoterminowego odbicia, mimo że długoterminowe średnie pozostają pod presją. Skupiam się na sektorach o największej relatywne | Recenzja: Zablokowałem zakup LABU ze względu na brak wolnej gotówki (posiadamy tylko 27.73 USD) oraz niesprzyjający kontekst makro (QQQ poniżej wsz", "portfolio": "E"}
 {"ts": "2026-12-17T19:27:39Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Utrzymuję zyskowną pozycję zgodnie z planem.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-17T19:27:39Z", "action": "WAIT", "ticker": "LABU", "reason": "AI: Odrzucono zakup przy braku wolnej gotówki na nowe pozycje i silnym ryzyku szerokiego rynku poniżej średnich.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-17T19:43:46Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-17T19:43:46Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-17T19:43:46Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 52.50, szczyt 52.83", "portfolio": "C"}
+{"ts": "2026-12-17T19:43:46Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.34, szczyt 44.49", "portfolio": "D"}
+{"ts": "2026-12-17T19:43:46Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.08, szczyt 94.27", "portfolio": "D"}
+{"ts": "2026-12-17T19:43:46Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 250.47, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T19:43:46Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.34, szczyt 44.49", "portfolio": "E"}
