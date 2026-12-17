@@ -3186,3 +3186,16 @@
 {"ts": "2026-12-17T20:14:54Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.69, szczyt 94.72", "portfolio": "D"}
 {"ts": "2026-12-17T20:14:54Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 251.57, szczyt 255.22", "portfolio": "D"}
 {"ts": "2026-12-17T20:14:54Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.66, szczyt 44.70", "portfolio": "E"}
+{"ts": "2026-12-17T20:29:58Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-17T20:29:58Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 52.30, szczyt 52.83", "portfolio": "C"}
+{"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.74, szczyt 44.76", "portfolio": "D"}
+{"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.80, szczyt 94.86", "portfolio": "D"}
+{"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 251.70, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T20:29:58Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie gwałtownego odreagowania, o czym świadczy powrót QQQ powyżej średniej 20-dniowej. Mimo długoterminowego trendu spadkowego, agresywnie trzymam pozycje lewarowane, by wykorzystać obecne momentum wzrostowe.", "portfolio": "D"}
+{"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Ekstremalnie silny impet krótkoterminowy (+46% w 5 dni) i cena powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Sektor technologiczny wykazuje silne odbicie, pozytywna reakcja na SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Utrzymanie trendu wzrostowego w biotechnologii, cena stabilnie powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.74, szczyt 44.76", "portfolio": "E"}
+{"ts": "2026-12-17T20:29:58Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w trendzie spadkowym w ujęciu średnioterminowym, mimo krótkoterminowego odbicia. Utrzymujemy zyskowną pozycję w SOXL i czekamy na l | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ utrzymanie pozycji w trendzie spadkowym przy braku nowych sygnałów kupna jest racjonal", "portfolio": "E"}
+{"ts": "2026-12-17T20:29:58Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Zatwierdzam utrzymanie zyskownej pozycji SOXL przy zachowaniu ostrożności w trendzie spadkowym.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
