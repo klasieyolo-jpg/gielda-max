@@ -3071,3 +3071,14 @@
 {"ts": "2026-12-17T16:54:51Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.14, szczyt 93.14", "portfolio": "D"}
 {"ts": "2026-12-17T16:54:51Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 1, cena 253.97, szczyt 253.97", "portfolio": "D"}
 {"ts": "2026-12-17T16:54:51Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.54, szczyt 43.62", "portfolio": "E"}
+{"ts": "2026-12-17T17:09:56Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking -, cena 40.55, szczyt 46.01", "portfolio": "C"}
+{"ts": "2026-12-17T17:09:56Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.58, szczyt 43.69", "portfolio": "D"}
+{"ts": "2026-12-17T17:09:56Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.10, szczyt 93.32", "portfolio": "D"}
+{"ts": "2026-12-17T17:09:56Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 1, cena 254.16, szczyt 254.39", "portfolio": "D"}
+{"ts": "2026-12-17T17:09:56Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek technologiczny i chipowy silnie odbija mimo przebywania QQQ poniżej długoterminowych średnich. Trzymamy komplet 3 zyskownych pozycji dźwigniowych.", "portfolio": "D"}
+{"ts": "2026-12-17T17:09:56Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Pozycja generuje zysk w mocnym dzisiejszym rajdzie sektora półprzewodników.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-17T17:09:56Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Sektor technologiczny odbija, utrzymujemy pozycję zyskowną.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-17T17:09:56Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Biotech kontynuuje momentum powyżej SMA20, trzymamy pozycję.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-17T17:09:56Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.58, szczyt 43.69", "portfolio": "E"}
+{"ts": "2026-12-17T17:09:56Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Rynek realizuje dynamiczne odbicie poprowadzone przez sektor technologiczny i półprzewodniki, mimo że szerokie indeksy wciąż pozostają poniżej swoich  | Recenzja: Odrzuciłem zakup LABU, ponieważ portfel dysponuje zbyt małą ilością gotówki, a otwarte zaangażowanie w SOXL w zupełności wystarcza do par", "portfolio": "E"}
+{"ts": "2026-12-17T17:09:56Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Utrzymuję obecną pozycję w SOXL, odrzucając zakup LABU ze względu na brak wolnej gotówki w portfelu.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
