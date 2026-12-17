@@ -3104,3 +3104,8 @@
 {"ts": "2026-12-17T17:52:33Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek odnotowuje dynamiczne krótkoterminowe odbicie napędzane technologią, mimo że QQQ pozostaje w szerszym trendzie spadkowym pod długoterminowymi śr | Recenzja: Wstrzymałem nowy zakup LABU, ponieważ otwieranie pozycji przy braku wsparcia długoterminowych średnich rynku (QQQ poniżej 50d, 100d, 200d", "portfolio": "E"}
 {"ts": "2026-12-17T17:52:33Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Utrzymuję pozycję zgodnie z propozycją.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-17T17:52:33Z", "action": "WAIT", "ticker": "LABU", "reason": "AI: Odrzucam nowy zakup przy silnym trendzie spadkowym szerokiego rynku (QQQ poniżej wszystkich głównych średnich).", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-17T18:09:43Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking -, cena 40.41, szczyt 46.01", "portfolio": "C"}
+{"ts": "2026-12-17T18:09:43Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.09, szczyt 44.16", "portfolio": "D"}
+{"ts": "2026-12-17T18:09:43Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.67, szczyt 93.86", "portfolio": "D"}
+{"ts": "2026-12-17T18:09:43Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 253.65, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T18:09:43Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.09, szczyt 44.16", "portfolio": "E"}
