@@ -3066,3 +3066,8 @@
 {"ts": "2026-12-17T16:37:58Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Sektor technologiczny i półprzewodniki prowadzą silne odbicie rynkowe. QQQ powrócił nad SMA20, co sprzyja agresywnemu podłączaniu się pod liderów wzro | Recenzja: Odrzucono nową pozycję na IONQ z powodu niesprzyjającego trendu długoterminowego całego rynku (QQQ poniżej średnich). Utrzymano jedynie o", "portfolio": "E"}
 {"ts": "2026-12-17T16:37:58Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Sektor półprzewodników dynamicznie odbija, kontynuacja pozycji zyskownej.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-17T16:37:58Z", "action": "WAIT", "ticker": "IONQ", "reason": "AI: Odrzucono zakup IONQ: QQQ jest wciąż poniżej średnich 50d, 100d i 200d, co czyni agresywne zakupy zbyt ryzykownymi przy braku potwierdzenia dłuższego trendu.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-17T16:54:51Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking -, cena 40.62, szczyt 46.01", "portfolio": "C"}
+{"ts": "2026-12-17T16:54:51Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.54, szczyt 43.62", "portfolio": "D"}
+{"ts": "2026-12-17T16:54:51Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.14, szczyt 93.14", "portfolio": "D"}
+{"ts": "2026-12-17T16:54:51Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 1, cena 253.97, szczyt 253.97", "portfolio": "D"}
+{"ts": "2026-12-17T16:54:51Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.54, szczyt 43.62", "portfolio": "E"}
