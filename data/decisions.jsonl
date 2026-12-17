@@ -3179,3 +3179,10 @@
 {"ts": "2026-12-17T19:58:51Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.40, szczyt 44.49", "portfolio": "E"}
 {"ts": "2026-12-17T19:58:51Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek wykazuje mieszane sygnały z silnym odbiciem w segmencie półprzewodników, choć szersze indeksy pozostają pod kluczowymi średnimi. Utrzymujemy obe | Recenzja: Zatwierdzono decyzję agenta bez zmian. Pozycja na SOXL ma zysk, a utrzymanie jej przy bieżącej zmienności jest racjonalne.", "portfolio": "E"}
 {"ts": "2026-12-17T19:58:51Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Pozycja przynosi zysk, brak powodów do zamknięcia przy zachowaniu trendu krótkoterminowego.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-17T20:14:54Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-17T20:14:54Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-17T20:14:54Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 52.39, szczyt 52.83", "portfolio": "C"}
+{"ts": "2026-12-17T20:14:54Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.66, szczyt 44.70", "portfolio": "D"}
+{"ts": "2026-12-17T20:14:54Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.69, szczyt 94.72", "portfolio": "D"}
+{"ts": "2026-12-17T20:14:54Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 251.57, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T20:14:54Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.66, szczyt 44.70", "portfolio": "E"}
