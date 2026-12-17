@@ -3137,3 +3137,11 @@
 {"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.25, szczyt 44.49", "portfolio": "E"}
 {"ts": "2026-12-17T18:56:20Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek QQQ pozostaje poniżej głównych średnich kroczących, ale widoczne są krótkoterminowe odbicia w sektorze półprzewodników i biotechnologii. | Recenzja: Zatwierdzono utrzymanie pozycji SOXL przy zachowaniu obecnej wagi i dźwigni, dbając o realizację zysków w warunkach zmienności.", "portfolio": "E"}
 {"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Pozycja przynosi zysk, utrzymujemy ją zgodnie z trendem wzrostowym.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-17T19:12:35Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-17T19:12:35Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-17T19:12:35Z", "action": "CLOSE", "ticker": "SPXU", "reason": "spadł w rankingu (miejsce poza listą > 3)", "pnl_usd": 2.28, "portfolio": "C"}
+{"ts": "2026-12-17T19:12:35Z", "action": "SWITCH", "ticker": "TZA", "reason": "momentum: 5d -1.5%, 20d +3.7%, 60d +16.2%, ranking 1/1, dźwignia 1.0x", "margin_usd": 63.94, "portfolio": "C"}
+{"ts": "2026-12-17T19:12:35Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.99, szczyt 44.49", "portfolio": "D"}
+{"ts": "2026-12-17T19:12:35Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.70, szczyt 94.27", "portfolio": "D"}
+{"ts": "2026-12-17T19:12:35Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 251.74, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T19:12:35Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 43.99, szczyt 44.49", "portfolio": "E"}
