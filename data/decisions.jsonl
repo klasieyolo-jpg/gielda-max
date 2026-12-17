@@ -3126,3 +3126,14 @@
 {"ts": "2026-12-17T18:41:16Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.86, szczyt 94.27", "portfolio": "D"}
 {"ts": "2026-12-17T18:41:16Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 253.50, szczyt 255.22", "portfolio": "D"}
 {"ts": "2026-12-17T18:41:16Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.23, szczyt 44.49", "portfolio": "E"}
+{"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking -, cena 40.39, szczyt 46.01", "portfolio": "C"}
+{"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.25, szczyt 44.49", "portfolio": "D"}
+{"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.93, szczyt 94.27", "portfolio": "D"}
+{"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 254.21, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-17T18:56:20Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie silnego krótkoterminowego odbicia (QQQ > SMA20), mimo długoterminowego trendu spadkowego. Agresywnie trzymamy zyskowne pozycje lewarowane, aby zmaksymalizować zysk z obecnej fali wzrostowej.", "portfolio": "D"}
+{"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Bardzo silny impet wzrostowy w sektorze półprzewodników (+44% w 5 dni), pozycja zyskowna.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Technologia kontynuuje odbicie, cena powyżej SMA20, utrzymujemy trend wzrostowy.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Biotechnologia wykazuje stabilny wzrost i utrzymuje się powyżej średniej 20-dniowej.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.25, szczyt 44.49", "portfolio": "E"}
+{"ts": "2026-12-17T18:56:20Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek QQQ pozostaje poniżej głównych średnich kroczących, ale widoczne są krótkoterminowe odbicia w sektorze półprzewodników i biotechnologii. | Recenzja: Zatwierdzono utrzymanie pozycji SOXL przy zachowaniu obecnej wagi i dźwigni, dbając o realizację zysków w warunkach zmienności.", "portfolio": "E"}
+{"ts": "2026-12-17T18:56:20Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Pozycja przynosi zysk, utrzymujemy ją zgodnie z trendem wzrostowym.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
