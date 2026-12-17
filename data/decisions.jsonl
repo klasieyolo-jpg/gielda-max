@@ -3019,3 +3019,7 @@
 {"ts": "2026-12-17T15:01:12Z", "action": "HOLD", "ticker": "SQQQ", "reason": "ranking -, cena 43.62, szczyt 50.56", "portfolio": "E"}
 {"ts": "2026-12-17T15:01:12Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-3.5-flash-lite): Rynek technologiczny wykazuje krótkoterminową siłę, co czyni utrzymywanie pozycji niedźwiedziej (SQQQ) nieuzasadnionym. Czekam na potwierdzenie trendu | Recenzja: Zatwierdzono słuszną decyzję agenta o zamknięciu stratnej pozycji na spadki (SQQQ), usuwając zbędne ryzyko przy próbie odbicia technologi", "portfolio": "E"}
 {"ts": "2026-12-17T15:01:12Z", "action": "CLOSE", "ticker": "SQQQ", "reason": "AI: Zatwierdzono zamknięcie pozycji SQQQ ze względu na zmianę dynamiki rynkowej i odbicie w sektorze technologicznym.", "pnl_usd": -5.01, "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-17T15:18:46Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 1, cena 41.33, szczyt 46.01", "portfolio": "C"}
+{"ts": "2026-12-17T15:18:46Z", "action": "HOLD", "ticker": "SPXU", "reason": "ranking 8, cena 41.33, szczyt 46.01", "portfolio": "D"}
+{"ts": "2026-12-17T15:18:46Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 7, cena 53.38, szczyt 58.39", "portfolio": "D"}
+{"ts": "2026-12-17T15:18:46Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 42.70, szczyt 42.86", "portfolio": "D"}
