@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-04T19:09:12Z",
           "opened_day": "2026-12-04",
-          "last_price": 44.40999984741211
+          "last_price": 42.59000015258789
         }
       },
       "status": "ACTIVE",
@@ -208,7 +208,7 @@
       "last_interest_date": null
     },
     "D": {
-      "cash_usd": -0.03488552627366605,
+      "cash_usd": -0.05232828941049907,
       "start_equity_usd": 73.83797243018822,
       "positions": {
         "SPXU": {
@@ -219,7 +219,7 @@
           "leverage": 3.0,
           "opened": "2026-12-09T16:04:17Z",
           "opened_day": "2026-12-09",
-          "last_price": 44.40999984741211
+          "last_price": 42.59000015258789
         },
         "SQQQ": {
           "qty": 0.8969967447710403,
@@ -229,7 +229,7 @@
           "leverage": 3.0,
           "opened": "2026-12-09T20:43:09Z",
           "opened_day": "2026-12-09",
-          "last_price": 47.65999984741211
+          "last_price": 44.86000061035156
         },
         "TZA": {
           "qty": 0.509481856562566,
@@ -239,7 +239,7 @@
           "leverage": 3.0,
           "opened": "2026-12-14T15:31:45Z",
           "opened_day": "2026-12-14",
-          "last_price": 56.40999984741211
+          "last_price": 55.22999954223633
         }
       },
       "status": "ACTIVE",
@@ -247,7 +247,7 @@
         "date": "2026-12-14",
         "n": 2
       },
-      "last_interest_date": "2026-12-16"
+      "last_interest_date": "2026-12-17"
     },
     "E": {
       "cash_usd": 0.0,
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-07T17:35:01Z",
           "opened_day": "2026-12-07",
-          "last_price": 47.65999984741211
+          "last_price": 44.86000061035156
         }
       },
       "status": "ACTIVE",
@@ -269,7 +269,7 @@
         "date": "2026-12-07",
         "n": 5
       },
-      "last_interest_date": "2026-12-16"
+      "last_interest_date": "2026-12-17"
     },
     "BENCH": {
       "cash_usd": 0.0,
@@ -283,7 +283,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 638.9400024414062
+          "last_price": 651.5
         }
       },
       "status": "ACTIVE",
@@ -308,61 +308,55 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-16T21:01:24Z",
+  "last_tick": "2026-12-17T14:31:00Z",
   "last_ranking": [
     {
-      "ticker": "SPXU",
-      "score": 0.1306,
-      "ret5": 0.1235,
-      "ret20": 0.1378
+      "ticker": "IONQ",
+      "score": 0.1753,
+      "ret5": 0.0316,
+      "ret20": 0.319
     },
     {
-      "ticker": "TZA",
-      "score": 0.1241,
-      "ret5": 0.1515,
-      "ret20": 0.0968
-    },
-    {
-      "ticker": "AFRM",
-      "score": 0.0865,
-      "ret5": 0.0601,
-      "ret20": 0.1129
-    },
-    {
-      "ticker": "APP",
-      "score": 0.0746,
-      "ret5": 0.0257,
-      "ret20": 0.1235
+      "ticker": "LABU",
+      "score": 0.1551,
+      "ret5": 0.0435,
+      "ret20": 0.2666
     },
     {
       "ticker": "PLTR",
-      "score": 0.0698,
-      "ret5": -0.0289,
-      "ret20": 0.1686
+      "score": 0.1223,
+      "ret5": 0.0418,
+      "ret20": 0.2027
     },
     {
-      "ticker": "IONQ",
-      "score": 0.0694,
-      "ret5": -0.0681,
-      "ret20": 0.2069
+      "ticker": "AFRM",
+      "score": 0.1095,
+      "ret5": 0.0844,
+      "ret20": 0.1346
+    },
+    {
+      "ticker": "APP",
+      "score": 0.0973,
+      "ret5": 0.0345,
+      "ret20": 0.1601
     },
     {
       "ticker": "CVNA",
-      "score": 0.0449,
-      "ret5": 0.0105,
-      "ret20": 0.0793
+      "score": 0.0744,
+      "ret5": 0.0561,
+      "ret20": 0.0927
     },
     {
-      "ticker": "SQQQ",
-      "score": 0.0389,
-      "ret5": 0.0627,
-      "ret20": 0.0151
+      "ticker": "TZA",
+      "score": 0.0599,
+      "ret5": 0.0325,
+      "ret20": 0.0872
     },
     {
-      "ticker": "TECS",
-      "score": 0.0381,
-      "ret5": 0.0702,
-      "ret20": 0.006
+      "ticker": "SPXU",
+      "score": 0.036,
+      "ret5": -0.0093,
+      "ret20": 0.0812
     }
   ],
   "last_llm_ts": "2026-12-16T20:44:10Z"
