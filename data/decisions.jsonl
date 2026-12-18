@@ -3296,3 +3296,9 @@
 {"ts": "2026-12-18T17:09:32Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek krótkoterminowo mocno odreagowuje (QQQ +5.5% 5d), mimo że pozostaje poniżej długoterminowych średnich. Posiadane pozycje charakteryzują się wyso | Recenzja: Zatwierdzono propozycję agenta bez zmian, uzupełniając wagi pozycji w celu odzwierciedlenia utrzymania aktywów.", "portfolio": "E"}
 {"ts": "2026-12-18T17:09:32Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymujemy pozycję z zyskiem przy silnym pędzie krótkoterminowym.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-18T17:09:32Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymujemy pozycję zgodnie z analizą wybicia i trendu 20d.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-18T17:25:16Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.60, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-18T17:25:16Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 45.06, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-18T17:25:16Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 99.40, szczyt 99.40", "portfolio": "D"}
+{"ts": "2026-12-18T17:25:16Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 244.79, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-18T17:25:16Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 35.78, szczyt 36.28", "portfolio": "E"}
+{"ts": "2026-12-18T17:25:16Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 204.77, szczyt 205.60", "portfolio": "E"}
