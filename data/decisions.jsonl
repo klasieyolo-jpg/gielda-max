@@ -3206,3 +3206,8 @@
 {"ts": "2026-12-17T20:45:33Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.00, szczyt 94.86", "portfolio": "D"}
 {"ts": "2026-12-17T20:45:33Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 2, cena 251.35, szczyt 255.22", "portfolio": "D"}
 {"ts": "2026-12-17T20:45:33Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.36, szczyt 44.76", "portfolio": "E"}
+{"ts": "2026-12-18T14:31:00Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 52.67, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-18T14:31:00Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 42.37, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-18T14:31:00Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.75, szczyt 95.09", "portfolio": "D"}
+{"ts": "2026-12-18T14:31:00Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 242.50, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-18T14:31:00Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 42.37, szczyt 45.68", "portfolio": "E"}
