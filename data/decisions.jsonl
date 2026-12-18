@@ -3315,3 +3315,9 @@
 {"ts": "2026-12-18T17:37:48Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek pozostaje w trudnym położeniu pod średnimi kroczącymi, co ogranicza przestrzeń do agresywnego zwiększania ekspozycji. Skupiam się na utrzymaniu  | Recenzja: Zatwierdzono propozycję agenta bez zmian. Przy ujemnym trendzie na szerokim rynku (QQQ poniżej średnich) utrzymanie obecnych pozycji bez ", "portfolio": "E"}
 {"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymuję pozycję zgodnie z rozsądną oceną ryzyka przy braku wsparcia szerokiego rynku.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymuję pozycję w obliczu silnego momentum i braku przesłanek do natychmiastowego zamknięcia.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-18T17:55:31Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.28, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-18T17:55:31Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.09, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-18T17:55:31Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 97.60, szczyt 99.40", "portfolio": "D"}
+{"ts": "2026-12-18T17:55:31Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 242.40, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-18T17:55:31Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 35.64, szczyt 36.28", "portfolio": "E"}
+{"ts": "2026-12-18T17:55:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 203.26, szczyt 205.60", "portfolio": "E"}
