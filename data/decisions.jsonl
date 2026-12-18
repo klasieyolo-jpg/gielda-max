@@ -3340,3 +3340,16 @@
 {"ts": "2026-12-18T18:28:21Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 4, cena 243.13, szczyt 255.22", "portfolio": "D"}
 {"ts": "2026-12-18T18:28:21Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.12, szczyt 36.28", "portfolio": "E"}
 {"ts": "2026-12-18T18:28:21Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 203.76, szczyt 205.60", "portfolio": "E"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.25, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.92, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 98.64, szczyt 99.40", "portfolio": "D"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 4, cena 242.16, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-18T18:43:26Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek dynamicznie odbija z udziałem spółek technologicznych, co sprzyja trzymaniu silnie zalwarowanych pozycji bull (SOXL, TECL). Zachowujemy pełną alokację portfela i czekamy na kontynuację ruchu.", "portfolio": "D"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Silne odbicie sektorowe i zysk +6.9% na cenie odczuwalne przy 3x; kontynuujemy trend.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Mocne momentum w sektorze technologicznym (+7.9% na cenie od zakupu); trzymamy pozycję.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Niewielki minus (-2.9% na cenie) od wczoraj; brak wyraźnego powodu do przedwczesnego zamykania.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.13, szczyt 36.28", "portfolio": "E"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 203.51, szczyt 205.60", "portfolio": "E"}
+{"ts": "2026-12-18T18:43:26Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Rynek podnosi się w krótkim terminie, chociaż QQQ wciąż pozostaje poniżej głównych średnich długoterminowych. Trzymamy zyskowne/stabilne spółki o wyso | Recenzja: Zatwierdzono propozycję agenta bez zmian, uzupełniając jedynie wagi pozycji, aby odzwierciedlić pełne zaangażowanie kapitału w obecne poz", "portfolio": "E"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Silny impet wzrostowy i zainteresowanie sektorem kwantowym uzasadniają utrzymanie pozycji.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-18T18:43:26Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Stabilny trend i konsolidacja powyżej SMA20, brak powodów do wyprzedaży.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
