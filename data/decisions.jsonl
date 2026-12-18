@@ -3361,3 +3361,18 @@
 {"ts": "2026-12-18T19:00:30Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 4, cena 242.40, szczyt 255.22", "portfolio": "D"}
 {"ts": "2026-12-18T19:00:30Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.37, szczyt 36.37", "portfolio": "E"}
 {"ts": "2026-12-18T19:00:30Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 203.85, szczyt 205.60", "portfolio": "E"}
+{"ts": "2026-12-18T19:15:36Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-18T19:15:36Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.25, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.93, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 98.71, szczyt 99.40", "portfolio": "D"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 4, cena 241.57, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-18T19:15:36Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie silnego, krótkoterminowego odbicia wzrostowego mimo przebywania poniżej długoterminowych średnich. Agresywnie utrzymujemy lewarowane pozycje typu bull, aby maksymalizować zyski z obecnego momentum.", "portfolio": "D"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Bardzo silne odbicie w sektorze półprzewodników (+33% w 5 dni), cena powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Kontynuacja wzrostów w technologii, pozycja zyskowna, utrzymujemy momentum.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Cena powyżej SMA20, sektor biotechnologiczny wykazuje siłę relatywną w skali 20 dni.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.28, szczyt 36.37", "portfolio": "E"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 204.19, szczyt 205.60", "portfolio": "E"}
+{"ts": "2026-12-18T19:15:36Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek pokazuje krótkoterminowe odbicie, mimo że szersze średnie pozostają pod presją. Utrzymujemy obecne pozycje, brak wolnej gotówki na nowe transakc | Recenzja: Zatwierdziłem propozycję agenta, uzupełniając wagi dla otwartych pozycji, ponieważ brak wolnej gotówki uniemożliwia nowe zakupy, a obecny", "portfolio": "E"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Zatrzymuję pozycję z zyskiem, silny popyt na spółki kwantowe.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-18T19:15:36Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymuję pozycję pomimo niewielkiej korekty, silny trend wzrostowy.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
