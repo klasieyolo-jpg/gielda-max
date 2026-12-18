@@ -3302,3 +3302,16 @@
 {"ts": "2026-12-18T17:25:16Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 244.79, szczyt 255.22", "portfolio": "D"}
 {"ts": "2026-12-18T17:25:16Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 35.78, szczyt 36.28", "portfolio": "E"}
 {"ts": "2026-12-18T17:25:16Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 204.77, szczyt 205.60", "portfolio": "E"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.67, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.84, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 98.85, szczyt 99.40", "portfolio": "D"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 3, cena 243.44, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-18T17:37:48Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie gwałtownego, krótkoterminowego odbicia (relief rally), mimo że QQQ pozostaje poniżej kluczowych średnich długoterminowych. Agresywnie trzymam pozycje lewarowane, aby maksymalizować zyski z obecnego momentum wzrostowego.", "portfolio": "D"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Silne odbicie w sektorze półprzewodników (+32% w 5 dni), pozycja już zarabia.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Bardzo mocny trend wzrostowy w technologii w krótkim terminie, utrzymuję zyskowną pozycję.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "LABU", "reason": "AI: Mimo lekkiej straty, instrument utrzymuje się powyżej SMA20 i ma silny impet 20-dniowy.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 35.90, szczyt 36.28", "portfolio": "E"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 204.38, szczyt 205.60", "portfolio": "E"}
+{"ts": "2026-12-18T17:37:48Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek pozostaje w trudnym położeniu pod średnimi kroczącymi, co ogranicza przestrzeń do agresywnego zwiększania ekspozycji. Skupiam się na utrzymaniu  | Recenzja: Zatwierdzono propozycję agenta bez zmian. Przy ujemnym trendzie na szerokim rynku (QQQ poniżej średnich) utrzymanie obecnych pozycji bez ", "portfolio": "E"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymuję pozycję zgodnie z rozsądną oceną ryzyka przy braku wsparcia szerokiego rynku.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-18T17:37:48Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymuję pozycję w obliczu silnego momentum i braku przesłanek do natychmiastowego zamknięcia.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
