@@ -3399,3 +3399,11 @@
 {"ts": "2026-12-18T19:46:06Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek próbuje odbijać w krótkim terminie, jednak pozostaje poniżej ważnych średnich kroczących (50d/100d/200d). Utrzymujemy obecne pozycje technologic | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ przy braku wolnej gotówki utrzymanie obecnych pozycji zyskujących i stabilnych jest na", "portfolio": "E"}
 {"ts": "2026-12-18T19:46:06Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Zatwierdzam utrzymanie pozycji, silny trend i momentum.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-18T19:46:06Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zatwierdzam utrzymanie pozycji, niewielka korekta mieści się w normie.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-18T20:03:42Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-18T20:03:42Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-18T20:03:42Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.09, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-18T20:03:42Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 45.26, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-18T20:03:42Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 99.60, szczyt 99.60", "portfolio": "D"}
+{"ts": "2026-12-18T20:03:42Z", "action": "HOLD", "ticker": "LABU", "reason": "ranking 4, cena 240.48, szczyt 255.22", "portfolio": "D"}
+{"ts": "2026-12-18T20:03:42Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.04, szczyt 36.44", "portfolio": "E"}
+{"ts": "2026-12-18T20:03:42Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 203.92, szczyt 205.60", "portfolio": "E"}
