@@ -3671,3 +3671,10 @@
 {"ts": "2026-12-21T20:43:52Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.99, szczyt 210.28", "portfolio": "E"}
 {"ts": "2026-12-21T20:43:52Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek wykazuje krótkoterminowe odbicie, ale średnioterminowe średnie (50d, 100d, 200d) dla QQQ pozostają poniżej cen, co wymaga ostrożności. Utrzymuje | Recenzja: Zatwierdzono propozycję agenta bez zmian, utrzymując zyskowną pozycję w PLTR w obliczu ostrożnego otoczenia rynkowego.", "portfolio": "E"}
 {"ts": "2026-12-21T20:43:52Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zatwierdzam utrzymanie zyskownej pozycji PLTR, ponieważ trend krótkoterminowy jest silny.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-21T20:59:18Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-21T20:59:18Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-21T20:59:18Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.82, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-21T20:59:18Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.19, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-21T20:59:18Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 100.73, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-21T20:59:18Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.23, szczyt 37.93", "portfolio": "D"}
+{"ts": "2026-12-21T20:59:18Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.01, szczyt 210.28", "portfolio": "E"}
