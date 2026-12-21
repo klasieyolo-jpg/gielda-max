@@ -3439,3 +3439,9 @@
 {"ts": "2026-12-18T20:51:05Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.40, szczyt 36.47", "portfolio": "D"}
 {"ts": "2026-12-18T20:51:05Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.40, szczyt 36.47", "portfolio": "E"}
 {"ts": "2026-12-18T20:51:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 203.47, szczyt 205.60", "portfolio": "E"}
+{"ts": "2026-12-21T14:31:00Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.66, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-21T14:31:00Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 44.52, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-21T14:31:00Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 101.61, szczyt 101.61", "portfolio": "D"}
+{"ts": "2026-12-21T14:31:00Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 37.69, szczyt 37.69", "portfolio": "D"}
+{"ts": "2026-12-21T14:31:00Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 37.69, szczyt 37.69", "portfolio": "E"}
+{"ts": "2026-12-21T14:31:00Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 205.92, szczyt 205.92", "portfolio": "E"}
