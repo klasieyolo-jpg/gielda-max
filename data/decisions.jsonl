@@ -3562,3 +3562,14 @@
 {"ts": "2026-12-21T17:54:03Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 99.86, szczyt 102.65", "portfolio": "D"}
 {"ts": "2026-12-21T17:54:03Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.74, szczyt 37.93", "portfolio": "D"}
 {"ts": "2026-12-21T17:54:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.68, szczyt 210.28", "portfolio": "E"}
+{"ts": "2026-12-21T18:09:10Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.00, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-21T18:09:10Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 42.33, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-21T18:09:10Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 99.75, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-21T18:09:10Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.57, szczyt 37.93", "portfolio": "D"}
+{"ts": "2026-12-21T18:09:10Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie silnego odreagowania krótkoterminowego powyżej średniej 20-dniowej. Mimo negatywnych trendów długoterminowych, obecny impet w sektorach tech i AI uzasadnia agresywne trzymanie pozycji.", "portfolio": "D"}
+{"ts": "2026-12-21T18:09:10Z", "action": "HOLD", "ticker": "SOXL", "reason": "AI: Silne odbicie w sektorze półprzewodników (+37% w 5 dni), cena powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-21T18:09:10Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Solidny zysk od wejścia, silny impet technologiczny w krótkim terminie.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-21T18:09:10Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Utrzymuje trend wzrostowy mimo dużej zmienności, pozytywne informacje o wsparciu ceny.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-21T18:09:10Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.54, szczyt 210.28", "portfolio": "E"}
+{"ts": "2026-12-21T18:09:10Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Mimo że szerszy rynek (QQQ) pozostaje poniżej głównych średnich kroczących, wybrane aktywa technologiczne wykazują ogromną siłę relative. Agresywnie a | Recenzja: Odrzucono próbę zakupu IONQ, ponieważ nie wolno dodawać nowych pozycji spoza portfela. Utrzymano istniejącą pozycję na PLTR.", "portfolio": "E"}
+{"ts": "2026-12-21T18:09:10Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Odrzucam niedozwolony zakup IONQ, brak nowych pozycji. Utrzymuję otwartą pozycję na PLTR zgodnie z zasadami.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
