@@ -3481,3 +3481,9 @@
 {"ts": "2026-12-21T15:32:02Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek wykazuje mieszane sygnały krótkoterminowe, choć silne akcje wzrostowe utrzymują zyski powyżej średniej. Trzymamy obecne pozycje bez zwiększania  | Recenzja: Zatwierdziłem propozycję holdingu obu pozycji, uzupełniając wagi dla portfela ze względu na brak wolnej gotówki i brak uzasadnienia do za", "portfolio": "E"}
 {"ts": "2026-12-21T15:32:02Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Zatwierdzam utrzymanie pozycji zgodnie z propozcyją, silny trend wzrostowy i napływ pozytywnych wiadomości.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-21T15:32:02Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zatwierdzam utrzymanie pozycji, stabilna cena powyżej poziomu wejścia i silne fundamenty sektora AI.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-21T15:47:28Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.06, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-21T15:47:28Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 42.49, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-21T15:47:28Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 99.94, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-21T15:47:28Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.39, szczyt 37.93", "portfolio": "D"}
+{"ts": "2026-12-21T15:47:28Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.39, szczyt 37.93", "portfolio": "E"}
+{"ts": "2026-12-21T15:47:28Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 205.72, szczyt 210.28", "portfolio": "E"}
