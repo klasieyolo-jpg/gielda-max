@@ -3609,3 +3609,10 @@
 {"ts": "2026-12-21T19:11:11Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek wykazuje silną dynamikę na wybranych spółkach technologicznych i kwantowych pomimo ogólnych ograniczeń indeksów. Zajmujemy agresywną pozycję na  | Recenzja: Odrzucono zakup IONQ ze względu na słabe tło szerszego rynku (QQQ poniżej średnich) i wysokie ryzyko zmienności. Utrzymano pozycję PLTR.", "portfolio": "E"}
 {"ts": "2026-12-21T19:11:11Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Pozycja rośnie zgodnie z trendem, utrzymujemy bez zmian.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-21T19:11:11Z", "action": "WAIT", "ticker": "IONQ", "reason": "AI: Odrzucam zakup IONQ: QQQ jest poniżej głównych średnich (50d/100d/200d), a zmienność ATR 8.7% przy zakupie z dźwignią 2x na szczytach to zbyt duże ryzyko rynkowe.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-21T19:26:40Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-21T19:26:40Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-21T19:26:40Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.93, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-21T19:26:40Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 42.40, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-21T19:26:40Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 99.45, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-21T19:26:40Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.33, szczyt 37.93", "portfolio": "D"}
+{"ts": "2026-12-21T19:26:40Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.56, szczyt 210.28", "portfolio": "E"}
