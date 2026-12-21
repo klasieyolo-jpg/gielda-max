@@ -3462,3 +3462,9 @@
 {"ts": "2026-12-21T15:01:09Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.81, szczyt 37.93", "portfolio": "E"}
 {"ts": "2026-12-21T15:01:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.96, szczyt 210.28", "portfolio": "E"}
 {"ts": "2026-12-21T15:01:09Z", "action": "WAIT", "ticker": null, "reason": "agent AI: błąd API Gemini: gemini-3.5-flash: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.1-flash-lite-preview: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "portfolio": "E"}
+{"ts": "2026-12-21T15:16:58Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 51.33, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-21T15:16:58Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 42.26, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-21T15:16:58Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 99.52, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-21T15:16:58Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.43, szczyt 37.93", "portfolio": "D"}
+{"ts": "2026-12-21T15:16:58Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 36.43, szczyt 37.93", "portfolio": "E"}
+{"ts": "2026-12-21T15:16:58Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.93, szczyt 210.28", "portfolio": "E"}
