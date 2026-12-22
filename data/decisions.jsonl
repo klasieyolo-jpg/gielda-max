@@ -3769,3 +3769,9 @@
 {"ts": "2026-12-22T17:05:50Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek konsoliduje poniżej średnich, ale wybrane spółki technologiczne i kwantowe utrzymują silny momentum wzrostowe. | Recenzja: Zatwierdzono propozycję agenta bez zmian. Rynek QQQ jest poniżej głównych średnich, ale posiadane spółki wykazują silną siłę względną i momentum.", "portfolio": "E"}
 {"ts": "2026-12-22T17:05:50Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymujemy pozycję, silne momentum i fundamenty wspierają dalszy wzrost pomimo słabości szerokiego rynku.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-22T17:05:50Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Pozycja kwantowa pozostaje w silnym trendzie wzrostowym w horyzoncie 5d i 20d.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-22T17:22:05Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 52.28, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-22T17:22:05Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 91.39, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-22T17:22:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.87, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-22T17:22:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 203.88, szczyt 204.41", "portfolio": "D"}
+{"ts": "2026-12-22T17:22:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.87, szczyt 498.20", "portfolio": "E"}
+{"ts": "2026-12-22T17:22:05Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 32.98, szczyt 33.47", "portfolio": "E"}
