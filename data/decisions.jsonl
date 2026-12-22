@@ -3795,3 +3795,16 @@
 {"ts": "2026-12-22T17:54:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 204.43, szczyt 204.96", "portfolio": "D"}
 {"ts": "2026-12-22T17:54:09Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.99, szczyt 498.20", "portfolio": "E"}
 {"ts": "2026-12-22T17:54:09Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 32.79, szczyt 33.47", "portfolio": "E"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 52.21, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 92.12, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.43, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 204.97, szczyt 205.00", "portfolio": "D"}
+{"ts": "2026-12-22T18:09:15Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie krótkoterminowego odbicia (nad SMA20), mimo że długoterminowe trendy (50/100/200d) pozostają spadkowe. Utrzymuję pozycje o najwyższym momentum, licząc na kontynuację rajdu św. Mikołaja.", "portfolio": "D"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Silne momentum 5-dniowe i cena powyżej SMA20 uzasadniają kontynuację pozycji.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozytywne rekomendacje cenowe (target 550 USD) i silny trend wzrostowy w krótkim terminie.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Mimo negatywnych newsów o sprzedaży przez fundusze, technicznie kurs utrzymuje się w silnym trendzie nad SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.43, szczyt 498.20", "portfolio": "E"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 32.75, szczyt 33.47", "portfolio": "E"}
+{"ts": "2026-12-22T18:09:15Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite): Szeroki rynek pozostaje pod presją poniżej średnich kroczących, ale wybrane spółki technologiczne i kwantowe utrzymują silny impet wzrostowy. Utrzymuj | Recenzja: Zatwierdzono propozycję HOLD dla obu pozycji, uzupełniając brakujące wagi w akcjach dla zachowania pełnego portfela.", "portfolio": "E"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Trzymamy pozycję zgodnie z planem, silny trend i wiadomości o podwyższeniu ceny docelowej.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-22T18:09:15Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Trzymamy pozycję, sektor kwantowy wykazuje dużą dynamikę wzrostu.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
