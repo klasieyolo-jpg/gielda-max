@@ -3688,3 +3688,15 @@
 {"ts": "2026-12-22T14:46:08Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.22, szczyt 102.65", "portfolio": "D"}
 {"ts": "2026-12-22T14:46:08Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 34.10, szczyt 37.93", "portfolio": "D"}
 {"ts": "2026-12-22T14:46:08Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 204.57, szczyt 210.28", "portfolio": "E"}
+{"ts": "2026-12-22T15:01:17Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.91, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-22T15:01:17Z", "action": "HOLD", "ticker": "SOXL", "reason": "ranking -, cena 36.37, szczyt 45.68", "portfolio": "D"}
+{"ts": "2026-12-22T15:01:17Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 92.54, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-22T15:01:17Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 34.37, szczyt 37.93", "portfolio": "D"}
+{"ts": "2026-12-22T15:01:17Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek QQQ pozostaje w długoterminowym trendzie spadkowym, jednak silne krótkoterminowe odbicie technologiczne premiuje liderów relatywnej siły kosztem słabnącego sektora chipów.", "portfolio": "D"}
+{"ts": "2026-12-22T15:01:17Z", "action": "CLOSE", "ticker": "SOXL", "reason": "AI: Słabość sektora półprzewodników, cena poniżej SMA20 i blisko poziomu stop-loss.", "pnl_usd": -4.6, "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-22T15:01:17Z", "action": "BUY", "ticker": "APP", "reason": "AI: Ekstremalnie silny impet wzrostowy (60d +61%) i cena powyżej SMA20. (waga 30%, dźwignia 3x)", "margin_usd": 6.57, "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-22T15:01:17Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Silne odbicie w krótkim terminie i powrót powyżej średniej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-22T15:01:17Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Bardzo mocny trend 20-dniowy i utrzymanie pozycji powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-22T15:01:17Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 204.76, szczyt 210.28", "portfolio": "E"}
+{"ts": "2026-12-22T15:01:17Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite): Rynek QQQ pozostaje poniżej głównych średnich kroczących, a nastroje są ostrożne z uwagi na presję na spółki technologiczne. Zachowujemy gotowość i ut | Recenzja: Zatwierdzam decyzję agenta. Rynek QQQ jest poniżej głównych średnich, a utrzymanie stabilnej pozycji PLTR bez zwiększania ryzyka w obecny", "portfolio": "E"}
+{"ts": "2026-12-22T15:01:17Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Pozycja zachowuje się stabilnie blisko ceny wejścia, utrzymujemy.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
