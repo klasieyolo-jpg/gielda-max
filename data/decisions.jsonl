@@ -3865,3 +3865,10 @@
 {"ts": "2026-12-22T19:42:08Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 495.49, szczyt 498.20", "portfolio": "E"}
 {"ts": "2026-12-22T19:42:08Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szerszy rynek (QQQ) pozostaje poniżej głównych średnich kroczących, a USA notują spadki w ciągu dnia. Zachowujemy ostrożność i czekamy na lepsze okazj | Recenzja: Poprawiłem błąd w składni JSON propozycji agenta (nieprawidłowy element 'WAIT' w tablicy akcji) i zatrzymałem pozycję APP.", "portfolio": "E"}
 {"ts": "2026-12-22T19:42:08Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzono utrzymanie pozycji APP zgodnie z propozycją agenta, korekta formatu.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-22T19:57:28Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-22T19:57:28Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-22T19:57:28Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.94, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-22T19:57:28Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 92.81, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-22T19:57:28Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.10, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-22T19:57:28Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 204.27, szczyt 205.95", "portfolio": "D"}
+{"ts": "2026-12-22T19:57:28Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.10, szczyt 498.20", "portfolio": "E"}
