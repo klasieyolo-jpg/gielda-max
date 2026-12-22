@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-17T19:12:35Z",
           "opened_day": "2026-12-17",
-          "last_price": 50.7599983215332
+          "last_price": 51.04999923706055
         }
       },
       "status": "ACTIVE",
@@ -208,7 +208,7 @@
       "last_interest_date": null
     },
     "D": {
-      "cash_usd": -0.013519771602504312,
+      "cash_usd": -0.027039543205008624,
       "start_equity_usd": 73.83797243018822,
       "positions": {
         "SOXL": {
@@ -219,7 +219,7 @@
           "leverage": 3.0,
           "opened": "2026-12-17T15:01:12Z",
           "opened_day": "2026-12-17",
-          "last_price": 44.220001220703125
+          "last_price": 37.20000076293945
         },
         "TECL": {
           "qty": 0.4294076476918924,
@@ -229,7 +229,7 @@
           "leverage": 3.0,
           "opened": "2026-12-17T16:05:27Z",
           "opened_day": "2026-12-17",
-          "last_price": 100.66999816894531
+          "last_price": 93.19999694824219
         },
         "IONQ": {
           "qty": 0.7198058382387885,
@@ -239,7 +239,7 @@
           "leverage": 2.0,
           "opened": "2026-12-18T20:18:48Z",
           "opened_day": "2026-12-18",
-          "last_price": 36.22999954223633
+          "last_price": 35.099998474121094
         }
       },
       "status": "ACTIVE",
@@ -247,7 +247,7 @@
         "date": "2026-12-18",
         "n": 2
       },
-      "last_interest_date": "2026-12-21"
+      "last_interest_date": "2026-12-22"
     },
     "E": {
       "cash_usd": 28.367333575247486,
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-18T16:06:16Z",
           "opened_day": "2026-12-18",
-          "last_price": 207.0399932861328
+          "last_price": 204.10000610351562
         }
       },
       "status": "ACTIVE",
@@ -269,7 +269,7 @@
         "date": "2026-12-21",
         "n": 1
       },
-      "last_interest_date": "2026-12-21"
+      "last_interest_date": "2026-12-22"
     },
     "BENCH": {
       "cash_usd": 0.0,
@@ -283,7 +283,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 677.989990234375
+          "last_price": 669.2399291992188
         }
       },
       "status": "ACTIVE",
@@ -308,67 +308,67 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-21T21:00:52Z",
+  "last_tick": "2026-12-22T14:31:00Z",
   "last_ranking": [
     {
       "ticker": "IONQ",
-      "score": 0.5121,
-      "ret5": 0.2757,
-      "ret20": 0.7486
-    },
-    {
-      "ticker": "PLTR",
-      "score": 0.31,
-      "ret5": 0.1771,
-      "ret20": 0.4429
+      "score": 0.3416,
+      "ret5": 0.1794,
+      "ret20": 0.5039
     },
     {
       "ticker": "APP",
-      "score": 0.2866,
-      "ret5": 0.1487,
-      "ret20": 0.4246
+      "score": 0.2367,
+      "ret5": 0.1468,
+      "ret20": 0.3266
+    },
+    {
+      "ticker": "PLTR",
+      "score": 0.2138,
+      "ret5": 0.1469,
+      "ret20": 0.2807
     },
     {
       "ticker": "TQQQ",
-      "score": 0.2726,
-      "ret5": 0.2299,
-      "ret20": 0.3153
-    },
-    {
-      "ticker": "SMCI",
-      "score": 0.2347,
-      "ret5": 0.2476,
-      "ret20": 0.2217
-    },
-    {
-      "ticker": "RKLB",
-      "score": 0.2097,
-      "ret5": 0.0738,
-      "ret20": 0.3457
+      "score": 0.1366,
+      "ret5": 0.2126,
+      "ret20": 0.0605
     },
     {
       "ticker": "HOOD",
-      "score": 0.1641,
-      "ret5": 0.121,
-      "ret20": 0.2072
+      "score": 0.1335,
+      "ret5": 0.1631,
+      "ret20": 0.1038
+    },
+    {
+      "ticker": "UPST",
+      "score": 0.1326,
+      "ret5": 0.1809,
+      "ret20": 0.0842
     },
     {
       "ticker": "CVNA",
-      "score": 0.153,
-      "ret5": 0.0364,
-      "ret20": 0.2695
+      "score": 0.1273,
+      "ret5": 0.0605,
+      "ret20": 0.1941
+    },
+    {
+      "ticker": "RKLB",
+      "score": 0.1246,
+      "ret5": 0.0467,
+      "ret20": 0.2025
+    },
+    {
+      "ticker": "SMCI",
+      "score": 0.1239,
+      "ret5": 0.2086,
+      "ret20": 0.0391
     },
     {
       "ticker": "AFRM",
-      "score": 0.1514,
-      "ret5": 0.0486,
-      "ret20": 0.2543
-    },
-    {
-      "ticker": "TSLA",
-      "score": 0.1061,
-      "ret5": 0.0799,
-      "ret20": 0.1322
+      "score": 0.0929,
+      "ret5": 0.0404,
+      "ret20": 0.1454
     }
   ],
   "last_llm_ts": "2026-12-21T20:43:52Z"
