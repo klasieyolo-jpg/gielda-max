@@ -3885,3 +3885,10 @@
 {"ts": "2026-12-22T20:12:34Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 493.24, szczyt 498.20", "portfolio": "E"}
 {"ts": "2026-12-22T20:12:34Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod presją poniżej średnich kroczących, ale wybrane silne akcje (np. APP) utrzymują dynamikę powyżej SMA20. Zachowuję ostrożno | Recenzja: Zatwierdziłem decyzję agenta o utrzymaniu pozycji APP, ponieważ technicznie akcje wciąż bronią SMA20 przy solidnym momentum.", "portfolio": "E"}
 {"ts": "2026-12-22T20:12:34Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymuję pozycję APP zgodnie z planem, pomimo lekkiej korekty, ze względu na silną dynamikę średnioterminową.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-22T20:27:55Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-22T20:27:55Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-22T20:27:55Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.98, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-22T20:27:55Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 92.94, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-22T20:27:55Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.89, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-22T20:27:55Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 204.50, szczyt 205.95", "portfolio": "D"}
+{"ts": "2026-12-22T20:27:55Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.89, szczyt 498.20", "portfolio": "E"}
