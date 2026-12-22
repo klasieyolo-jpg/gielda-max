@@ -3700,3 +3700,8 @@
 {"ts": "2026-12-22T15:01:17Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 204.76, szczyt 210.28", "portfolio": "E"}
 {"ts": "2026-12-22T15:01:17Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite): Rynek QQQ pozostaje poniżej głównych średnich kroczących, a nastroje są ostrożne z uwagi na presję na spółki technologiczne. Zachowujemy gotowość i ut | Recenzja: Zatwierdzam decyzję agenta. Rynek QQQ jest poniżej głównych średnich, a utrzymanie stabilnej pozycji PLTR bez zwiększania ryzyka w obecny", "portfolio": "E"}
 {"ts": "2026-12-22T15:01:17Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Pozycja zachowuje się stabilnie blisko ceny wejścia, utrzymujemy.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-22T15:17:04Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.37, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-22T15:17:04Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.10, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-22T15:17:04Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 34.75, szczyt 37.93", "portfolio": "D"}
+{"ts": "2026-12-22T15:17:04Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 500.44, szczyt 500.44", "portfolio": "D"}
+{"ts": "2026-12-22T15:17:04Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 205.36, szczyt 210.28", "portfolio": "E"}
