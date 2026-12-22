@@ -3775,3 +3775,17 @@
 {"ts": "2026-12-22T17:22:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 203.88, szczyt 204.41", "portfolio": "D"}
 {"ts": "2026-12-22T17:22:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.87, szczyt 498.20", "portfolio": "E"}
 {"ts": "2026-12-22T17:22:05Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 32.98, szczyt 33.47", "portfolio": "E"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 52.27, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 91.58, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 495.52, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 204.52, szczyt 204.52", "portfolio": "D"}
+{"ts": "2026-12-22T17:37:38Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek wykazuje krótkoterminowe silne odbicie w sektorze technologicznym, chociaż QQQ pozostaje poniżej długoterminowych średnich. Pozycje rozwijają się prawidłowo, trzymamy portfel w pełni ulokowany.", "portfolio": "D"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Silny wzrost 5d (+22.7%), cena powyżej SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymujące się mocne momentum 20d (+32.5%) i cena nad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Kontynuacja wzrostów 5d (+14.9%), kurs utrzymuje się nad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 495.52, szczyt 498.20", "portfolio": "E"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "IONQ", "reason": "ranking 1, cena 32.96, szczyt 33.47", "portfolio": "E"}
+{"ts": "2026-12-22T17:37:38Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Indeks QQQ wciąż przebywa poniżej średnich 50d, 100d i 200d, co wskazuje na zachowanie ostrożności mimo krótkoterminowego odbicia. Utrzymujemy wyselek | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ prawidłowo zidentyfikowano słabość szerokiego rynku przy jednoczesnym zachowaniu silny", "portfolio": "E"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzam utrzymanie pozycji APP w silnym trendzie wzrostowym.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-22T17:37:38Z", "action": "HOLD", "ticker": "IONQ", "reason": "AI: Zatwierdzam utrzymanie pozycji IONQ ze względu na wysoką dynamikę sektora.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-22T17:37:38Z", "action": "WAIT", "ticker": "-", "reason": "AI: Brak dodatkowego kapitału i słabość szerszego rynku (QQQ poniżej średnich) uzasadniają wstrzymanie nowych zakupów.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
