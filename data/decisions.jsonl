@@ -3933,3 +3933,8 @@
 {"ts": "2026-12-23T15:01:11Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 495.64, szczyt 498.58", "portfolio": "E"}
 {"ts": "2026-12-23T15:01:11Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek pozostaje w niepewności poniżej kluczowych średnich kroczących, co ogranicza apetyt na nowe agresywne zakupy. Skupiam się na utrzymaniu obecnej  | Recenzja: Zatwierdziłem decyzję agenta o wstrzymaniu się od nowych zakupów i przytrzymaniu obecnej pozycji APP, ponieważ QQQ znajduje się poniżej k", "portfolio": "E"}
 {"ts": "2026-12-23T15:01:11Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymuję pozycję zgodnie z rozsądną analizą agenta w obliczu niepewnego trendu szerokiego rynku.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-23T15:16:43Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 52.30, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-23T15:16:43Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.14, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-23T15:16:43Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 490.89, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-23T15:16:43Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 206.21, szczyt 207.49", "portfolio": "D"}
+{"ts": "2026-12-23T15:16:43Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 490.89, szczyt 498.58", "portfolio": "E"}
