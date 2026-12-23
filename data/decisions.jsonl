@@ -3955,3 +3955,14 @@
 {"ts": "2026-12-23T15:48:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 496.77, szczyt 502.88", "portfolio": "D"}
 {"ts": "2026-12-23T15:48:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.00, szczyt 207.49", "portfolio": "D"}
 {"ts": "2026-12-23T15:48:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 496.77, szczyt 498.58", "portfolio": "E"}
+{"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 52.41, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.61, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 499.32, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.87, szczyt 207.49", "portfolio": "D"}
+{"ts": "2026-12-23T16:03:10Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek QQQ pozostaje w długoterminowym trendzie spadkowym, jednak obecne silne odbicie krótkoterminowe faworyzuje wybrane spółki technologiczne o najwyższym pędzie.", "portfolio": "D"}
+{"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Bardzo silne odbicie krótkoterminowe (+25% w 5 dni), cena powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny pęd wzrostowy i pozytywne info o przejęciu Criteo, utrzymuje się powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Kontynuacja trendu wzrostowego w krótkim terminie, lider sektora AI z silnym momentum.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 499.32, szczyt 500.96", "portfolio": "E"}
+{"ts": "2026-12-23T16:03:10Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite): Szeroki rynek (QQQ) pozostaje poniżej głównych średnich kroczących, co sugeruje ostrożność, jednak wybrane spółki growth, takie jak APP czy PLTR, wyka | Recenzja: Poprawiono strukturę formatu JSON oraz uzupełniono wagę pozycji dla APP, eliminując zbędne elementy tekstowe spoza schematu.", "portfolio": "E"}
+{"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymujemy pozycję na APP zgodnie z propozycją, wykorzystując jej silne momentum i niedawne wiadomości o przejęciu.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
