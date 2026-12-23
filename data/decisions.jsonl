@@ -3966,3 +3966,8 @@
 {"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 499.32, szczyt 500.96", "portfolio": "E"}
 {"ts": "2026-12-23T16:03:10Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite): Szeroki rynek (QQQ) pozostaje poniżej głównych średnich kroczących, co sugeruje ostrożność, jednak wybrane spółki growth, takie jak APP czy PLTR, wyka | Recenzja: Poprawiono strukturę formatu JSON oraz uzupełniono wagę pozycji dla APP, eliminując zbędne elementy tekstowe spoza schematu.", "portfolio": "E"}
 {"ts": "2026-12-23T16:03:10Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymujemy pozycję na APP zgodnie z propozycją, wykorzystując jej silne momentum i niedawne wiadomości o przejęciu.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-23T16:18:35Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 52.37, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-23T16:18:35Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.85, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-23T16:18:35Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.20, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-23T16:18:35Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.90, szczyt 207.49", "portfolio": "D"}
+{"ts": "2026-12-23T16:18:35Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.20, szczyt 500.96", "portfolio": "E"}
