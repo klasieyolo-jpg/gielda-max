@@ -3950,3 +3950,8 @@
 {"ts": "2026-12-23T15:31:51Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek pozostaje pod presją długoterminowych średnich, ale wybrane spółki technologiczne wykazują dużą odporność. Skupiam się na aktywach z silnym mome | Recenzja: Odrzucono zakup PLTR z powodu braku środków w portfelu oraz ryzyka związanego z handlem przeciwko głównemu trendowi indeksu QQQ.", "portfolio": "E"}
 {"ts": "2026-12-23T15:31:51Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymuję obecną pozycję ze względu na wieści o akwizycji i silne momentum.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-23T15:31:51Z", "action": "WAIT", "ticker": "PLTR", "reason": "AI: Odrzucam zakup przy braku wystarczającej gotówki i słabym otoczeniu makro (QQQ poniżej średnich).", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-23T15:48:05Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 52.26, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-23T15:48:05Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.90, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-23T15:48:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 496.77, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-23T15:48:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.00, szczyt 207.49", "portfolio": "D"}
+{"ts": "2026-12-23T15:48:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 496.77, szczyt 498.58", "portfolio": "E"}
