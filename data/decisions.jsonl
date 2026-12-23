@@ -3971,3 +3971,14 @@
 {"ts": "2026-12-23T16:18:35Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.20, szczyt 502.88", "portfolio": "D"}
 {"ts": "2026-12-23T16:18:35Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.90, szczyt 207.49", "portfolio": "D"}
 {"ts": "2026-12-23T16:18:35Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.20, szczyt 500.96", "portfolio": "E"}
+{"ts": "2026-12-23T16:33:40Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 52.15, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-23T16:33:40Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.29, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-23T16:33:40Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.18, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-23T16:33:40Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.14, szczyt 208.15", "portfolio": "D"}
+{"ts": "2026-12-23T16:33:40Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite): Rynek pozostaje w fazie wysokiej zmienności pod średnimi długoterminowymi, ale wybrane aktywa wykazują silną relatywną siłę. Pozostaję w pełnym zaangażowaniu, czekając na potwierdzenie trendu wzrostowego.", "portfolio": "D"}
+{"ts": "2026-12-23T16:33:40Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Utrzymuję pozycję, trend wzrostowy 5-dniowy jest silny mimo braku wsparcia średnich długoterminowych.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-23T16:33:40Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silne momentum i akwizycja Criteo uzasadniają trzymanie mimo chwilowej korekty.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-23T16:33:40Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Silne momentum wzrostowe i pozytywne sentymenty AI wspierają utrzymanie pozycji.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-23T16:33:40Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.18, szczyt 500.96", "portfolio": "E"}
+{"ts": "2026-12-23T16:33:40Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Ogólny trend rynkowy pozostaje słaby w stosunku do średnich, ale wybrane spółki technologiczne wykazują silną dynamikę wzrostową. Zarządzamy ryzykiem  | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ utrzymanie obecnej pozycji przy silnym momentum APP jest w pełni uzasadnione.", "portfolio": "E"}
+{"ts": "2026-12-23T16:33:40Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzam utrzymanie pozycji APP w obliczu silnego momentum i braku naruszenia zasad ryzyka.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
