@@ -3987,3 +3987,15 @@
 {"ts": "2026-12-23T16:48:57Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 495.70, szczyt 502.88", "portfolio": "D"}
 {"ts": "2026-12-23T16:48:57Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 207.90, szczyt 208.26", "portfolio": "D"}
 {"ts": "2026-12-23T16:48:57Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 495.70, szczyt 500.96", "portfolio": "E"}
+{"ts": "2026-12-23T17:04:02Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 52.12, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-23T17:04:02Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.25, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-23T17:04:02Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.30, szczyt 502.88", "portfolio": "D"}
+{"ts": "2026-12-23T17:04:02Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.00, szczyt 208.26", "portfolio": "D"}
+{"ts": "2026-12-23T17:04:02Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek technologiczny odbija silnie w krótkim horyzoncie (QQQ nad SMA20), mimo że długoterminowe średnie pozostają poniżej. Utrzymujemy agresywne pozycje wzrostowe z maksymalnym wykorzystaniem portfela.", "portfolio": "D"}
+{"ts": "2026-12-23T17:04:02Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Pozycja zyskowna, mocne wybicie technologiczne w krótkim terminie.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-23T17:04:02Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Mocny trend 5d i 20d, wysoka dynamika po ogłoszeniu przejęcia Criteo.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-23T17:04:02Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Kontynuacja silnego trendu wzrostowego AI, cena utrzymuje się nad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-23T17:04:02Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.30, szczyt 500.96", "portfolio": "E"}
+{"ts": "2026-12-23T17:04:02Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Szeroki rynek (QQQ) pozostaje pod długoterminowymi średnimi, ale krótkoterminowo odbija nad SMA20. Kontynuujemy agresywny pęd na najsilniejszych lider | Recenzja: Zmniejszyłem dźwignię dla PLTR z 2 do 1, ponieważ QQQ wciąż znajduje się poniżej średnich 50d, 100d i 200d, co wymusza ostrożność przy le", "portfolio": "E"}
+{"ts": "2026-12-23T17:04:02Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny trend wzrostowy i dobra dynamika po komunikatach rynkowych nad SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-23T17:04:02Z", "action": "BUY", "ticker": "PLTR", "reason": "AI: Silny trend wzrostowy, ale zmniejszam dźwignię do 1x ze względu na brak kapitału i słabość szerokiego rynku (QQQ poniżej średnich długoterminowych). (waga 30%, dźwignia 1x)", "margin_usd": 16.52, "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
