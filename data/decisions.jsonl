@@ -4087,3 +4087,16 @@
 {"ts": "2026-12-24T16:20:22Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.70, szczyt 209.40", "portfolio": "D"}
 {"ts": "2026-12-24T16:20:22Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 506.95, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-24T16:20:22Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.70, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.26, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 8, cena 99.56, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 507.76, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.09, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-24T16:35:27Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek techniczny kontynuuje krótkoterminowe wzrosty przed świętami (QQQ nad SMA20, +2.5% w 5d). Wszystkie 3 posiadane pozycje generują zysk i utrzymują silny trend wzrostowy, dlatego kontynuujemy ich trzymanie.", "portfolio": "D"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Zysk +8.9% na cenie, silny trend 20d ponad SMA20, rynek w okresie świątecznym.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Mocne momentum (+12.8% w 5d), brak sygnałów do osłabienia pozycji.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Kontynuacja wzrostu powyżej SMA20 (+6.8% w 5d), trzymamy zyskowną pozycję.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 507.76, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.09, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-24T16:35:27Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Na skróconej sesji wigilijnej widać umiarkowane odbicie indeksów w ramach tzw. Santa Claus Rally. Zachowujemy obiecujące pozycje technologiczne i reze | Recenzja: Zatwierdzono propozycję agenta w całości. Utrzymanie obecnych pozycji i gotówki jest racjonalne podczas skróconej sesji przedświątecznej.", "portfolio": "E"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzono utrzymanie pozycji APP w silnym trendzie wzrostowym.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-24T16:35:27Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zatwierdzono utrzymanie pozycji PLTR powyżej SMA20 przy braku istotnych zakłóceń.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
