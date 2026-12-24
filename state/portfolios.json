@@ -316,70 +316,10 @@
     "2026-11-27T19:59:42Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:14:46Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
-    "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
+    "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść",
+    "2026-12-24T18:38:47Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-24T18:23:42Z",
-  "last_ranking": [
-    {
-      "ticker": "APP",
-      "score": 0.2297,
-      "ret5": 0.1242,
-      "ret20": 0.3352
-    },
-    {
-      "ticker": "PLTR",
-      "score": 0.1704,
-      "ret5": 0.0685,
-      "ret20": 0.2723
-    },
-    {
-      "ticker": "SMCI",
-      "score": 0.1378,
-      "ret5": 0.0881,
-      "ret20": 0.1875
-    },
-    {
-      "ticker": "TQQQ",
-      "score": 0.1351,
-      "ret5": 0.062,
-      "ret20": 0.2081
-    },
-    {
-      "ticker": "HOOD",
-      "score": 0.1113,
-      "ret5": 0.0578,
-      "ret20": 0.1648
-    },
-    {
-      "ticker": "AFRM",
-      "score": 0.0714,
-      "ret5": 0.0051,
-      "ret20": 0.1376
-    },
-    {
-      "ticker": "AMD",
-      "score": 0.0668,
-      "ret5": -0.0514,
-      "ret20": 0.1849
-    },
-    {
-      "ticker": "TSLL",
-      "score": 0.061,
-      "ret5": 0.0887,
-      "ret20": 0.0333
-    },
-    {
-      "ticker": "UPST",
-      "score": 0.06,
-      "ret5": 0.0551,
-      "ret20": 0.0649
-    },
-    {
-      "ticker": "SOFI",
-      "score": 0.0408,
-      "ret5": 0.0595,
-      "ret20": 0.0222
-    }
-  ],
-  "last_llm_ts": "2026-12-24T18:08:08Z"
+  "last_tick": "2026-12-24T18:38:47Z",
+  "last_ranking": [],
+  "last_llm_ts": "2026-12-24T18:38:47Z"
 }
