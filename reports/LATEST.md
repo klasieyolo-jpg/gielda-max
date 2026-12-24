@@ -1,9 +1,9 @@
-# gielda-max — stan na 2026-12-24T18:38:47Z (13:38 NY)
+# gielda-max — stan na 2026-12-24T18:54:52Z (13:54 NY)
 
 | Portfel | Wartość | Dziś | Od startu | Max spadek | Transakcje zamkn. | Trafność | Koszty | Status |
 |---|---|---|---|---|---|---|---|---|
-| A — V6 spółki momentum 60d, top2, 2x (zwycięzca reguły, zamrożony) | 304.91 zł | -0.5% | +1.6% | -1.5% | 0 | - | 0.00 zł | ACTIVE |
-| B — V4 lewarowane ETF + filtr rynku, 2x (sterowany przez AI) | 304.91 zł | -0.5% | +1.6% | -1.5% | 0 | - | 0.00 zł | ACTIVE |
+| A — V6 spółki momentum 60d, top2, 2x (zwycięzca reguły, zamrożony) | 304.92 zł | -0.4% | +1.6% | -1.5% | 0 | - | 0.00 zł | ACTIVE |
+| B — V4 lewarowane ETF + filtr rynku, 2x (sterowany przez AI) | 304.92 zł | -0.4% | +1.6% | -1.5% | 0 | - | 0.00 zł | ACTIVE |
 | C — C1 odwrotne ETF na spadki (QQQ pod średnią 200d), 1x (zwycięzca rundy 2, zamrożony) | 251.69 zł | -1.8% | -16.1% | -27.8% | 2 | 50% | 6.74 zł | ACTIVE |
 | D — Agent AI (Gemini) — sam wybiera, kupuje i sprzedaje, dźwignia do 3x | 140.66 zł | +2.4% | -53.1% | -66.2% | 19 | 11% | 5.51 zł | ACTIVE |
 | E — Agent AI x2: 3.5-flash proponuje, flash-lite recenzuje, dźwignia do 3x | 229.03 zł | +0.5% | -23.7% | -27.9% | 14 | 14% | 3.65 zł | ACTIVE |
