@@ -4138,3 +4138,9 @@
 {"ts": "2026-12-24T17:36:37Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologiczny odbija przed świętami, a QQQ utrzymał się nad średnią 50-dniową. Ze względu na koszty transakcyjne i ograniczone środki pozostaje | Recenzja: Zatwierdzono propozycję agenta bez zmian, uzupełniając wagi dla otwartych pozycji zgodnie z ograniczeniami kapitałowymi.", "portfolio": "E"}
 {"ts": "2026-12-24T17:36:37Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny trend wzrostowy i dobre fundamenty, utrzymujemy pozycję.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-24T17:36:37Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Konsolidacja w pobliżu ceny wejścia, brak powodów do paniki pomimo szumu w mediach.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-24T17:53:04Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.54, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-24T17:53:04Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 8, cena 98.26, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-24T17:53:04Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 505.82, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-24T17:53:04Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.39, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-24T17:53:04Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 505.82, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-24T17:53:04Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.39, szczyt 209.40", "portfolio": "E"}
