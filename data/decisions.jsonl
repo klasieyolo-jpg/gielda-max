@@ -4214,3 +4214,9 @@
 {"ts": "2026-12-24T19:40:18Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek rośnie przed świętami, technologia radzi sobie dobrze. Utrzymujemy obecne pozycje przy niskiej gotówce. | Recenzja: Zatwierdziłem propozycję agenta bez zmian, ponieważ obecne pozycje są prawidłowo zarządzane w obliczu świątecznego uspokojenia rynku.", "portfolio": "E"}
 {"ts": "2026-12-24T19:40:18Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzam utrzymanie pozycji, APP wykazuje zysk i silne wsparcie fundamentalne.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-24T19:40:18Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zatwierdzam wstrzymanie działań na PLTR pomimo sprzecznych sygnałów rynkowych.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-24T19:55:30Z", "action": "HOLD", "ticker": "TZA", "reason": "brak świeżej ceny — nie ruszam pozycji (ryzyko: błędne dane)", "portfolio": "C"}
+{"ts": "2026-12-24T19:55:30Z", "action": "HOLD", "ticker": "TECL", "reason": "brak świeżej ceny — nie ruszam pozycji (ryzyko: błędne dane)", "portfolio": "D"}
+{"ts": "2026-12-24T19:55:30Z", "action": "HOLD", "ticker": "APP", "reason": "brak świeżej ceny — nie ruszam pozycji (ryzyko: błędne dane)", "portfolio": "D"}
+{"ts": "2026-12-24T19:55:30Z", "action": "HOLD", "ticker": "PLTR", "reason": "brak świeżej ceny — nie ruszam pozycji (ryzyko: błędne dane)", "portfolio": "D"}
+{"ts": "2026-12-24T19:55:30Z", "action": "HOLD", "ticker": "APP", "reason": "brak świeżej ceny — nie ruszam pozycji (ryzyko: błędne dane)", "portfolio": "E"}
+{"ts": "2026-12-24T19:55:30Z", "action": "HOLD", "ticker": "PLTR", "reason": "brak świeżej ceny — nie ruszam pozycji (ryzyko: błędne dane)", "portfolio": "E"}
