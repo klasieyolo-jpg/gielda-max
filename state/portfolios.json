@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-17T19:12:35Z",
           "opened_day": "2026-12-17",
-          "last_price": 50.2599983215332
+          "last_price": 50.470001220703125
         }
       },
       "status": "ACTIVE",
@@ -219,7 +219,7 @@
           "leverage": 3.0,
           "opened": "2026-12-17T16:05:27Z",
           "opened_day": "2026-12-17",
-          "last_price": 99.55999755859375
+          "last_price": 99.05000305175781
         },
         "APP": {
           "qty": 0.039459459352463554,
@@ -229,7 +229,7 @@
           "leverage": 3.0,
           "opened": "2026-12-22T15:01:17Z",
           "opened_day": "2026-12-22",
-          "last_price": 507.7629089355469
+          "last_price": 507.6780090332031
         },
         "PLTR": {
           "qty": 0.13210498369914433,
@@ -239,7 +239,7 @@
           "leverage": 3.0,
           "opened": "2026-12-22T17:05:50Z",
           "opened_day": "2026-12-22",
-          "last_price": 208.08999633789062
+          "last_price": 208.0675048828125
         }
       },
       "status": "ACTIVE",
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-22T16:33:23Z",
           "opened_day": "2026-12-22",
-          "last_price": 507.7629089355469
+          "last_price": 507.6780090332031
         },
         "PLTR": {
           "qty": 0.07921348066796041,
@@ -271,7 +271,7 @@
           "leverage": 1.0,
           "opened": "2026-12-23T17:04:02Z",
           "opened_day": "2026-12-23",
-          "last_price": 208.08999633789062
+          "last_price": 208.0675048828125
         }
       },
       "status": "ACTIVE",
@@ -293,7 +293,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 682.8699951171875
+          "last_price": 682.11376953125
         }
       },
       "status": "ACTIVE",
@@ -318,67 +318,67 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-24T16:35:27Z",
+  "last_tick": "2026-12-24T16:51:31Z",
   "last_ranking": [
     {
       "ticker": "APP",
-      "score": 0.234,
-      "ret5": 0.1282,
-      "ret20": 0.3399
+      "score": 0.2338,
+      "ret5": 0.128,
+      "ret20": 0.3397
     },
     {
       "ticker": "PLTR",
-      "score": 0.1701,
-      "ret5": 0.0682,
-      "ret20": 0.272
+      "score": 0.17,
+      "ret5": 0.0681,
+      "ret20": 0.2719
     },
     {
       "ticker": "IONQ",
-      "score": 0.1536,
-      "ret5": -0.0402,
-      "ret20": 0.3475
-    },
-    {
-      "ticker": "TQQQ",
-      "score": 0.1456,
-      "ret5": 0.0719,
-      "ret20": 0.2193
+      "score": 0.1447,
+      "ret5": -0.0477,
+      "ret20": 0.3371
     },
     {
       "ticker": "SMCI",
-      "score": 0.145,
-      "ret5": 0.0949,
-      "ret20": 0.195
+      "score": 0.1431,
+      "ret5": 0.0932,
+      "ret20": 0.1931
+    },
+    {
+      "ticker": "TQQQ",
+      "score": 0.1417,
+      "ret5": 0.0682,
+      "ret20": 0.2152
     },
     {
       "ticker": "CVNA",
-      "score": 0.1265,
-      "ret5": 0.0525,
-      "ret20": 0.2004
+      "score": 0.124,
+      "ret5": 0.0503,
+      "ret20": 0.1978
     },
     {
       "ticker": "HOOD",
-      "score": 0.1103,
-      "ret5": 0.0569,
-      "ret20": 0.1637
+      "score": 0.1093,
+      "ret5": 0.0559,
+      "ret20": 0.1627
     },
     {
       "ticker": "TECL",
-      "score": 0.1093,
-      "ret5": 0.0491,
-      "ret20": 0.1695
-    },
-    {
-      "ticker": "RKLB",
-      "score": 0.107,
-      "ret5": 0.0032,
-      "ret20": 0.2108
+      "score": 0.1036,
+      "ret5": 0.0437,
+      "ret20": 0.1635
     },
     {
       "ticker": "UPRO",
-      "score": 0.0945,
-      "ret5": 0.0977,
-      "ret20": 0.0912
+      "score": 0.0908,
+      "ret5": 0.094,
+      "ret20": 0.0875
+    },
+    {
+      "ticker": "AMD",
+      "score": 0.0791,
+      "ret5": -0.0404,
+      "ret20": 0.1987
     }
   ],
   "last_llm_ts": "2026-12-24T16:35:27Z"
