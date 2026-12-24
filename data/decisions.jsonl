@@ -4049,3 +4049,16 @@
 {"ts": "2026-12-24T15:18:01Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.64, szczyt 209.40", "portfolio": "D"}
 {"ts": "2026-12-24T15:18:01Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 504.25, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-24T15:18:01Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.64, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.37, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 9, cena 99.56, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 503.88, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.15, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-24T15:33:06Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Na skróconej sesji przedświątecznej rynek kontynuuje rajd Świętego Mikołaja, a obecne pozycje technologiczne wykazują dużą siłę wzrostową.", "portfolio": "D"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Zyskowna pozycja, kontynuacja mocnego trendu na sektorze technologicznym.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Bardzo silny trend wzrostowy i wysoka dynamika ceny.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymujące się dodatnie momentum powyżej 20-dniowej średniej.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 503.88, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.15, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-24T15:33:06Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek lekko rośnie w skróconej świątecznej sesji przy optymizmie wokół technologicznych spółek o Silnym momentum. | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ obecne pozycję są zgodne z krótkoterminowym momentum i warunkami rynkowymi.", "portfolio": "E"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzam utrzymanie zyskowej pozycji przy silnym momentum i pozytywnych wiadomościach.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-24T15:33:06Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zatwierdzam utrzymanie stabilnej pozycji w trendzie wzrostowym.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
