@@ -4081,3 +4081,9 @@
 {"ts": "2026-12-24T16:03:48Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologiczny podejmuje próbę świątecznego odbicia (QQQ nad SMA50), jednak trend długoterminowy pozostaje pod presją. Utrzymujemy silne pozycje | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ utrzymanie obecnych zyskownych pozycji przy niepewnym rynku jest racjonalne.", "portfolio": "E"}
 {"ts": "2026-12-24T16:03:48Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny impet wzrostowy i pozycja w zysku, brak powodów do zamknięcia.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-24T16:03:48Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Trend powyżej SMA20 zachowany, utrzymujemy pozycję.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-24T16:20:22Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.41, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-24T16:20:22Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 8, cena 99.47, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-24T16:20:22Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 506.95, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-24T16:20:22Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.70, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-24T16:20:22Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 506.95, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-24T16:20:22Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.70, szczyt 209.40", "portfolio": "E"}
