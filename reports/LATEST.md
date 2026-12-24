@@ -1,4 +1,4 @@
-# gielda-max — stan na 2026-12-24T18:54:52Z (13:54 NY)
+# gielda-max — stan na 2026-12-24T19:09:56Z (14:09 NY)
 
 | Portfel | Wartość | Dziś | Od startu | Max spadek | Transakcje zamkn. | Trafność | Koszty | Status |
 |---|---|---|---|---|---|---|---|---|
