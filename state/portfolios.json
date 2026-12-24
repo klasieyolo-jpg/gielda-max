@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-17T19:12:35Z",
           "opened_day": "2026-12-17",
-          "last_price": 50.599998474121094
+          "last_price": 50.560001373291016
         }
       },
       "status": "ACTIVE",
@@ -219,7 +219,7 @@
           "leverage": 3.0,
           "opened": "2026-12-17T16:05:27Z",
           "opened_day": "2026-12-17",
-          "last_price": 98.56330108642578
+          "last_price": 98.69999694824219
         },
         "APP": {
           "qty": 0.039459459352463554,
@@ -318,7 +318,7 @@
     "2026-11-27T20:30:05Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T20:45:10Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-24T18:08:08Z",
+  "last_tick": "2026-12-24T18:23:42Z",
   "last_ranking": [
     {
       "ticker": "APP",
@@ -345,40 +345,40 @@
       "ret20": 0.2081
     },
     {
-      "ticker": "IONQ",
-      "score": 0.1289,
-      "ret5": -0.0608,
-      "ret20": 0.3186
-    },
-    {
-      "ticker": "CVNA",
-      "score": 0.116,
-      "ret5": 0.0428,
-      "ret20": 0.1893
-    },
-    {
       "ticker": "HOOD",
       "score": 0.1113,
       "ret5": 0.0578,
       "ret20": 0.1648
     },
     {
-      "ticker": "TECL",
-      "score": 0.0982,
-      "ret5": 0.0386,
-      "ret20": 0.1577
-    },
-    {
-      "ticker": "UPRO",
-      "score": 0.094,
-      "ret5": 0.0972,
-      "ret20": 0.0907
-    },
-    {
       "ticker": "AFRM",
       "score": 0.0714,
       "ret5": 0.0051,
       "ret20": 0.1376
+    },
+    {
+      "ticker": "AMD",
+      "score": 0.0668,
+      "ret5": -0.0514,
+      "ret20": 0.1849
+    },
+    {
+      "ticker": "TSLL",
+      "score": 0.061,
+      "ret5": 0.0887,
+      "ret20": 0.0333
+    },
+    {
+      "ticker": "UPST",
+      "score": 0.06,
+      "ret5": 0.0551,
+      "ret20": 0.0649
+    },
+    {
+      "ticker": "SOFI",
+      "score": 0.0408,
+      "ret5": 0.0595,
+      "ret20": 0.0222
     }
   ],
   "last_llm_ts": "2026-12-24T18:08:08Z"
