@@ -4043,3 +4043,9 @@
 {"ts": "2026-12-24T15:01:14Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Krótkoterminowe przedświąteczne odbicie na QQQ (nad SMA50), jednak średnioterminowy trend pozostaje ograniczony pod SMA100 i SMA200. Utrzymujemy dotyc | Recenzja: Zatwierdzono propozycję agenta, ponieważ uwzględnia ona mieszany kontekst techniczny rynku (QQQ nad SMA50, ale pod SMA200) i chroni kapit", "portfolio": "E"}
 {"ts": "2026-12-24T15:01:14Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silne momentum i pozytywne newsy uzasadniają utrzymanie pozycji.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
 {"ts": "2026-12-24T15:01:14Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Pozycja bliska ceny wejścia, brak powodów do wcześniejszego zamknięcia.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-24T15:18:01Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.28, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-24T15:18:01Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 8, cena 99.65, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-24T15:18:01Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 504.25, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-24T15:18:01Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.64, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-24T15:18:01Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 504.25, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-24T15:18:01Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.64, szczyt 209.40", "portfolio": "E"}
