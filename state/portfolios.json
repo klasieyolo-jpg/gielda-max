@@ -320,9 +320,10 @@
     "2026-12-24T18:38:47Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-12-24T18:54:52Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-12-24T19:09:56Z Za mało świeżych cen (0/32) — brak nowych wejść",
-    "2026-12-24T19:25:14Z Za mało świeżych cen (0/32) — brak nowych wejść"
+    "2026-12-24T19:25:14Z Za mało świeżych cen (0/32) — brak nowych wejść",
+    "2026-12-24T19:40:18Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-24T19:25:14Z",
+  "last_tick": "2026-12-24T19:40:18Z",
   "last_ranking": [],
-  "last_llm_ts": "2026-12-24T19:09:56Z"
+  "last_llm_ts": "2026-12-24T19:40:18Z"
 }
