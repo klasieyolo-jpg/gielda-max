@@ -4144,3 +4144,16 @@
 {"ts": "2026-12-24T17:53:04Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.39, szczyt 209.40", "portfolio": "D"}
 {"ts": "2026-12-24T17:53:04Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 505.82, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-24T17:53:04Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.39, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.60, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 8, cena 98.56, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 505.96, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.14, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-24T18:08:08Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek technologiczny podtrzymuje krótkoterminowy trend wzrostowy przed przerwią świąteczną. Portfel posiada maksymalną liczbę 3 silnych pozycji liderów, które generują zyski, więc utrzymujemy je bez zmian.", "portfolio": "D"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Zyskowna pozycja technologiczna kontynuująca ruch w górę ponad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Bardzo silna dynamika wzrostowa (+33.5% w 20 dni), brak sygnałów osłabienia.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Pozycja na plusie, kontynuuje trend wzrostowy ponad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 505.96, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 208.14, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-24T18:08:08Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologii odbija w okresie przedświątecznym, jednak QQQ wciąż znajduje się poniżej średnich 100d i 200d. Utrzymujemy dotychczasowe pozycje wzr | Recenzja: Zatwierdzono decyzję agenta o utrzymaniu pozycji, ponieważ rynek testuje opory w konsolidacji, a QQQ jest poniżej długoterminowych średni", "portfolio": "E"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny trend wzrostowy i zachowanie powyżej SMA20 uzasadniają utrzymanie pozycji.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-24T18:08:08Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymujemy pozycję pomimo szumów medialnych, trend 20d pozostaje sprzyjający.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
