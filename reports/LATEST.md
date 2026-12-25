@@ -1,13 +1,13 @@
-# gielda-max — stan na 2026-12-24T21:01:12Z (16:01 NY)
+# gielda-max — stan na 2026-12-25T21:01:07Z (16:01 NY)
 
 | Portfel | Wartość | Dziś | Od startu | Max spadek | Transakcje zamkn. | Trafność | Koszty | Status |
 |---|---|---|---|---|---|---|---|---|
-| A — V6 spółki momentum 60d, top2, 2x (zwycięzca reguły, zamrożony) | 304.97 zł | -0.4% | +1.7% | -1.5% | 0 | - | 0.00 zł | ACTIVE |
-| B — V4 lewarowane ETF + filtr rynku, 2x (sterowany przez AI) | 304.97 zł | -0.4% | +1.7% | -1.5% | 0 | - | 0.00 zł | ACTIVE |
-| C — C1 odwrotne ETF na spadki (QQQ pod średnią 200d), 1x (zwycięzca rundy 2, zamrożony) | 251.73 zł | -1.8% | -16.1% | -27.8% | 2 | 50% | 6.74 zł | ACTIVE |
-| D — Agent AI (Gemini) — sam wybiera, kupuje i sprzedaje, dźwignia do 3x | 140.64 zł | +2.3% | -53.1% | -66.2% | 19 | 11% | 5.51 zł | ACTIVE |
-| E — Agent AI x2: 3.5-flash proponuje, flash-lite recenzuje, dźwignia do 3x | 229.02 zł | +0.4% | -23.7% | -27.9% | 14 | 14% | 3.65 zł | ACTIVE |
-| BENCH — Benchmark: kup i trzymaj QQQ | 322.42 zł | +0.1% | +7.5% | -6.3% | 0 | - | 0.00 zł | ACTIVE |
+| A — V6 spółki momentum 60d, top2, 2x (zwycięzca reguły, zamrożony) | 304.41 zł | -0.2% | +1.5% | -1.6% | 0 | - | 0.00 zł | ACTIVE |
+| B — V4 lewarowane ETF + filtr rynku, 2x (sterowany przez AI) | 304.41 zł | -0.2% | +1.5% | -1.6% | 0 | - | 0.00 zł | ACTIVE |
+| C — C1 odwrotne ETF na spadki (QQQ pod średnią 200d), 1x (zwycięzca rundy 2, zamrożony) | 251.27 zł | -0.2% | -16.2% | -27.8% | 2 | 50% | 6.73 zł | ACTIVE |
+| D — Agent AI (Gemini) — sam wybiera, kupuje i sprzedaje, dźwignia do 3x | 140.38 zł | -0.2% | -53.2% | -66.2% | 19 | 11% | 5.50 zł | ACTIVE |
+| E — Agent AI x2: 3.5-flash proponuje, flash-lite recenzuje, dźwignia do 3x | 228.60 zł | -0.2% | -23.8% | -27.9% | 14 | 14% | 3.64 zł | ACTIVE |
+| BENCH — Benchmark: kup i trzymaj QQQ | 321.83 zł | -0.2% | +7.3% | -6.3% | 0 | - | 0.00 zł | ACTIVE |
 
 ## Otwarte pozycje
 - **C**: TZA — wejście 52.78 USD, teraz 50.56 USD (-4.2% ceny, ×1 dźwignia → ok. -4.2% kapitału pozycji)
