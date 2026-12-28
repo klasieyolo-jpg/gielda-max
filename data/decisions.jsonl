@@ -4380,3 +4380,9 @@
 {"ts": "2026-12-28T17:51:19Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w fazie niepewności przy ograniczonej płynności, co sugeruje ostrożność. Utrzymuję obecne pozycje, które wykazują relatywną siłę pr | Recenzja: Zatwierdzono propozycję HOLD dla obu pozycji, uzupełniając wagi portfela dla pełnej spójności zarządzania kapitałem.", "portfolio": "E"}
 {"ts": "2026-12-28T17:51:19Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny trend i relatywna siła powyżej SMA20, utrzymuję pozycję.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-28T17:51:19Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymuję pozycję powyżej SMA20 pomimo niewielkiej korekty.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-28T18:07:34Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.36, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-28T18:07:34Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 11, cena 95.91, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-28T18:07:34Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.12, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-28T18:07:34Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.02, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-28T18:07:34Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.12, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-28T18:07:34Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.02, szczyt 209.40", "portfolio": "E"}
