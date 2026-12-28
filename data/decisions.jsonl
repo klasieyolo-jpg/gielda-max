@@ -4488,3 +4488,11 @@
 {"ts": "2026-12-28T20:27:43Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): QQQ utrzymuje lokalne odbicie powyżej SMA20 i 50d, ale długoterminowy trend pozostaje słaby. Pozycje w APP i PLTR wykazują względną siłę, dlatego pozo | Recenzja: Zatwierdzono propozycję utrzymania obecnych pozycji bez zmian, uzupełniając wagi dla zachowania spójności portfela przy braku nowych sygn", "portfolio": "E"}
 {"ts": "2026-12-28T20:27:43Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymanie silnej pozycji w stabilnym trendzie wzrostowym powyżej SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-28T20:27:43Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Kontynuacja pozycji z zachowaniem ekspozycji na lidera o dobrej dynamice 20d.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-28T20:43:13Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-28T20:43:13Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-28T20:43:13Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-28T20:43:13Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 10, cena 97.51, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-28T20:43:13Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 499.62, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-28T20:43:13Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.88, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-28T20:43:13Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 499.62, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-28T20:43:13Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.88, szczyt 209.40", "portfolio": "E"}
