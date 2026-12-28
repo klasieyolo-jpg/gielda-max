@@ -4281,3 +4281,9 @@
 {"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.84, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.18, szczyt 209.40", "portfolio": "E"}
 {"ts": "2026-12-28T15:01:11Z", "action": "WAIT", "ticker": null, "reason": "agent AI: błąd API Gemini: gemini-3.5-flash: The read operation timed out | gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.1-flash-lite-preview: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "portfolio": "E"}
+{"ts": "2026-12-28T15:20:13Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 50.68, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-28T15:20:13Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 10, cena 96.96, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-28T15:20:13Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 502.47, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-28T15:20:13Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.74, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-28T15:20:13Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 502.47, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-28T15:20:13Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.74, szczyt 209.40", "portfolio": "E"}
