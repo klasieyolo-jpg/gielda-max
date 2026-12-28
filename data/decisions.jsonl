@@ -4361,3 +4361,9 @@
 {"ts": "2026-12-28T17:25:15Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.14, szczyt 209.40", "portfolio": "D"}
 {"ts": "2026-12-28T17:25:15Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 498.95, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-28T17:25:15Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.14, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-28T17:36:13Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.15, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-28T17:36:13Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 11, cena 96.22, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-28T17:36:13Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 496.77, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-28T17:36:13Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.14, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-28T17:36:13Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 496.77, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-28T17:36:13Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.14, szczyt 209.40", "portfolio": "E"}
