@@ -4496,3 +4496,11 @@
 {"ts": "2026-12-28T20:43:13Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.88, szczyt 209.40", "portfolio": "D"}
 {"ts": "2026-12-28T20:43:13Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 499.62, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-28T20:43:13Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.88, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-28T20:58:18Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-28T20:58:18Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-28T20:58:18Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-28T20:58:18Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 10, cena 98.52, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-28T20:58:18Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 499.41, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-28T20:58:18Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.10, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-28T20:58:18Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 499.41, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-28T20:58:18Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.10, szczyt 209.40", "portfolio": "E"}
