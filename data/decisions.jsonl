@@ -4418,3 +4418,12 @@
 {"ts": "2026-12-28T18:54:45Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek wykazuje mieszane sygnały i presję w okolicach średnich kroczących, przy braku wyraźnej przewagi wstrzymujemy się od nowych zakupów i trzymamy o | Recenzja: Zatwierdziłem propozycję bez zmian, ponieważ utrzymanie obecnych pozycji w trendach wzrostowych przy braku nowych alokacji jest bezpieczn", "portfolio": "E"}
 {"ts": "2026-12-28T18:54:45Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatwierdzam utrzymanie silnej pozycji w trendzie wzrostowym.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-28T18:54:45Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zatwierdzam utrzymanie pozycji przy stabilnym trendzie średnioterminowym.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-28T19:10:27Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-28T19:10:27Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-28T19:10:27Z", "action": "CLOSE", "ticker": "TZA", "reason": "spadł w rankingu (miejsce poza listą > 3)", "pnl_usd": -2.35, "portfolio": "C"}
+{"ts": "2026-12-28T19:10:27Z", "action": "WAIT", "ticker": null, "reason": "brak instrumentu z dodatnim momentum nad średnią 20d — trzymam gotówkę", "portfolio": "C"}
+{"ts": "2026-12-28T19:10:27Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 10, cena 96.90, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-28T19:10:27Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 498.96, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-28T19:10:27Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.90, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-28T19:10:27Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 498.96, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-28T19:10:27Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.90, szczyt 209.40", "portfolio": "E"}
