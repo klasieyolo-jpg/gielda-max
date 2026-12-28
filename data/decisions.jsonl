@@ -4270,3 +4270,14 @@
 {"ts": "2026-12-28T14:46:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 204.49, szczyt 209.40", "portfolio": "D"}
 {"ts": "2026-12-28T14:46:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 496.98, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-28T14:46:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 204.49, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.13, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 11, cena 95.87, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.84, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.18, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-28T15:01:11Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek QQQ utrzymuje się powyżej SMA50, co sprzyja byczemu nastawieniu, mimo niepokojących doniesień geopolitycznych. Obecne pozycje wykazują relatywną siłę techniczną i wysoki pęd wzrostowy.", "portfolio": "D"}
+{"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Pozycja zyskowna, cena powyżej SMA20 i SMA50, utrzymujemy ekspozycję na sektor technologiczny.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Bardzo silny trend wzrostowy (60d +77%) i pozytywne oceny analityków; cena stabilna nad SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Silny pęd w ostatnich 20 dniach, cena powyżej kluczowych średnich, optymizm wokół wzrostu spółki.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 497.84, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-28T15:01:11Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 206.18, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-28T15:01:11Z", "action": "WAIT", "ticker": null, "reason": "agent AI: błąd API Gemini: gemini-3.5-flash: The read operation timed out | gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.1-flash-lite-preview: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "portfolio": "E"}
