@@ -4399,3 +4399,9 @@
 {"ts": "2026-12-28T18:22:38Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Rynek jest w fazie konsolidacji; QQQ znajduje się powyżej średniej 50d, ale poniżej 100d i 200d. Pozostajemy przy obecnych liderach wzrostów, czekając | Recenzja: Poprawiono wagi pozycji z 0.0 na 1.0, aby odzwierciedlić faktyczne zaangażowanie kapitału w otwarte pozycje zgodnie z propozycją utrzyman", "portfolio": "E"}
 {"ts": "2026-12-28T18:22:38Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Zatrzymano pozycję w silnym trendzie wzrostowym nad SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
 {"ts": "2026-12-28T18:22:38Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymano pozycję z solidnym impetem średnioterminowym.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-28T18:39:39Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.34, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-28T18:39:39Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking 10, cena 96.88, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-28T18:39:39Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 500.30, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-28T18:39:39Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.21, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-28T18:39:39Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 500.30, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-28T18:39:39Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 207.21, szczyt 209.40", "portfolio": "E"}
