@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-17T19:12:35Z",
           "opened_day": "2026-12-17",
-          "last_price": 51.29999923706055
+          "last_price": 51.209999084472656
         }
       },
       "status": "ACTIVE",
@@ -219,7 +219,7 @@
           "leverage": 3.0,
           "opened": "2026-12-17T16:05:27Z",
           "opened_day": "2026-12-17",
-          "last_price": 96.47560119628906
+          "last_price": 96.4800033569336
         },
         "APP": {
           "qty": 0.039459459352463554,
@@ -229,7 +229,7 @@
           "leverage": 3.0,
           "opened": "2026-12-22T15:01:17Z",
           "opened_day": "2026-12-22",
-          "last_price": 499.1400146484375
+          "last_price": 499.45458984375
         },
         "PLTR": {
           "qty": 0.13210498369914433,
@@ -239,7 +239,7 @@
           "leverage": 3.0,
           "opened": "2026-12-22T17:05:50Z",
           "opened_day": "2026-12-22",
-          "last_price": 205.89939880371094
+          "last_price": 206.25
         }
       },
       "status": "ACTIVE",
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-22T16:33:23Z",
           "opened_day": "2026-12-22",
-          "last_price": 499.1400146484375
+          "last_price": 499.45458984375
         },
         "PLTR": {
           "qty": 0.07921348066796041,
@@ -271,7 +271,7 @@
           "leverage": 1.0,
           "opened": "2026-12-23T17:04:02Z",
           "opened_day": "2026-12-23",
-          "last_price": 205.89939880371094
+          "last_price": 206.25
         }
       },
       "status": "ACTIVE",
@@ -293,7 +293,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 676.1500244140625
+          "last_price": 676.010009765625
         }
       },
       "status": "ACTIVE",
@@ -328,68 +328,68 @@
     "2026-12-24T20:41:02Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-12-24T20:56:39Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-28T16:54:00Z",
+  "last_tick": "2026-12-28T17:09:04Z",
   "last_ranking": [
     {
       "ticker": "APP",
-      "score": 0.1327,
-      "ret5": 0.0151,
-      "ret20": 0.2503
+      "score": 0.1334,
+      "ret5": 0.0158,
+      "ret20": 0.2511
     },
     {
       "ticker": "PLTR",
-      "score": 0.102,
-      "ret5": 0.008,
-      "ret20": 0.1959
-    },
-    {
-      "ticker": "SMCI",
-      "score": 0.0731,
-      "ret5": 0.0236,
-      "ret20": 0.1227
+      "score": 0.1038,
+      "ret5": 0.0097,
+      "ret20": 0.1979
     },
     {
       "ticker": "CVNA",
-      "score": 0.0721,
-      "ret5": 0.0035,
-      "ret20": 0.1407
+      "score": 0.073,
+      "ret5": 0.0044,
+      "ret20": 0.1417
+    },
+    {
+      "ticker": "SMCI",
+      "score": 0.0725,
+      "ret5": 0.023,
+      "ret20": 0.1221
     },
     {
       "ticker": "HOOD",
-      "score": 0.0513,
-      "ret5": 0.0124,
-      "ret20": 0.0902
-    },
-    {
-      "ticker": "TQQQ",
-      "score": 0.0456,
-      "ret5": -0.0056,
-      "ret20": 0.0968
+      "score": 0.0508,
+      "ret5": 0.0119,
+      "ret20": 0.0897
     },
     {
       "ticker": "AFRM",
-      "score": 0.0437,
-      "ret5": -0.0079,
-      "ret20": 0.0953
+      "score": 0.046,
+      "ret5": -0.0057,
+      "ret20": 0.0977
+    },
+    {
+      "ticker": "TQQQ",
+      "score": 0.0452,
+      "ret5": -0.006,
+      "ret20": 0.0963
     },
     {
       "ticker": "UPRO",
-      "score": 0.0324,
-      "ret5": 0.0383,
-      "ret20": 0.0265
+      "score": 0.0325,
+      "ret5": 0.0385,
+      "ret20": 0.0266
     },
     {
       "ticker": "AMD",
-      "score": 0.0159,
-      "ret5": -0.0798,
-      "ret20": 0.1117
+      "score": 0.0148,
+      "ret5": -0.0808,
+      "ret20": 0.1104
     },
     {
       "ticker": "TECL",
-      "score": 0.0084,
+      "score": 0.0085,
       "ret5": -0.0338,
       "ret20": 0.0507
     }
   ],
-  "last_llm_ts": "2026-12-28T16:37:29Z"
+  "last_llm_ts": "2026-12-28T17:09:04Z"
 }
