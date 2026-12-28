@@ -4304,3 +4304,16 @@
 {"ts": "2026-12-28T15:51:59Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 205.80, szczyt 209.40", "portfolio": "D"}
 {"ts": "2026-12-28T15:51:59Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 501.54, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-28T15:51:59Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 205.80, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking -, cena 51.22, szczyt 52.94", "portfolio": "C"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 95.39, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 500.13, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 205.49, szczyt 209.40", "portfolio": "D"}
+{"ts": "2026-12-28T16:07:03Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek wykazuje krótkoterminową siłę (QQQ powyżej SMA20/50), jednak długoterminowy trend pozostaje spadkowy. Utrzymujemy obecne, zyskowne pozycje o silnym momentum, ignorując szum geopolityczny.", "portfolio": "D"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Pozycja zyskowna, cena powyżej SMA20, utrzymujemy ekspozycję na odbicie sektora technologicznego.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silne momentum wzrostowe w średnim terminie i pozytywne newsy dotyczące pozycji rynkowej.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Cena powyżej SMA20, optymizm wokół sektora oprogramowania i potencjalnych obniżek stóp.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 500.13, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 2, cena 205.49, szczyt 209.40", "portfolio": "E"}
+{"ts": "2026-12-28T16:07:03Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek jest w fazie mieszanej, QQQ utrzymuje się nad 50-dniową średnią, ale silniejsze sektory wykazują selektywną siłę. Utrzymujemy obecne pozycje i c | Recenzja: Zatwierdzono propozycję agenta bez zmian, ponieważ utrzymanie obecnych pozycji w warunkach mieszanego rynku jest racjonalne.", "portfolio": "E"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny trend wzrostowy, AppLovin utrzymuje pozycję lidera i jest powyżej średniej.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-28T16:07:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Palantir w lekkiej konsolidacji, ale fundamenty i trend średnioterminowy pozostają nienaruszone.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
