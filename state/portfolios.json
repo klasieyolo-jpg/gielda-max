@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-29T19:10:26Z",
           "opened_day": "2026-12-29",
-          "last_price": 51.630001068115234
+          "last_price": 51.52000045776367
         }
       },
       "status": "ACTIVE",
@@ -219,7 +219,7 @@
           "leverage": 3.0,
           "opened": "2026-12-17T16:05:27Z",
           "opened_day": "2026-12-17",
-          "last_price": 96.31999969482422
+          "last_price": 96.33509826660156
         },
         "APP": {
           "qty": 0.039459459352463554,
@@ -229,7 +229,7 @@
           "leverage": 3.0,
           "opened": "2026-12-22T15:01:17Z",
           "opened_day": "2026-12-22",
-          "last_price": 494.5199890136719
+          "last_price": 494.04998779296875
         },
         "PLTR": {
           "qty": 0.13210498369914433,
@@ -239,7 +239,7 @@
           "leverage": 3.0,
           "opened": "2026-12-22T17:05:50Z",
           "opened_day": "2026-12-22",
-          "last_price": 208.24000549316406
+          "last_price": 208.50999450683594
         }
       },
       "status": "ACTIVE",
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-22T16:33:23Z",
           "opened_day": "2026-12-22",
-          "last_price": 494.5199890136719
+          "last_price": 494.04998779296875
         },
         "PLTR": {
           "qty": 0.07921348066796041,
@@ -271,7 +271,7 @@
           "leverage": 1.0,
           "opened": "2026-12-23T17:04:02Z",
           "opened_day": "2026-12-23",
-          "last_price": 208.24000549316406
+          "last_price": 208.50999450683594
         }
       },
       "status": "ACTIVE",
@@ -293,7 +293,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 674.5700073242188
+          "last_price": 674.7020263671875
         }
       },
       "status": "ACTIVE",
@@ -305,7 +305,7 @@
     }
   },
   "processed_commands": [],
-  "last_report_day": "2026-12-28",
+  "last_report_day": "2026-12-29",
   "errors": [
     "2026-11-27T18:26:17Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T18:41:22Z Za mało świeżych cen (0/32) — brak nowych wejść",
@@ -328,67 +328,67 @@
     "2026-12-24T20:41:02Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-12-24T20:56:39Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-29T20:44:40Z",
+  "last_tick": "2026-12-29T21:00:09Z",
   "last_ranking": [
     {
       "ticker": "PLTR",
-      "score": 0.1212,
-      "ret5": 0.0058,
-      "ret20": 0.2367
+      "score": 0.1227,
+      "ret5": 0.0071,
+      "ret20": 0.2383
     },
     {
       "ticker": "APP",
-      "score": 0.103,
-      "ret5": -0.0033,
-      "ret20": 0.2094
-    },
-    {
-      "ticker": "SMCI",
-      "score": 0.0535,
-      "ret5": -0.0025,
-      "ret20": 0.1095
+      "score": 0.102,
+      "ret5": -0.0043,
+      "ret20": 0.2082
     },
     {
       "ticker": "CVNA",
-      "score": 0.0532,
-      "ret5": -0.0165,
-      "ret20": 0.1228
+      "score": 0.0538,
+      "ret5": -0.0159,
+      "ret20": 0.1235
     },
     {
       "ticker": "IONQ",
-      "score": 0.0516,
-      "ret5": -0.1162,
-      "ret20": 0.2193
+      "score": 0.0529,
+      "ret5": -0.1151,
+      "ret20": 0.2209
+    },
+    {
+      "ticker": "SMCI",
+      "score": 0.0522,
+      "ret5": -0.0038,
+      "ret20": 0.1081
     },
     {
       "ticker": "TZA",
-      "score": 0.0423,
-      "ret5": 0.0169,
-      "ret20": 0.0676
+      "score": 0.0401,
+      "ret5": 0.0148,
+      "ret20": 0.0653
     },
     {
       "ticker": "AMD",
-      "score": 0.0307,
-      "ret5": -0.0546,
-      "ret20": 0.116
+      "score": 0.0299,
+      "ret5": -0.0553,
+      "ret20": 0.1152
     },
     {
       "ticker": "AFRM",
-      "score": 0.0227,
-      "ret5": -0.0145,
-      "ret20": 0.0599
+      "score": 0.024,
+      "ret5": -0.0133,
+      "ret20": 0.0613
     },
     {
       "ticker": "TQQQ",
-      "score": 0.0185,
-      "ret5": -0.0187,
-      "ret20": 0.0557
+      "score": 0.019,
+      "ret5": -0.0183,
+      "ret20": 0.0562
     },
     {
       "ticker": "UPRO",
-      "score": 0.0117,
-      "ret5": 0.0159,
-      "ret20": 0.0075
+      "score": 0.012,
+      "ret5": 0.0162,
+      "ret20": 0.0078
     }
   ],
   "last_llm_ts": "2026-12-29T20:44:40Z"
