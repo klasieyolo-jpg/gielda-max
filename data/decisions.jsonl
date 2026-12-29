@@ -4578,3 +4578,8 @@
 {"ts": "2026-12-29T16:34:41Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek jest w mieszanej kondycji, QQQ utrzymuje się nad 50d, ale brakuje mu dynamiki na dłuższych średnich. Utrzymujemy obecne pozycje, czekając na lep | Recenzja: Zatwierdzono propozycję agenta bez zmian. Rynek znajduje się pod presją średnioterminową (QQQ pod 100d i 200d), więc wstrzymanie się od n", "portfolio": "E"}
 {"ts": "2026-12-29T16:34:41Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymujemy pozycję APP zgodnie z planem, silny trend i dobre wiadomości.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-29T16:34:41Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymujemy pozycję PLTR, silna dynamika 20d pomimo ostrzeżeń o shortach.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-29T16:52:22Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 97.29, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-29T16:52:22Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 496.37, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-29T16:52:22Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 208.99, szczyt 209.82", "portfolio": "D"}
+{"ts": "2026-12-29T16:52:22Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 496.37, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-29T16:52:22Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 208.99, szczyt 209.82", "portfolio": "E"}
