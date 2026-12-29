@@ -4543,3 +4543,8 @@
 {"ts": "2026-12-29T15:31:46Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): QQQ znajduje się nad SMA20 i 50d, ale poniżej 100d i 200d, co wskazuje na ostrożne odbicie w szerszym trendzie spadkowym. Utrzymujemy obecne silne poz | Recenzja: Zatwierdzono propozycję utrzymania obecnych pozycji bez angażowania gotówki w obliczu niepewnego trendu szerokiego rynku.", "portfolio": "E"}
 {"ts": "2026-12-29T15:31:46Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny trend 20d (+21%) i cena powyżej SMA20, brak powodów do zamknięcia.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-29T15:31:46Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Wzrostowy impet 20d (+24.3%) oraz brak sygnałów sprzedaży z analizy technicznej.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-29T15:48:03Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 97.64, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-29T15:48:03Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.61, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-29T15:48:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 209.56, szczyt 209.82", "portfolio": "D"}
+{"ts": "2026-12-29T15:48:03Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.61, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-29T15:48:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 209.56, szczyt 209.82", "portfolio": "E"}
