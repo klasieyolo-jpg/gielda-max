@@ -4630,3 +4630,8 @@
 {"ts": "2026-12-29T18:08:55Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek wykazuje mieszane sygnały, a QQQ utrzymuje się nad średnią 50-dniową, choć długoterminowe średnie pozostają wyzwaniem. Zachowujemy obecne pozycj | Recenzja: Zatwierdziłem utrzymanie pozycji, ale uzupełniłem wagi dla APP i PLTR, aby poprawnie odzwierciedlić zaangażowanie kapitału w portfelu.", "portfolio": "E"}
 {"ts": "2026-12-29T18:08:55Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Trzymamy silną pozycję wspieraną pozytywnymi analizami i trendem.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-29T18:08:55Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Pozycja stabilna, mimo szumów wokół wyceny i opinii Burry'ego.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-29T18:24:31Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 96.37, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-29T18:24:31Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 495.38, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-29T18:24:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "brak świeżej ceny — nie ruszam pozycji (ryzyko: błędne dane)", "portfolio": "D"}
+{"ts": "2026-12-29T18:24:31Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 495.38, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-29T18:24:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "brak świeżej ceny — nie ruszam pozycji (ryzyko: błędne dane)", "portfolio": "E"}
