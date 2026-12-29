@@ -4716,3 +4716,11 @@
 {"ts": "2026-12-29T20:12:48Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja utrzymana, silny trend średnioterminowy.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-29T20:12:48Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Pozycja utrzymana pomimo szumów wokół wyceny AI.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-29T20:12:48Z", "action": "WAIT", "ticker": "QQQ", "reason": "AI: Brak wyraźnego impulsu rynkowego, czekamy na lepsze warunki.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-29T20:29:36Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-29T20:29:36Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-29T20:29:36Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 51.49, szczyt 51.94", "portfolio": "C"}
+{"ts": "2026-12-29T20:29:36Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 96.32, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-29T20:29:36Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.70, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-29T20:29:36Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 207.74, szczyt 209.82", "portfolio": "D"}
+{"ts": "2026-12-29T20:29:36Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.70, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-29T20:29:36Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 207.74, szczyt 209.82", "portfolio": "E"}
