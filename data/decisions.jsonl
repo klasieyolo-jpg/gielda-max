@@ -4635,3 +4635,16 @@
 {"ts": "2026-12-29T18:24:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "brak świeżej ceny — nie ruszam pozycji (ryzyko: błędne dane)", "portfolio": "D"}
 {"ts": "2026-12-29T18:24:31Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 1, cena 495.38, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-29T18:24:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "brak świeżej ceny — nie ruszam pozycji (ryzyko: błędne dane)", "portfolio": "E"}
+{"ts": "2026-12-29T18:39:45Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 95.97, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-29T18:39:45Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.76, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-29T18:39:45Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 207.75, szczyt 209.82", "portfolio": "D"}
+{"ts": "2026-12-29T18:39:45Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek technologiczny pozostaje w konsolidacji powyżej średniej 50-dniowej QQQ. Posiadamy komplet 3 pozycji w spółkach o silnym pędzie powyżej SMA20, dlatego kontynuujemy ich trzymanie.", "portfolio": "D"}
+{"ts": "2026-12-29T18:39:45Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Pozycja generuje zysk (+5%), kurs znajduje się nad SMA20, utrzymujemy trend.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-29T18:39:45Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Niewielkie odchylenie (-0.7%), silny trend 20-dniowy (+21%), kurs nad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-29T18:39:45Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Pozycja na plusie (+1.7%), bardzo silny pęd 20-dniowy (+23.4%), kurs nad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-29T18:39:45Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 2, cena 494.76, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-29T18:39:45Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 207.75, szczyt 209.82", "portfolio": "E"}
+{"ts": "2026-12-29T18:39:45Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Rynek technologiczny wykazuje mieszane sygnały pod średnimi 100d/200d, jednak pojedyncze spółki o silnych katalizatorach i impecie 20d dają szansę na  | Recenzja: Odrzucono próbę zakupu IONQ ze względu na ekstremalną zmienność przy braku wsparcia od szerokiego rynku. Pozostawiono jedynie HOLD dla is", "portfolio": "E"}
+{"ts": "2026-12-29T18:39:45Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymanie pozycji zgodnie z planem.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-29T18:39:45Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymanie pozycji zgodnie z planem.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-29T18:39:45Z", "action": "WAIT", "ticker": "IONQ", "reason": "AI: Odrzucono zakup IONQ ze względu na zbyt wysoką zmienność (ATR 8.5%) przy słabym szerszym rynku pod średnimi 100d/200d.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
