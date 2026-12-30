@@ -4943,3 +4943,11 @@
 {"ts": "2026-12-30T19:44:17Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek (QQQ) pozostaje pod kluczowymi średnimi kroczącymi, co sprzyja ostrożności. Utrzymujemy obecne pozycje, które wykazują relatywną siłę. | Recenzja: Zatwierdziłem propozycję utrzymania pozycji (HOLD), uzupełniając jedynie wagi portfela dla pełnej poprawności strukturalnej.", "portfolio": "E"}
 {"ts": "2026-12-30T19:44:17Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymuję pozycję APP zgodnie z planem, wykazuje relatywną siłę pomimo słabości rynku.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-30T19:44:17Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymuję pozycję PLTR, silny trend i stabilne zachowanie w szerszym trendzie.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-30T20:00:33Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-30T20:00:33Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-30T20:00:33Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 54.37, szczyt 54.39", "portfolio": "C"}
+{"ts": "2026-12-30T20:00:33Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.43, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-30T20:00:33Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 492.39, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-30T20:00:33Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 209.77, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-30T20:00:33Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 492.39, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-30T20:00:33Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 209.77, szczyt 215.83", "portfolio": "E"}
