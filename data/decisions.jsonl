@@ -4866,3 +4866,16 @@
 {"ts": "2026-12-30T17:52:52Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 210.94, szczyt 215.83", "portfolio": "D"}
 {"ts": "2026-12-30T17:52:52Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 498.99, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-30T17:52:52Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 210.94, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 53.94, szczyt 54.12", "portfolio": "C"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.49, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 498.77, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 210.79, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-30T18:08:02Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek QQQ wykazuje krótkoterminową siłę nad SMA50, jednak brak impetu i zbliżające się FOMC sugerują utrzymanie obecnych, zyskownych pozycji bez zwiększania ryzyka.", "portfolio": "D"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Pozycja zyskowna, cena powyżej SMA20; czekam na reakcję rynku po publikacji protokołu FOMC.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Silny pęd wzrostowy w skali 20 dni (+16.6%) i utrzymywanie się ceny powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Kontynuacja trendu wzrostowego po dobrych wynikach, cena stabilnie powyżej SMA20.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 498.77, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 210.79, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-30T18:08:02Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek wykazuje oznaki stabilizacji powyżej krótkoterminowych średnich, ale brak wyraźnego kierunku na szerokim indeksie QQQ sugeruje ostrożność. Utrzy | Recenzja: Zatwierdzono propozycję agenta bez zmian. Istniejące pozycje wykazują stabilność i zyskują w uśrednionym horyzoncie, a rynek nie daje moc", "portfolio": "E"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja zyskuje, trend wzrostowy trwa, brak sygnałów do wyjścia.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-30T18:08:02Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Silny trend, utrzymuję pozycję zgodnie z agresywną strategią.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
