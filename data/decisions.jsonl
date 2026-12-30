@@ -4846,3 +4846,17 @@
 {"ts": "2026-12-30T17:22:33Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 212.80, szczyt 215.83", "portfolio": "D"}
 {"ts": "2026-12-30T17:22:33Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 499.43, szczyt 509.00", "portfolio": "E"}
 {"ts": "2026-12-30T17:22:33Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 212.80, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 53.88, szczyt 53.94", "portfolio": "C"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 95.57, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 500.00, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 212.30, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-30T17:36:31Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Obecne pozycje portfela rozwijają zyski w otoczeniu sprzyjającym technologii, a rynek znajduje się nad 50-dniową średnią. Portfel jest w pełni zaalokowany, dlatego utrzymujemy wszystkie 3 wygrane pozycje.", "portfolio": "D"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "TECL", "reason": "AI: Pozycja przynosi zysk (+4.5%), cena znajduje się powyżej SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Pozycja na plusie, silny trend 20d (+16.9%) i cena powyżej SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zysk +3.9%, mocny pęd 20d (+17.6%), cena utrzymuje się nad SMA20.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 500.00, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 212.30, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-30T17:36:31Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite): Rynek indeksowy QQQ pozostaje w konsolidacji (nad średnią 50d, ale pod 100d i 200d). Utrzymujemy liderskie pozycje APP i PLTR, zachowując resztkę gotó | Recenzja: Zatwierdzam propozycję bez zmian. Ostrożne podejście przy niepewnym otoczeniu makro i utrzymanie zyskownych liderów (APP, PLTR) jest w pe", "portfolio": "E"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymuję pozycję APP zgodnie z planem, silny trend 20d i cena powyżej SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymuję zyskowne PLTR, zachowując ekspozycję w silnym momentum.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-30T17:36:31Z", "action": "WAIT", "ticker": "QQQ", "reason": "AI: Czekam na jasny sygnał rynkowy przy mieszanych średnich QQQ.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
