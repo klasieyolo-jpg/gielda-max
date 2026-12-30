@@ -4783,3 +4783,9 @@
 {"ts": "2026-12-30T15:32:57Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): QQQ utrzymuje się nad SMA20 i SMA50, sugerując krótkoterminowe odbicie pomimo dłuższego trendu spadkowego. Wykorzystujemy ostatni wolny slot na bardzo | Recenzja: Odrzucono zakup IONQ przy obecnej bardzo niskiej gotówce i wysokiej zmienności (ATR 8.1%) w warunkach mieszanego trendu rynkowego. Skupio", "portfolio": "E"}
 {"ts": "2026-12-30T15:32:57Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymanie stabilnej pozycji w silnym trendzie wzrostowym.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-30T15:32:57Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zachowanie pozycji lidera z solidnym zyskiem i dobrym impetem.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-30T15:49:42Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 53.08, szczyt 53.19", "portfolio": "C"}
+{"ts": "2026-12-30T15:49:42Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 96.87, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-30T15:49:42Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 4, cena 500.86, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-30T15:49:42Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 214.98, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-30T15:49:42Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 4, cena 500.86, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-30T15:49:42Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 1, cena 214.98, szczyt 215.83", "portfolio": "E"}
