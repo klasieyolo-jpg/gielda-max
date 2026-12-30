@@ -4821,3 +4821,9 @@
 {"ts": "2026-12-30T16:36:09Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-3.5-flash-lite): Rynek wykazuje niepewność przed publikacją protokołów FOMC, dlatego utrzymuję obecne pozycje o wysokim potencjale wzrostu i czekam na klarowny impuls. | Recenzja: Zatwierdzono propozycję agenta wstrzymania handlu i utrzymania pozycji przed protokołami FOMC, uzupełniając wagi dla jasności portfela.", "portfolio": "E"}
 {"ts": "2026-12-30T16:36:09Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymuję stabilną pozycję zgodnie z trendem.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
 {"ts": "2026-12-30T16:36:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Silne momentum wzrostowe i zyskowna pozycja.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-30T16:51:53Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 53.67, szczyt 53.78", "portfolio": "C"}
+{"ts": "2026-12-30T16:51:53Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 95.90, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-30T16:51:53Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 497.91, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-30T16:51:53Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 212.54, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-30T16:51:53Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 497.91, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-30T16:51:53Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 212.54, szczyt 215.83", "portfolio": "E"}
