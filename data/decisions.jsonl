@@ -4899,3 +4899,9 @@
 {"ts": "2026-12-30T18:40:00Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymanie pozycji ze względu na silny trend wzrostowy.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-30T18:40:00Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Kontynuacja wzrostu, pozycja generuje zysk i jest powyżej SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-30T18:40:00Z", "action": "WAIT", "ticker": "IONQ", "reason": "AI: Odrzucono zakup IONQ ze względu na zbyt wysoką zmienność ATR (8.0%) przy braku wsparcia z długoterminowych średnich QQQ.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-30T18:56:05Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 54.08, szczyt 54.12", "portfolio": "C"}
+{"ts": "2026-12-30T18:56:05Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 93.78, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-30T18:56:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 497.45, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-30T18:56:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 209.99, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-30T18:56:05Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 497.45, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-30T18:56:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 209.99, szczyt 215.83", "portfolio": "E"}
