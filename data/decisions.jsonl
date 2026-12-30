@@ -4860,3 +4860,9 @@
 {"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Utrzymuję pozycję APP zgodnie z planem, silny trend 20d i cena powyżej SMA20.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
 {"ts": "2026-12-30T17:36:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymuję zyskowne PLTR, zachowując ekspozycję w silnym momentum.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
 {"ts": "2026-12-30T17:36:31Z", "action": "WAIT", "ticker": "QQQ", "reason": "AI: Czekam na jasny sygnał rynkowy przy mieszanych średnich QQQ.", "model": "models/gemini-3.5-flash + recenzent models/gemini-3.5-flash-lite", "portfolio": "E"}
+{"ts": "2026-12-30T17:52:52Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 54.12, szczyt 54.12", "portfolio": "C"}
+{"ts": "2026-12-30T17:52:52Z", "action": "HOLD", "ticker": "TECL", "reason": "ranking -, cena 94.24, szczyt 102.65", "portfolio": "D"}
+{"ts": "2026-12-30T17:52:52Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 498.99, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-30T17:52:52Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 210.94, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-30T17:52:52Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 498.99, szczyt 509.00", "portfolio": "E"}
+{"ts": "2026-12-30T17:52:52Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 210.94, szczyt 215.83", "portfolio": "E"}
