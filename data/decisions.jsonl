@@ -4974,3 +4974,16 @@
 {"ts": "2026-12-30T20:31:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 211.87, szczyt 215.83", "portfolio": "D"}
 {"ts": "2026-12-30T20:31:31Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 2, cena 6.72, szczyt 6.79", "portfolio": "D"}
 {"ts": "2026-12-30T20:31:31Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 211.87, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-30T20:46:37Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-30T20:46:37Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-30T20:46:37Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 54.10, szczyt 54.50", "portfolio": "C"}
+{"ts": "2026-12-30T20:46:37Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 495.11, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-30T20:46:37Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 212.71, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-30T20:46:37Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 2, cena 6.73, szczyt 6.79", "portfolio": "D"}
+{"ts": "2026-12-30T20:46:37Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek (QQQ) jest w fazie silnej bessy poniżej średnich 50, 100 i 200-dniowych, co faworyzuje pozycje krótkie i selektywnych liderów. Utrzymujemy obecny skład portfela, stawiając na aktywa wykazujące odporność na ogólną wyprzedaż.", "portfolio": "D"}
+{"ts": "2026-12-30T20:46:37Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Mimo słabości rynku APP utrzymuje się powyżej SMA20 i wykazuje silną dynamikę w skali 20 dni.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-30T20:46:37Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Wyraźna relatywna siła względem indeksów i pozytywny sentyment instytucjonalny przed 2027 rokiem.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-30T20:46:37Z", "action": "HOLD", "ticker": "LABD", "reason": "AI: Pozycja odwrotna do słabnącego sektora biotechnologicznego; rynek szeroki pozostaje w trendzie spadkowym.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-30T20:46:37Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 3, cena 212.71, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-30T20:46:37Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Rynek znajduje się pod presją, a QQQ utrzymuje się poniżej kluczowych średnich kroczących. Zachowujemy ostrożność i utrzymujemy obecną zyskowną pozycj | Recenzja: Zatwierdzono decyzję o wstrzymaniu zmian (HOLD) dla PLTR, uzupełniając wagę pozycji do 1.0 zgodnie z wymogami formatu, ponieważ spółka wy", "portfolio": "E"}
+{"ts": "2026-12-30T20:46:37Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Pozycja jest zyskowna, a spółka zachowuje siłę na tle słabego rynku. Utrzymujemy ekspozycję.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
