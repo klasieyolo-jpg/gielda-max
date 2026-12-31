@@ -5044,3 +5044,9 @@
 {"ts": "2026-12-31T16:04:18Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje pod presją poniżej średnich kroczących, co sprzyja pozycjom obronnym i wybranym silnym liderom trendu jak Palantir. | Recenzja: Zaakceptowano propozycję agenta bez zmian, ponieważ prawidłowo odzwierciedla ona obronne nastawienie przy słabym rynku i pozwala utrzymać zyskownego", "portfolio": "E"}
 {"ts": "2026-12-31T16:04:18Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zatwierdza się utrzymanie pozycji ze względu na relatywną siłę i rekordy cenowe.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-31T16:04:18Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Zatwierdza się utrzymanie pozycji zabezpieczającej w obliczu słabości szerszego rynku (QQQ poniżej średnich).", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-31T16:21:44Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 55.95, szczyt 55.98", "portfolio": "C"}
+{"ts": "2026-12-31T16:21:44Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 486.07, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-31T16:21:44Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 208.77, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-31T16:21:44Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.86, szczyt 6.89", "portfolio": "D"}
+{"ts": "2026-12-31T16:21:44Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 208.77, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-31T16:21:44Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 55.95, szczyt 55.98", "portfolio": "E"}
