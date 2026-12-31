@@ -4997,3 +4997,14 @@
 {"ts": "2026-12-31T14:46:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 213.10, szczyt 215.83", "portfolio": "D"}
 {"ts": "2026-12-31T14:46:05Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.83, szczyt 6.83", "portfolio": "D"}
 {"ts": "2026-12-31T14:46:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 213.10, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 55.20, szczyt 55.59", "portfolio": "C"}
+{"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 489.40, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 213.53, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.84, szczyt 6.89", "portfolio": "D"}
+{"ts": "2026-12-31T15:01:09Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w fazie bessy (QQQ poniżej SMA50/100/200), co uzasadnia utrzymanie pozycji odwrotnej. Wybrane akcje (PLTR, APP) wykazują rzadką odporność na spadki indeksów.", "portfolio": "D"}
+{"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Cena utrzymuje się powyżej SMA20 mimo ogólnej słabości rynku, brak sygnału do zamknięcia.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Wyjątkowa siła relatywna i rekordowe szczyty przy słabym rynku; kontynuacja trendu wzrostowego.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "LABD", "reason": "AI: Pozycja zabezpieczająca zarabia w obliczu długoterminowego trendu spadkowego na QQQ.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 213.53, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-31T15:01:09Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w trendzie spadkowym względem średnich długoterminowych, co sugeruje ostrożność. Utrzymuję PLTR jako jedyną pozycję ze względu na s | Recenzja: Zatwierdzono utrzymanie silnej pozycji w PLTR, poprawiając wagę portfela tak, aby odzwierciedlała faktyczne zaangażowanie kapitału przy b", "portfolio": "E"}
+{"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymuję pozycję PLTR zgodnie z zaleceniem, ale przypisuję pełną wagę kapitału w celu ochrony zysków przy silnym momentum.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
