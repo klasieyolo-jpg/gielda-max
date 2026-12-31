@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-29T19:10:26Z",
           "opened_day": "2026-12-29",
-          "last_price": 55.47999954223633
+          "last_price": 55.529998779296875
         }
       },
       "status": "ACTIVE",
@@ -219,7 +219,7 @@
           "leverage": 3.0,
           "opened": "2026-12-22T17:05:50Z",
           "opened_day": "2026-12-22",
-          "last_price": 211.03810119628906
+          "last_price": 211.1300048828125
         },
         "LABD": {
           "qty": 1.3834113864483208,
@@ -229,7 +229,7 @@
           "leverage": 1.0,
           "opened": "2026-12-30T20:15:39Z",
           "opened_day": "2026-12-30",
-          "last_price": 6.75
+          "last_price": 6.78000020980835
         },
         "TZA": {
           "qty": 0.623323267997728,
@@ -239,7 +239,7 @@
           "leverage": 3.0,
           "opened": "2026-12-31T17:37:14Z",
           "opened_day": "2026-12-31",
-          "last_price": 55.47999954223633
+          "last_price": 55.529998779296875
         }
       },
       "status": "ACTIVE",
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-23T17:04:02Z",
           "opened_day": "2026-12-23",
-          "last_price": 211.03810119628906
+          "last_price": 211.1300048828125
         },
         "TZA": {
           "qty": 0.39546825866298724,
@@ -271,7 +271,7 @@
           "leverage": 1.0,
           "opened": "2026-12-31T15:33:03Z",
           "opened_day": "2026-12-31",
-          "last_price": 55.47999954223633
+          "last_price": 55.529998779296875
         }
       },
       "status": "ACTIVE",
@@ -293,7 +293,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 662.6849975585938
+          "last_price": 661.9329833984375
         }
       },
       "status": "ACTIVE",
@@ -328,44 +328,44 @@
     "2026-12-24T20:41:02Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-12-24T20:56:39Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-31T20:32:05Z",
+  "last_tick": "2026-12-31T20:47:09Z",
   "last_ranking": [
     {
       "ticker": "LABD",
-      "score": 0.1784,
-      "ret5": 0.1079,
-      "ret20": 0.2489
+      "score": 0.1836,
+      "ret5": 0.1128,
+      "ret20": 0.2545
     },
     {
       "ticker": "TZA",
-      "score": 0.1364,
-      "ret5": 0.0825,
-      "ret20": 0.1903
+      "score": 0.1374,
+      "ret5": 0.0835,
+      "ret20": 0.1914
     },
     {
       "ticker": "IONQ",
-      "score": 0.0941,
-      "ret5": 0.05,
-      "ret20": 0.1382
-    },
-    {
-      "ticker": "APP",
-      "score": 0.0834,
-      "ret5": -0.004,
-      "ret20": 0.1708
+      "score": 0.0975,
+      "ret5": 0.0532,
+      "ret20": 0.1417
     },
     {
       "ticker": "PLTR",
-      "score": 0.0817,
-      "ret5": 0.0154,
-      "ret20": 0.1479
+      "score": 0.0822,
+      "ret5": 0.0159,
+      "ret20": 0.1484
+    },
+    {
+      "ticker": "APP",
+      "score": 0.0804,
+      "ret5": -0.0067,
+      "ret20": 0.1676
     },
     {
       "ticker": "CVNA",
-      "score": 0.0159,
-      "ret5": -0.0423,
-      "ret20": 0.0742
+      "score": 0.0138,
+      "ret5": -0.0443,
+      "ret20": 0.072
     }
   ],
-  "last_llm_ts": "2026-12-31T20:15:13Z"
+  "last_llm_ts": "2026-12-31T20:47:09Z"
 }

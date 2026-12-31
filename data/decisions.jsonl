@@ -5217,3 +5217,18 @@
 {"ts": "2026-12-31T20:32:05Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 55.48, szczyt 56.70", "portfolio": "D"}
 {"ts": "2026-12-31T20:32:05Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 5, cena 211.04, szczyt 215.83", "portfolio": "E"}
 {"ts": "2026-12-31T20:32:05Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 55.48, szczyt 56.70", "portfolio": "E"}
+{"ts": "2026-12-31T20:47:09Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-31T20:47:09Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 55.53, szczyt 56.70", "portfolio": "C"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 211.13, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.78, szczyt 6.95", "portfolio": "D"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 55.53, szczyt 56.70", "portfolio": "D"}
+{"ts": "2026-12-31T20:47:09Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Rynek pozostaje pod mocną presją podaży (QQQ poniżej kluczowych średnich kroczących), co sprzyja pozycjom niedźwiedzim, podczas gdy PLTR wykazuje wyjątkową siłę względną.", "portfolio": "D"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Silny trend wzrostowy i rekordowe wyceny poparte kontraktami rządowymi.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "LABD", "reason": "AI: Utrzymująca się słabość sektora biotechnologicznego wspiera pozycję niedźwiedzią.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Presja spadkowa na małe spółki sprzyja dalszemu wzrostowi odwrotnego ETF 3x.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 211.13, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 55.53, szczyt 56.70", "portfolio": "E"}
+{"ts": "2026-12-31T20:47:09Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w słabej kondycji technicznej, z QQQ poniżej kluczowych średnich, co uzasadnia utrzymanie pozycji niedźwiedziej. PLTR pozostaje jed | Recenzja: Zatwierdzam propozycję agenta bez zmian. Utrzymanie pozycji zabezpieczających w warunkach silnej słabości szerokiego rynku oraz trzymanie", "portfolio": "E"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Silny trend wzrostowy i rekordowe poziomy cenowe; trzymam mimo ogólnej słabości rynku.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-31T20:47:09Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Utrzymuję ekspozycję na spadki rynku (QQQ poniżej średnich), TZA jest w trendzie wzrostowym.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
