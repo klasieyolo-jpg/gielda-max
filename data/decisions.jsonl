@@ -5064,3 +5064,9 @@
 {"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Silne dane fundamentalne i rekordowe wyceny mimo osłabienia rynku.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Utrzymanie pozycji niedźwiedziej na małe spółki w spadkowym otoczeniu.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-31T16:36:47Z", "action": "WAIT", "ticker": "LABD", "reason": "AI: Brak wolnych środków na zakup nowych pozycji, ograniczenie do utrzymania obecnych.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-31T16:53:15Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 56.22, szczyt 56.22", "portfolio": "C"}
+{"ts": "2026-12-31T16:53:15Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 485.29, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-31T16:53:15Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 208.01, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-31T16:53:15Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.87, szczyt 6.90", "portfolio": "D"}
+{"ts": "2026-12-31T16:53:15Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 208.01, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-31T16:53:15Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.22, szczyt 56.22", "portfolio": "E"}
