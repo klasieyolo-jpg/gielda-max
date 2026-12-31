@@ -5050,3 +5050,17 @@
 {"ts": "2026-12-31T16:21:44Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.86, szczyt 6.89", "portfolio": "D"}
 {"ts": "2026-12-31T16:21:44Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 208.77, szczyt 215.83", "portfolio": "E"}
 {"ts": "2026-12-31T16:21:44Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 55.95, szczyt 55.98", "portfolio": "E"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 56.21, szczyt 56.21", "portfolio": "C"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 484.17, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 208.66, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.90, szczyt 6.90", "portfolio": "D"}
+{"ts": "2026-12-31T16:36:47Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3-flash-preview): Rynek znajduje się w silnej fazie niedźwiedziej (QQQ poniżej kluczowych średnich), jednak posiadane pozycje długie wykazują wyjątkową odporność. Utrzymuję obecny skład portfela, łącząc momentum PLTR i APP z zabezpieczeniem w postaci LABD.", "portfolio": "D"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Mimo spadku o 2.8% od wejścia, cena pozostaje powyżej SMA20, wykazując relatywną siłę względem QQQ.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Akcja na rekordowych poziomach z silnym pędem wzrostowym i nowymi kontraktami rządowymi.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "LABD", "reason": "AI: Pozycja odwrotna zarabia na słabości sektora biotechnologicznego; trend wzrostowy na tym instrumencie jest kontynuowany.", "model": "models/gemini-3-flash-preview", "portfolio": "D"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 208.66, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.21, szczyt 56.21", "portfolio": "E"}
+{"ts": "2026-12-31T16:36:47Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Główne indeksy pozostają słabe (QQQ pod średnimi 50/100/200d). Skupiamy się na odwróconych ETF-ach i wyselekcjonowanych liderach siły względnej. | Recenzja: Zmieniono BUY na WAIT dla LABD z powodu braku gotówki w portfelu i utrzymano pozycje zgodnie z kierunkiem rynku.", "portfolio": "E"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Silne dane fundamentalne i rekordowe wyceny mimo osłabienia rynku.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-31T16:36:47Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Utrzymanie pozycji niedźwiedziej na małe spółki w spadkowym otoczeniu.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-31T16:36:47Z", "action": "WAIT", "ticker": "LABD", "reason": "AI: Brak wolnych środków na zakup nowych pozycji, ograniczenie do utrzymania obecnych.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
