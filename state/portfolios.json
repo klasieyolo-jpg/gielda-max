@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-29T19:10:26Z",
           "opened_day": "2026-12-29",
-          "last_price": 53.959999084472656
+          "last_price": 54.290000915527344
         }
       },
       "status": "ACTIVE",
@@ -208,7 +208,7 @@
       "last_interest_date": null
     },
     "D": {
-      "cash_usd": 5.727355870961334,
+      "cash_usd": 5.720539837043556,
       "start_equity_usd": 73.83797243018822,
       "positions": {
         "APP": {
@@ -219,7 +219,7 @@
           "leverage": 3.0,
           "opened": "2026-12-22T15:01:17Z",
           "opened_day": "2026-12-22",
-          "last_price": 495.1400146484375
+          "last_price": 486.239990234375
         },
         "PLTR": {
           "qty": 0.13210498369914433,
@@ -229,7 +229,7 @@
           "leverage": 3.0,
           "opened": "2026-12-22T17:05:50Z",
           "opened_day": "2026-12-22",
-          "last_price": 212.9199981689453
+          "last_price": 214.5500030517578
         },
         "LABD": {
           "qty": 1.3834113864483208,
@@ -239,7 +239,7 @@
           "leverage": 1.0,
           "opened": "2026-12-30T20:15:39Z",
           "opened_day": "2026-12-30",
-          "last_price": 6.639999866485596
+          "last_price": 6.690000057220459
         }
       },
       "status": "ACTIVE",
@@ -247,7 +247,7 @@
         "date": "2026-12-30",
         "n": 2
       },
-      "last_interest_date": "2026-12-30"
+      "last_interest_date": "2026-12-31"
     },
     "E": {
       "cash_usd": 38.30639335425221,
@@ -261,7 +261,7 @@
           "leverage": 1.0,
           "opened": "2026-12-23T17:04:02Z",
           "opened_day": "2026-12-23",
-          "last_price": 212.9199981689453
+          "last_price": 214.5500030517578
         }
       },
       "status": "ACTIVE",
@@ -269,7 +269,7 @@
         "date": "2026-12-30",
         "n": 1
       },
-      "last_interest_date": "2026-12-30"
+      "last_interest_date": "2026-12-31"
     },
     "BENCH": {
       "cash_usd": 0.0,
@@ -283,7 +283,7 @@
           "leverage": 1.0,
           "opened": "2026-11-24T14:31:00Z",
           "opened_day": "2026-11-24",
-          "last_price": 669.6300048828125
+          "last_price": 668.406982421875
         }
       },
       "status": "ACTIVE",
@@ -318,55 +318,37 @@
     "2026-12-24T20:41:02Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-12-24T20:56:39Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-30T21:00:35Z",
+  "last_tick": "2026-12-31T14:31:00Z",
   "last_ranking": [
     {
-      "ticker": "IONQ",
-      "score": 0.1271,
-      "ret5": 0.0376,
-      "ret20": 0.2166
-    },
-    {
-      "ticker": "PLTR",
-      "score": 0.1071,
-      "ret5": 0.0348,
-      "ret20": 0.1793
-    },
-    {
       "ticker": "LABD",
-      "score": 0.0978,
-      "ret5": 0.0553,
-      "ret20": 0.1402
+      "score": 0.1679,
+      "ret5": 0.098,
+      "ret20": 0.2378
+    },
+    {
+      "ticker": "IONQ",
+      "score": 0.1348,
+      "ret5": 0.0891,
+      "ret20": 0.1806
     },
     {
       "ticker": "TZA",
-      "score": 0.0897,
-      "ret5": 0.0395,
-      "ret20": 0.1398
+      "score": 0.112,
+      "ret5": 0.0593,
+      "ret20": 0.1648
+    },
+    {
+      "ticker": "PLTR",
+      "score": 0.0997,
+      "ret5": 0.0323,
+      "ret20": 0.167
     },
     {
       "ticker": "APP",
-      "score": 0.0762,
-      "ret5": -0.0049,
-      "ret20": 0.1574
-    },
-    {
-      "ticker": "CVNA",
-      "score": 0.0159,
-      "ret5": -0.0374,
-      "ret20": 0.0692
-    },
-    {
-      "ticker": "SMCI",
-      "score": 0.0103,
-      "ret5": 0.0035,
-      "ret20": 0.0172
-    },
-    {
-      "ticker": "AMD",
-      "score": 0.0074,
-      "ret5": -0.0054,
-      "ret20": 0.0202
+      "score": 0.0653,
+      "ret5": -0.0206,
+      "ret20": 0.1512
     }
   ],
   "last_llm_ts": "2026-12-30T20:46:37Z"
