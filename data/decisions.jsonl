@@ -5008,3 +5008,8 @@
 {"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 213.53, szczyt 215.83", "portfolio": "E"}
 {"ts": "2026-12-31T15:01:09Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest): Rynek znajduje się w trendzie spadkowym względem średnich długoterminowych, co sugeruje ostrożność. Utrzymuję PLTR jako jedyną pozycję ze względu na s | Recenzja: Zatwierdzono utrzymanie silnej pozycji w PLTR, poprawiając wagę portfela tak, aby odzwierciedlała faktyczne zaangażowanie kapitału przy b", "portfolio": "E"}
 {"ts": "2026-12-31T15:01:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymuję pozycję PLTR zgodnie z zaleceniem, ale przypisuję pełną wagę kapitału w celu ochrony zysków przy silnym momentum.", "model": "models/gemini-3.1-flash-lite-preview + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-31T15:17:58Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 55.21, szczyt 55.59", "portfolio": "C"}
+{"ts": "2026-12-31T15:17:58Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 487.06, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-31T15:17:58Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 212.00, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-31T15:17:58Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.81, szczyt 6.89", "portfolio": "D"}
+{"ts": "2026-12-31T15:17:58Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 212.00, szczyt 215.83", "portfolio": "E"}
