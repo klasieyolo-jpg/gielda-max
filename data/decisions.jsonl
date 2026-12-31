@@ -5186,3 +5186,11 @@
 {"ts": "2026-12-31T19:43:43Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Szeroki rynek pozostaje w słabości technicznej (QQQ poniżej średnich 50d, 100d i 200d). Utrzymujemy pozycję na wzrosty na najsilniejszej spółce PLTR o | Recenzja: Zatwierdzono propozycję bez zmian. Strategia utrzymania obecnych pozycji zabezpieczających i silnego lidera przy niedźwiedzim otoczeniu r", "portfolio": "E"}
 {"ts": "2026-12-31T19:43:43Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Silny trend wzrostowy i nowe rekordy przy wsparciu fundamentów obronnych.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
 {"ts": "2026-12-31T19:43:43Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Szeroki rynek poniżej głównych średnich, co uzasadnia utrzymanie pozycji niedźwiedziej.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-31T20:00:09Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 100d) — gotówka", "portfolio": "A"}
+{"ts": "2026-12-31T20:00:09Z", "action": "WAIT", "ticker": null, "reason": "filtr reżimu (bull): warunek rynku niespełniony (średnia 200d) — gotówka", "portfolio": "B"}
+{"ts": "2026-12-31T20:00:09Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 56.03, szczyt 56.70", "portfolio": "C"}
+{"ts": "2026-12-31T20:00:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 5, cena 209.90, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-31T20:00:09Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.84, szczyt 6.95", "portfolio": "D"}
+{"ts": "2026-12-31T20:00:09Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.03, szczyt 56.70", "portfolio": "D"}
+{"ts": "2026-12-31T20:00:09Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 5, cena 209.90, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-31T20:00:09Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.03, szczyt 56.70", "portfolio": "E"}
