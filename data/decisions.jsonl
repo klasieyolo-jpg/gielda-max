@@ -5109,3 +5109,16 @@
 {"ts": "2026-12-31T17:54:14Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.70, szczyt 56.70", "portfolio": "D"}
 {"ts": "2026-12-31T17:54:14Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 5, cena 207.34, szczyt 215.83", "portfolio": "E"}
 {"ts": "2026-12-31T17:54:14Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.70, szczyt 56.70", "portfolio": "E"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 56.47, szczyt 56.70", "portfolio": "C"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 5, cena 207.96, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.93, szczyt 6.93", "portfolio": "D"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.47, szczyt 56.70", "portfolio": "D"}
+{"ts": "2026-12-31T18:09:18Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.1-flash-lite): Rynek znajduje się w wyraźnym trendzie spadkowym poniżej kluczowych średnich kroczących, co uzasadnia utrzymanie pozycji defensywnych i niedźwiedzich. PLTR pozostaje jedynym silnym aktywem w portfelu, które wyłamuje się z negatywnego sentymentu.", "portfolio": "D"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Silny trend wzrostowy i rekordowe wyceny, trzymam mimo ogólnej słabości rynku.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "LABD", "reason": "AI: Pozycja zgodna z trendem spadkowym sektora biotechnologicznego.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Utrzymuję ekspozycję na spadki szerokiego rynku (small-caps), trend pozostaje negatywny.", "model": "models/gemini-3.1-flash-lite", "portfolio": "D"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 5, cena 207.96, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 2, cena 56.47, szczyt 56.70", "portfolio": "E"}
+{"ts": "2026-12-31T18:09:18Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash-lite + recenzent models/gemini-3.1-flash-lite-preview): Rynek QQQ pozostaje słaby poniżej głównych średnich kroczących, co sprzyja pozycjom zabezpieczającym na spadki (TZA) przy jednoczesnym utrzymaniu siln | Recenzja: Zatwierdzam strategię utrzymania pozycji, ponieważ przy obecnym trendzie spadkowym szerokiego rynku (QQQ poniżej SMA 50/100/200) agresywn", "portfolio": "E"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Utrzymanie pozycji mimo chwilowej słabości rynku; fundamenty i momentum wzrostowe pozostają silne.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-3.1-flash-lite-preview", "portfolio": "E"}
+{"ts": "2026-12-31T18:09:18Z", "action": "HOLD", "ticker": "TZA", "reason": "AI: Uzasadnione zabezpieczenie portfela w obliczu trendu spadkowego QQQ poniżej kluczowych średnich kroczących.", "model": "models/gemini-3.5-flash-lite + recenzent models/gemini-3.1-flash-lite-preview", "portfolio": "E"}
