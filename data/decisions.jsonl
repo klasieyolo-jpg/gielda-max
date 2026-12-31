@@ -5013,3 +5013,15 @@
 {"ts": "2026-12-31T15:17:58Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 212.00, szczyt 215.83", "portfolio": "D"}
 {"ts": "2026-12-31T15:17:58Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.81, szczyt 6.89", "portfolio": "D"}
 {"ts": "2026-12-31T15:17:58Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 212.00, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-31T15:33:03Z", "action": "HOLD", "ticker": "TZA", "reason": "ranking 1, cena 55.52, szczyt 55.59", "portfolio": "C"}
+{"ts": "2026-12-31T15:33:03Z", "action": "HOLD", "ticker": "APP", "reason": "ranking 5, cena 485.99, szczyt 509.00", "portfolio": "D"}
+{"ts": "2026-12-31T15:33:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 211.10, szczyt 215.83", "portfolio": "D"}
+{"ts": "2026-12-31T15:33:03Z", "action": "HOLD", "ticker": "LABD", "reason": "ranking 1, cena 6.80, szczyt 6.89", "portfolio": "D"}
+{"ts": "2026-12-31T15:33:03Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.6-flash): Szeroki rynek QQQ pozostaje poniżej kluczowych średnich długoterminowych, co sprzyja ostrożności i utrzymaniu obecnych pozycji z silnym pędem.", "portfolio": "D"}
+{"ts": "2026-12-31T15:33:03Z", "action": "HOLD", "ticker": "APP", "reason": "AI: Trzymam pozycję ze względu na zachowany silny trend długoterminowy.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-31T15:33:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Kontrakty z Pentagonem i nowe maksima wspierają dalsze wzrosty.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-31T15:33:03Z", "action": "HOLD", "ticker": "LABD", "reason": "AI: Dodatni pęd w krótkim okresie stanowi dobrą ochronę w osłabionym otoczeniu rynkowym.", "model": "models/gemini-3.6-flash", "portfolio": "D"}
+{"ts": "2026-12-31T15:33:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "ranking 4, cena 211.10, szczyt 215.83", "portfolio": "E"}
+{"ts": "2026-12-31T15:33:03Z", "action": "VIEW", "ticker": null, "reason": "agent AI (models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest): Szeroki rynek QQQ pozostaje pod kluczowymi średnimi kroczącymi, co uzasadnia zajęcie pozycji zabezpieczającej/odwrotnej w postaci TZA. Jednocześnie ko | Recenzja: Zmniejszyłem wagę pozycji TZA, aby dostosować ją do dostępnej gotówki i rygorystycznie kontrolować ryzyko portfela.", "portfolio": "E"}
+{"ts": "2026-12-31T15:33:03Z", "action": "HOLD", "ticker": "PLTR", "reason": "AI: Zatrzymuję pozycję na PLTR zgodnie z planem, wykazującą odporność.", "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
+{"ts": "2026-12-31T15:33:03Z", "action": "BUY", "ticker": "TZA", "reason": "AI: Zmniejszam wagę zakupu TZA ze względu na ograniczoną gotówkę, wykorzystując słabość szerokiego rynku. (waga 40%, dźwignia 1x)", "margin_usd": 22.01, "model": "models/gemini-3.5-flash + recenzent models/gemini-flash-lite-latest", "portfolio": "E"}
