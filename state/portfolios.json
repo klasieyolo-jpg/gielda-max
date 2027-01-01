@@ -197,7 +197,7 @@
           "leverage": 1.0,
           "opened": "2026-12-29T19:10:26Z",
           "opened_day": "2026-12-29",
-          "last_price": 55.56999969482422
+          "last_price": 55.529998779296875
         }
       },
       "status": "ACTIVE",
@@ -239,7 +239,7 @@
           "leverage": 3.0,
           "opened": "2026-12-31T17:37:14Z",
           "opened_day": "2026-12-31",
-          "last_price": 55.56999969482422
+          "last_price": 55.529998779296875
         }
       },
       "status": "ACTIVE",
@@ -271,7 +271,7 @@
           "leverage": 1.0,
           "opened": "2026-12-31T15:33:03Z",
           "opened_day": "2026-12-31",
-          "last_price": 55.56999969482422
+          "last_price": 55.529998779296875
         }
       },
       "status": "ACTIVE",
@@ -305,7 +305,7 @@
     }
   },
   "processed_commands": [],
-  "last_report_day": "2026-12-31",
+  "last_report_day": "2027-01-01",
   "errors": [
     "2026-11-27T18:26:17Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-11-27T18:41:22Z Za mało świeżych cen (0/32) — brak nowych wejść",
@@ -328,7 +328,7 @@
     "2026-12-24T20:41:02Z Za mało świeżych cen (0/32) — brak nowych wejść",
     "2026-12-24T20:56:39Z Za mało świeżych cen (0/32) — brak nowych wejść"
   ],
-  "last_tick": "2026-12-31T21:01:03Z",
+  "last_tick": "2027-01-01T21:01:17Z",
   "last_ranking": [
     {
       "ticker": "LABD",
@@ -338,15 +338,15 @@
     },
     {
       "ticker": "TZA",
-      "score": 0.1383,
-      "ret5": 0.0843,
-      "ret20": 0.1922
+      "score": 0.1374,
+      "ret5": 0.0835,
+      "ret20": 0.1914
     },
     {
       "ticker": "IONQ",
-      "score": 0.0838,
-      "ret5": 0.0401,
-      "ret20": 0.1275
+      "score": 0.0848,
+      "ret5": 0.041,
+      "ret20": 0.1285
     },
     {
       "ticker": "APP",
